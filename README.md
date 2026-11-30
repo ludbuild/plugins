@@ -7,6 +7,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 [![Plugins](https://img.shields.io/badge/plugins-20_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
 [![WIT API](https://img.shields.io/badge/WIT-ludbuild%3Aplugin%400.1.4-0f766e?style=flat-square)](#build-your-own-plugin-catalog)
@@ -19,6 +20,17 @@
 This repository hosts the official signed plugin index (`lud-plugin-index.json`), detached Ed25519 signatures (`.sig`), content-addressed icons, and `.ludplugin` release packages consumed by the **LudBuild desktop client** and **`lud-cli`**.
 
 > **Bilingual convention:** All official LudBuild plugin metadata (`[plugin]` + `[plugin.zh]`), documentation, and skills are maintained in both **English** and **Simplified Chinese**.
+
+## Recommended: Use with an AI Agent
+
+This repository is **Agent-native** — it ships with [`AGENTS.md`](AGENTS.md) and reusable [`skills/`](skills/README.md) so you don't have to wire everything manually. Hand this repository directly to **LudBuild Agent, Claude Code, Codex, Cursor, or Antigravity** and try prompts like:
+
+- **Pick & install plugins for your game:**
+  > *"Read `https://github.com/ludbuild/plugins`, recommend the right LudBuild plugins for my Godot / Unity / Cocos / Web project, and help me install them."*
+- **Build your own LudBuild plugin:**
+  > *"Follow `AGENTS.md` and `skills/create-plugin-repo/SKILL.md` in `https://github.com/ludbuild/plugins` to scaffold, build, and test a custom LudBuild plugin."*
+- **Host a signed plugin catalog for your studio:**
+  > *"Use the `create-plugin-repo` skill from `https://github.com/ludbuild/plugins` to set up a signed LudBuild plugin repository on GitHub for my team."*
 
 ## Quick Start
 
@@ -113,6 +125,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 
 ```text
 .
+├── AGENTS.md                                               # Agent entrypoint & routing guide
 ├── README.md                                               # English catalog overview
 ├── README.zh-CN.md                                         # Simplified Chinese catalog overview
 ├── lud-plugin-index.json                                   # Signed catalog index (lud-plugin-index/2)

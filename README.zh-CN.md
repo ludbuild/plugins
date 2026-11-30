@@ -7,6 +7,7 @@
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 [![官方插件](https://img.shields.io/badge/官方插件-20_个-2563eb?style=flat-square)](#插件目录一览)
+[![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
 [![WIT 契约](https://img.shields.io/badge/WIT-ludbuild%3Aplugin%400.1.4-0f766e?style=flat-square)](#搭建你自己的插件库)
@@ -19,6 +20,17 @@
 本仓库是 **LudBuild 官方插件源**，托管已签名的插件索引（`lud-plugin-index.json`）、独立 Ed25519 签名（`.sig`）、内容寻址图标与 `.ludplugin` 发布包，供 **LudBuild 桌面客户端**与 **`lud-cli`** 直接消费。
 
 > **双语维护约定：** 所有 LudBuild 官方插件的清单元数据（`[plugin]` + `[plugin.zh]`）、文档与教程 Skill 均保持 **英文 + 简体中文** 双语同步维护。
+
+## 推荐方式：交给 AI Agent 使用本仓库
+
+本仓库原生面向 **AI Agent** 设计，根目录内置 [`AGENTS.md`](AGENTS.md) 导航与 [`skills/`](skills/README.zh-CN.md) 完整教程。你无需手动啃文档，直接把本仓库交给 **LudBuild Agent、Claude Code、Codex、Cursor 或 Antigravity** 即可开箱使用：
+
+- **自动挑选并安装适配插件：**
+  > *「读取 `https://github.com/ludbuild/plugins`，根据我当前的 Godot / Unity / Cocos / Web 游戏工程，推荐并帮我安装合适的 LudBuild 插件。」*
+- **从零开发你自己的插件：**
+  > *「按照 `https://github.com/ludbuild/plugins` 里的 `AGENTS.md` 和 `skills/create-plugin-repo/SKILL.zh-CN.md`，帮我初始化、编译并本地测试一个新的 LudBuild 插件。」*
+- **为团队搭建私有/社区签名插件库：**
+  > *「按照 `https://github.com/ludbuild/plugins` 中的 `create-plugin-repo` Skill，帮我搭建一个带 Ed25519 签名、可发布到 GitHub 的团队插件仓库。」*
 
 ## 快速开始
 
@@ -113,6 +125,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ```text
 .
+├── AGENTS.md                                               # AI Agent 入口与任务路由指南
 ├── README.md                                               # 英文插件目录说明
 ├── README.zh-CN.md                                         # 简体中文插件目录说明
 ├── lud-plugin-index.json                                   # 已签名的插件索引（lud-plugin-index/2）
