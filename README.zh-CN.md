@@ -1,0 +1,177 @@
+<div align="center">
+
+# LudBuild 官方插件目录
+
+**为 LudBuild AI 原生游戏创作工作台提供经签名的 WebAssembly 与多引擎模板插件。**
+
+[English](README.md) · [简体中文](README.zh-CN.md)
+
+[![官方插件](https://img.shields.io/badge/官方插件-20_个-2563eb?style=flat-square)](#插件目录一览)
+[![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
+[![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
+[![WIT 契约](https://img.shields.io/badge/WIT-ludbuild%3Aplugin%400.1.4-0f766e?style=flat-square)](#搭建你自己的插件库)
+[![Ed25519 签名](https://img.shields.io/badge/Ed25519-18a1aecf37b595eb-0284c7?style=flat-square)](#安全与校验机制)
+
+</div>
+
+---
+
+本仓库是 **LudBuild 官方插件源**，托管已签名的插件索引（`lud-plugin-index.json`）、独立 Ed25519 签名（`.sig`）、内容寻址图标与 `.ludplugin` 发布包，供 **LudBuild 桌面客户端**与 **`lud-cli`** 直接消费。
+
+> **双语维护约定：** 所有 LudBuild 官方插件的清单元数据（`[plugin]` + `[plugin.zh]`）、文档与教程 Skill 均保持 **英文 + 简体中文** 双语同步维护。
+
+## 快速开始
+
+### 桌面客户端（已内置）
+
+LudBuild 客户端 **`> 0.2.2`** 已默认内置本插件源（源名称 `ludbuild`，固定校验 Ed25519 签名指纹 `18a1aecf37b595eb`）。打开客户端 **插件 → 市场** 即可一键浏览与安装，无需手动配置。
+
+| 配置项 | 值 |
+| --- | --- |
+| **来源名称** | `ludbuild` |
+| **线上索引地址** | `https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json` |
+| **签名者指纹（Ed25519）** | `18a1aecf37b595eb` |
+| **兼容客户端版本** | `> 0.2.2`（`0.2.3+`） |
+
+### 命令行（`lud-cli`）
+
+```sh
+# 浏览内置官方插件目录（LudBuild > 0.2.2 默认已配置）
+lud-cli plugin search
+
+# 安装插件
+lud-cli plugin install godot-export
+
+# 如需在其他环境手动添加本插件源
+lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json --yes
+```
+
+---
+
+## 插件目录一览
+
+全部 **20 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+
+### 引擎工具（5）
+
+| 插件名称 | 包 ID | 版本 | 功能简介 |
+| --- | --- | --- | --- |
+| **Godot 引擎工具** | `godot-export` | `0.6.6` | 将 LudBuild 资源同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
+| **Unity 引擎工具** | `unity-export` | `0.3.3` | 将 LudBuild 资源同步为 Unity 原生资源、预制体与绑定代码，并检查工程问题。 |
+| **Cocos 引擎工具** | `cocos-tool` | `0.3.3` | 将 LudBuild 资源同步为 Cocos Creator 原生资源，并检查工程问题。 |
+| **Phaser 引擎工具** | `phaser-export` | `0.1.4` | 根据 LudBuild 导出资源生成 Phaser 3 资源清单与 TypeScript 加载器。 |
+| **PixiJS 引擎工具** | `pixi-export` | `0.1.4` | 根据 LudBuild 导出资源生成 PixiJS 8 资源清单、加载器及可选 Three.js 绑定。 |
+
+### 应用内试玩（4）
+
+| 插件名称 | 包 ID | 版本 | 功能简介 |
+| --- | --- | --- | --- |
+| **Godot 试玩** | `godot-playtest` | `0.2.7` | 将本地 Godot 工程导出为 Web 版本，在 LudBuild 内直接试玩。 |
+| **Unity 试玩** | `unity-playtest` | `0.3.0` | 将当前 Unity 工程构建为 WebGL，在 LudBuild 内直接试玩。 |
+| **Cocos 试玩** | `cocos-playtest` | `0.1.2` | 将当前 Cocos Creator 3.x 工程构建为 Web 版本，在 LudBuild 内直接试玩。 |
+| **HTML 试玩** | `html-playtest` | `0.3.6` | 零依赖直接试玩纯静态 HTML5 游戏，或自动构建并内嵌试玩 Vite / Phaser / Three.js 等 Web 游戏工程。 |
+
+### 游戏模板（6）
+
+| 插件名称 | 包 ID | 版本 | 功能简介 |
+| --- | --- | --- | --- |
+| **多引擎游戏基础** | `game-develop` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，并检查 Godot 玩法与导出隐患。 |
+| **平台跳跃模板** | `game-starter` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置可替换占位素材。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
+| **RPG 模板** | `rpg-develop` | `0.5.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板，并检查 RPG 常见问题。 |
+| **射击游戏模板** | `shooter-develop` | `0.4.1` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板，并检查瞄准与弹道问题。 |
+| **塔防模板** | `tower-develop` | `0.5.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板，并检查路线与寻路问题。 |
+
+### 策划参谋与工程辅助（5）
+
+| 插件名称 | 包 ID | 版本 | 功能简介 |
+| --- | --- | --- | --- |
+| **动作游戏手感参谋** | `action-game-feel` | `0.2.0` | 渐进式动作手感参谋：提炼帧级机制，事前给帧数预算与状态机配方，按需做源码无阻断体检。 |
+| **游戏数值设计参谋** | `game-balance` | `0.4.0` | 渐进式数值指导与推算参谋：覆盖 7 大数学内核与 26 大题材配方，支持整数曲线推算与体感建议。 |
+| **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
+| **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
+| **游戏服务 SDK** | `gamesdk` | `0.1.0` | 为游戏工程集成账号、成就、云存档、经济系统与联机等在线服务。 |
+
+---
+
+## 搭建你自己的插件库
+
+想为自己的工作室、引擎管线或社区开发专属插件，并在 GitHub、GitLab 或任意 HTTPS 静态站点上托管自己的签名插件源？
+
+我们在 [`skills/`](skills/README.zh-CN.md) 目录下提供了完整的 **开发者教程与 AI Agent Skill**：
+
+- **中文 Skill 与完整教程：** [`skills/create-plugin-repo/SKILL.zh-CN.md`](skills/create-plugin-repo/SKILL.zh-CN.md)
+- **English Skill & Guide:** [`skills/create-plugin-repo/SKILL.md`](skills/create-plugin-repo/SKILL.md)
+- **清单与索引规范参考：** [`manifest-and-index.zh-CN.md`](skills/create-plugin-repo/references/manifest-and-index.zh-CN.md) · [`manifest-and-index.md`](skills/create-plugin-repo/references/manifest-and-index.md)
+- **双语清单示例：** [`examples/lud-plugin.toml`](examples/lud-plugin.toml)
+
+你可以直接把 `skills/create-plugin-repo/` 放入 Claude Code、Codex、Cursor、Antigravity 或自己的工作区中，让 AI 编程助手帮你端到端完成插件初始化、开发、打包、签名和插件库发布。
+
+---
+
+## 仓库目录结构
+
+```text
+.
+├── README.md                                               # 英文插件目录说明
+├── README.zh-CN.md                                         # 简体中文插件目录说明
+├── lud-plugin-index.json                                   # 已签名的插件索引（lud-plugin-index/2）
+├── lud-plugin-index.json.sig                               # 索引独立 Ed25519 签名（lud-plugin-signature/1）
+├── packages/<name>/<name>-<version>[-<target>].ludplugin   # 插件 ZIP 发布包
+├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
+├── icons/<sha256>.png                                      # 内容寻址插件图标
+├── examples/lud-plugin.toml                                # 双语插件清单参考示例
+├── skills/                                                 # 可复用 Agent Skill 与开发教程（中英双语）
+├── catalog-policy.json                                     # 默认目录排除策略
+└── scripts/
+    ├── curate-index.ts                                     # 按 catalog-policy.json 裁剪并重签索引
+    └── verify-index.ts                                     # 校验索引格式、排除项、SHA-256 哈希与 Ed25519 签名
+```
+
+## 安全与校验机制
+
+- **包体完整性：** 每个 `.ludplugin` 均为标准 ZIP 包，包含 `lud-plugin.toml`、`plugin.wasm`（或纯数据模板文件）、`capabilities.json`、`files.json`（`lud-plugin-files/1`）以及可选的 `skills/`、`ui-assets/` 与 `icon.png`。
+- **强密码学锁定：** 每个插件包都附带针对其 SHA-256 摘要的独立 `.sig` 签名（`lud-plugin-signature/1`）；`lud-plugin-index.json` 记录所有包的精确 SHA-256、字节大小与签名者指纹，并对其原始字节进行整体签名。
+- **首次信任锁定：** 官方内置源 `ludbuild` 固定绑定签名者 `18a1aecf37b595eb`。第三方插件源在首次添加时需由用户核对并批准签名者指纹，后续若发生签名密钥更换会被客户端自动拒绝。
+- **最小权限沙箱：** WASI P2 插件在沙箱内运行，只能访问 `lud-plugin.toml` 中明确声明并获批的权限（`read`、`platform`、`exec`、`calls`）。
+
+---
+
+## 维护者发版流程
+
+1. **开发与双语维护：**
+   - 将插件源码仓库并列检出（确保对 `../plugin-kit` 与 `../game-develop/kit` 的本地路径依赖可解析）。
+   - 在 `lud-plugin.toml` 与 `Cargo.toml` 中递增 `version`（不要覆盖已发布的历史版本）。
+   - 确保英文 `[plugin]` 与中文 `[plugin.zh]`（`display_name`、`summary`、`[plugin.zh.ops]`）同步完整，并核对 `cli` 客户端版本兼容范围。
+2. **在插件目录内跑测试并构建 WASI P2 组件：**
+
+   ```sh
+   cargo test
+   cargo build --release --target wasm32-wasip2
+   ```
+
+3. **打包、签名并更新索引**（发布私钥位于 `~/.config/ludbuild-plugins/signing-key.pem`，指纹 `18a1aecf37b595eb`）：
+
+   ```sh
+   # 打包并签名到 packages/<name>/
+   lud-cli plugin pack <plugin-dir> --out ./packages/<name>
+   lud-cli plugin sign ./packages/<name>/<name>-<version>.ludplugin \
+     --key ~/.config/ludbuild-plugins/signing-key.pem
+
+   # 生成并签名 lud-plugin-index.json
+   lud-cli plugin index . --name ludbuild \
+     --key ~/.config/ludbuild-plugins/signing-key.pem
+   ```
+
+   *（在 LudBuild 主仓库中也可使用一键脚本：`bun scripts/release/plugin-repo.ts --repo <本仓库路径> --plugins <插件目录>...`。）*
+
+4. **应用目录策略并做全量校验：**
+
+   ```sh
+   bun scripts/curate-index.ts --key ~/.config/ludbuild-plugins/signing-key.pem
+   bun scripts/verify-index.ts
+   ```
+
+5. **同步更新 `README.md` 与 `README.zh-CN.md`**（如有版本或插件列表变更），提交并推送至 `main`。
+
+> **切勿将签名私钥提交进本仓库。** 随意更换或丢失签名私钥会导致已绑定指纹的客户端拒绝更新。

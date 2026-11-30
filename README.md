@@ -1,90 +1,177 @@
+<div align="center">
+
 # LudBuild Official Plugin Catalog
 
-The official [LudBuild](https://github.com/ludbuild/plugins) plugin catalog, published as a signed plugin source consumed by the LudBuild desktop client and `lud-cli`.
+**Signed WebAssembly & template plugins for the LudBuild AI-native game creation workbench.**
 
-| Source name | Raw index URL | Signer fingerprint (Ed25519) |
-| --- | --- | --- |
-| `ludbuild` | `https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json` | `18a1aecf37b595eb` |
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-## Using this catalog
+[![Plugins](https://img.shields.io/badge/plugins-20_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
+[![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
+[![WIT API](https://img.shields.io/badge/WIT-ludbuild%3Aplugin%400.1.4-0f766e?style=flat-square)](#build-your-own-plugin-catalog)
+[![Ed25519 Signed](https://img.shields.io/badge/Ed25519-18a1aecf37b595eb-0284c7?style=flat-square)](#security--verification)
 
-The LudBuild desktop client ships with this source preconfigured as `ludbuild` and pinned to signer fingerprint `18a1aecf37b595eb`.
+</div>
 
-With `lud-cli`:
+---
+
+This repository hosts the official signed plugin index (`lud-plugin-index.json`), detached Ed25519 signatures (`.sig`), content-addressed icons, and `.ludplugin` release packages consumed by the **LudBuild desktop client** and **`lud-cli`**.
+
+> **Bilingual convention:** All official LudBuild plugin metadata (`[plugin]` + `[plugin.zh]`), documentation, and skills are maintained in both **English** and **Simplified Chinese**.
+
+## Quick Start
+
+### Desktop Client (Built-in)
+
+LudBuild Client **`> 0.2.2`** ships with this catalog preconfigured as the built-in **`ludbuild`** source, pinned to Ed25519 signer fingerprint `18a1aecf37b595eb`. Open **Plugins → Marketplace** in LudBuild to browse and install plugins with one click.
+
+| Field | Value |
+| --- | --- |
+| **Source name** | `ludbuild` |
+| **Raw index URL** | `https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json` |
+| **Signer fingerprint (Ed25519)** | `18a1aecf37b595eb` |
+| **Client compatibility** | `> 0.2.2` (`0.2.3+`) |
+
+### CLI (`lud-cli`)
 
 ```sh
-lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json
+# Browse the official catalog (preconfigured in LudBuild > 0.2.2)
 lud-cli plugin search
+
+# Install a plugin
 lud-cli plugin install godot-export
+
+# Or add the raw index manually on another setup
+lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/refs/heads/main/lud-plugin-index.json --yes
 ```
 
-On first use of a third-party source, `lud-cli` asks you to trust the signer. Verify that the Ed25519 fingerprint is `18a1aecf37b595eb` before confirming. Any subsequent change of signer is refused.
+---
 
-## Repository layout
+## Plugin Catalog
+
+All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
+
+### Engine Tools (5)
+
+| Plugin | ID | Version | Description |
+| --- | --- | --- | --- |
+| **Godot Engine Tools** | `godot-export` | `0.6.6` | Sync LudBuild assets into native Godot resources, check projects, and run headless workflows. |
+| **Unity Engine Tools** | `unity-export` | `0.3.3` | Sync LudBuild assets into native Unity resources, prefabs, and bindings, and check projects. |
+| **Cocos Engine Tools** | `cocos-tool` | `0.3.3` | Sync LudBuild assets into native Cocos Creator resources and check projects. |
+| **Phaser Engine Tools** | `phaser-export` | `0.1.4` | Generate Phaser 3 asset manifests and TypeScript loaders from LudBuild assets. |
+| **PixiJS Engine Tools** | `pixi-export` | `0.1.4` | Generate PixiJS 8 asset manifests, loaders, and optional Three.js bindings. |
+
+### In-App Playtest (4)
+
+| Plugin | ID | Version | Description |
+| --- | --- | --- | --- |
+| **Godot Playtest** | `godot-playtest` | `0.2.7` | Export and play a local Godot project directly inside LudBuild. |
+| **Unity Playtest** | `unity-playtest` | `0.3.0` | Build and play the current Unity project as WebGL inside LudBuild. |
+| **Cocos Playtest** | `cocos-playtest` | `0.1.2` | Build and play the current Cocos Creator 3.x project inside LudBuild. |
+| **HTML Playtest** | `html-playtest` | `0.3.6` | Play static HTML5 games directly, or build and play Phaser / Three.js / Vite web games in LudBuild. |
+
+### Game Templates (6)
+
+| Plugin | ID | Version | Description |
+| --- | --- | --- | --- |
+| **Game Foundation** | `game-develop` | `0.2.1` | General multi-engine starter templates (Godot, Cocos, Unity, Phaser, PixiJS) and Godot gameplay checks. |
+| **Platformer Templates** | `game-starter` | `0.2.1` | Playable platformer starter templates across 5 engines with replaceable placeholder assets. |
+| **Roguelike Templates** | `roguelike-develop` | `0.6.1` | Dungeon, survivors, and action-room roguelike templates across 5 engines with pitfall checks. |
+| **RPG Templates** | `rpg-develop` | `0.5.1` | JRPG, tactics, and action RPG templates across 5 engines, whole-map support, and RPG checks. |
+| **Shooter Templates** | `shooter-develop` | `0.4.1` | FPS/TPS shooter templates across 5 engines with aiming and projectile pitfall checks. |
+| **Tower Defense Templates** | `tower-develop` | `0.5.1` | Fixed-route tower defense templates across 5 engines with route and pathing checks. |
+
+### Advisors & Services (5)
+
+| Plugin | ID | Version | Description |
+| --- | --- | --- | --- |
+| **Action Game Feel Advisor** | `action-game-feel` | `0.2.0` | Frame-level action feel guide, frame-budget solver, and non-blocking combat script checkup. |
+| **Game Balance Advisor** | `game-balance` | `0.4.0` | Numeric design guide, clean-integer curve solver, and player-feel advisor across 26 genres. |
+| **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |
+| **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
+| **Game Service SDK** | `gamesdk` | `0.1.0` | Integrate accounts, achievements, cloud saves, economy, and multiplayer services into your game. |
+
+---
+
+## Build Your Own Plugin Catalog
+
+Want to build plugins for your own studio, engine pipeline, or community and host your own signed plugin source on GitHub, GitLab, or any HTTPS server?
+
+We ship a complete **Developer Guide & AI Agent Skill** under [`skills/`](skills/README.md):
+
+- **English Skill & Guide:** [`skills/create-plugin-repo/SKILL.md`](skills/create-plugin-repo/SKILL.md)
+- **中文 Skill 与教程：** [`skills/create-plugin-repo/SKILL.zh-CN.md`](skills/create-plugin-repo/SKILL.zh-CN.md)
+- **Manifest & Index Reference:** [`manifest-and-index.md`](skills/create-plugin-repo/references/manifest-and-index.md) · [`manifest-and-index.zh-CN.md`](skills/create-plugin-repo/references/manifest-and-index.zh-CN.md)
+- **Reference Manifest Example:** [`examples/lud-plugin.toml`](examples/lud-plugin.toml)
+
+You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Cursor, Antigravity, or your own workspace so an AI coding agent can scaffold, build, sign, and publish your plugin catalog end-to-end.
+
+---
+
+## Repository Layout
 
 ```text
-lud-plugin-index.json                                   signed catalog index (lud-plugin-index/2)
-lud-plugin-index.json.sig                               detached Ed25519 signature (lud-plugin-signature/1)
-packages/<name>/<name>-<version>[-<target>].ludplugin   signed plugin package archive
-packages/<name>/<name>-<version>[-<target>].ludplugin.sig
-icons/<sha256>.png                                      plugin icons, content-addressed
-catalog-policy.json                                     default-catalog exclusion list
-scripts/curate-index.ts                                 apply catalog-policy.json and re-sign index
-scripts/verify-index.ts                                 verify index schema, exclusions, hashes, and signatures
+.
+├── README.md                                               # English catalog overview
+├── README.zh-CN.md                                         # Simplified Chinese catalog overview
+├── lud-plugin-index.json                                   # Signed catalog index (lud-plugin-index/2)
+├── lud-plugin-index.json.sig                               # Detached Ed25519 signature (lud-plugin-signature/1)
+├── packages/<name>/<name>-<version>[-<target>].ludplugin   # Plugin ZIP archive
+├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
+├── icons/<sha256>.png                                      # Content-addressed plugin icons
+├── examples/lud-plugin.toml                                # Bilingual manifest template
+├── skills/                                                 # Reusable Agent skills & developer tutorials (EN + ZH)
+├── catalog-policy.json                                     # Default-catalog exclusion policy
+└── scripts/
+    ├── curate-index.ts                                     # Apply catalog-policy.json and re-sign index
+    └── verify-index.ts                                     # Verify schema, exclusions, SHA-256 hashes, and Ed25519 signatures
 ```
 
-Every `.ludplugin` package is a ZIP archive containing `lud-plugin.toml`, `plugin.wasm` (or contributed template data), `capabilities.json`, `files.json` (`lud-plugin-files/1`), and optional `skills/`, `ui-assets/`, and `icon.png`. Every package is signed with a detached `.sig` (`lud-plugin-signature/1`), and the index records each package's SHA-256 hash, byte size, and signer fingerprint (`18a1aecf37b595eb`).
+## Security & Verification
 
-## Plugin development
+- **Archive integrity:** Every `.ludplugin` package is a ZIP containing `lud-plugin.toml`, `plugin.wasm` (or data-only `lud.template/1` files), `capabilities.json`, `files.json` (`lud-plugin-files/1`), and optional `skills/`, `ui-assets/`, and `icon.png`.
+- **Cryptographic pinning:** Each package carries a detached `.sig` over its SHA-256 digest (`lud-plugin-signature/1`). `lud-plugin-index.json` records every package's exact SHA-256, byte size, and signer fingerprint, and is itself signed over its exact bytes.
+- **First-trust pinning:** Built-in `ludbuild` is pinned to `18a1aecf37b595eb`. Third-party sources ask the user to verify and approve the signer once; any later signer change is automatically rejected.
+- **Sandboxed execution:** WASI P2 components run with least-privilege permissions declared in `lud-plugin.toml` (`read`, `platform`, `exec`, `calls`).
 
-Plugins target the unified LudBuild WIT contract (`ludbuild:plugin@0.1.4`), declare metadata in `lud-plugin.toml`, and build to `wasm32-wasip2` components (or contribute data-only `lud.template/1` templates).
+---
 
-Shared Rust SDKs (checked out beside plugin source repositories):
+## Maintainer Release Workflow
 
-| Shared SDK | Used by |
-| --- | --- |
-| `plugin-kit` (`plugin-api`, `plugin-protocols`, `plugin-guest`) | `assets`, `godot-export`, `unity-export`, `cocos-export`, `phaser-export`, `pixi-export`, `level-design` |
-| `game-develop/kit` | `game-develop`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop` |
-
-Playtest plugins (`godot-playtest`, `unity-playtest`, `cocos-playtest`, `html-playtest`), data/skill plugins (`game-starter`, `action-game-feel`, `game-balance`, `gamesdk`), and engine exporters all conform to:
-
-- Manifest: `lud-plugin.toml` (`#:schema schemas/lud-plugin.schema.json`)
-- WIT package: `ludbuild:plugin@0.1.4`
-- Protocols: `lud.lint/1`, `lud.template/1`
-- Platform read methods: `lud.mirror.nodes`, `lud.mirror.node`, `lud.mirror.locks`
-- Node URI scheme: `ludbuild://<uuid>`
-
-See [examples/lud-plugin.toml](examples/lud-plugin.toml) for a reference manifest.
-
-## Publishing a new version (maintainers)
-
-1. Check out the plugin source repositories side by side (so path dependencies on `../plugin-kit` and `../game-develop/kit` resolve), make your changes, and bump `version` in `lud-plugin.toml` and `Cargo.toml`. A published version is never overwritten.
-2. Verify tests and component build inside the plugin directory:
+1. **Develop & keep bilingual metadata complete:**
+   - Check out plugin source repositories side by side (so local path dependencies on `../plugin-kit` and `../game-develop/kit` resolve).
+   - Bump `version` in `lud-plugin.toml` and `Cargo.toml` (never overwrite an already published version).
+   - Ensure both `[plugin]` (English) and `[plugin.zh]` (`display_name`, `summary`, `[plugin.zh.ops]`) are complete and up to date, and keep `cli` semver compatibility accurate.
+2. **Test and build the WASI P2 component:**
 
    ```sh
    cargo test
    cargo build --release --target wasm32-wasip2
    ```
 
-3. From a LudBuild main repository checkout, with the publisher Ed25519 key at `~/.config/ludbuild-plugins/signing-key.pem` (fingerprint `18a1aecf37b595eb`):
+3. **Pack, sign, and update the catalog** (with the publisher Ed25519 private key at `~/.config/ludbuild-plugins/signing-key.pem`, fingerprint `18a1aecf37b595eb`):
 
    ```sh
-   bun scripts/release/plugin-repo.ts --repo <this checkout> --plugins <plugin-dir>...
+   # Pack and sign into packages/<name>/
+   lud-cli plugin pack <plugin-dir> --out ./packages/<name>
+   lud-cli plugin sign ./packages/<name>/<name>-<version>.ludplugin \
+     --key ~/.config/ludbuild-plugins/signing-key.pem
+
+   # Rebuild and sign lud-plugin-index.json
+   lud-cli plugin index . --name ludbuild \
+     --key ~/.config/ludbuild-plugins/signing-key.pem
    ```
 
-   This packs and signs each new `.ludplugin` version into `packages/`, copies content-addressed icons into `icons/`, and rebuilds `lud-plugin-index.json` + `lud-plugin-index.json.sig`.
-4. Apply `catalog-policy.json` and re-sign the index:
+   *(Or from a LudBuild monorepo checkout: `bun scripts/release/plugin-repo.ts --repo <this-repo> --plugins <plugin-dir>...`.)*
+
+4. **Apply catalog policy & verify everything before pushing:**
 
    ```sh
    bun scripts/curate-index.ts --key ~/.config/ludbuild-plugins/signing-key.pem
-   ```
-
-5. Verify every indexed package hash, signature, schema, signer fingerprint, and exclusion rule:
-
-   ```sh
    bun scripts/verify-index.ts
    ```
 
-6. Review, commit, and push to `https://github.com/ludbuild/plugins`.
+5. **Update both `README.md` and `README.zh-CN.md`** if plugin versions or catalog entries changed, commit, and push to `main`.
 
-Keep the signing private key outside this repository. Never rotate or discard it casually—changing the signer breaks pinned clients.
+> **Never commit private signing keys into this repository.** Rotating or discarding the signing key breaks pinned clients.

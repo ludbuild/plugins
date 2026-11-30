@@ -3,13 +3,18 @@
 name = "example-plugin"
 display_name = "Example Plugin"
 version = "0.1.0"
-summary = "Minimal LudBuild plugin manifest example targeting ludbuild:plugin@0.1.4"
+icon = "icon.png"
+summary = "Minimal bilingual LudBuild plugin manifest example targeting ludbuild:plugin@0.1.4."
 api = "ludbuild:plugin@0.1.4"
+cli = ">0.2.2"
 component = "target/wasm32-wasip2/release/example_plugin.wasm"
 
 [plugin.zh]
 display_name = "示例插件"
-summary = "面向 ludbuild:plugin@0.1.4 的最小 LudBuild 插件清单示例"
+summary = "面向 ludbuild:plugin@0.1.4 的双语 LudBuild 插件清单最小示例。"
+
+[plugin.zh.ops]
+hello = "向当前工程输出一条示例检查结果。"
 
 [permissions]
 read = ["**"]
