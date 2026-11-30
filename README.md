@@ -21,7 +21,8 @@ This repository hosts the official signed plugin index (`lud-plugin-index.json`)
 
 > **Bilingual convention:** All official LudBuild plugin metadata (`[plugin]` + `[plugin.zh]`), documentation, and skills are maintained in both **English** and **Simplified Chinese**.
 
-## Recommended: Use with an AI Agent
+<a id="recommended-use-with-an-ai-agent"></a>
+## 🤖 Recommended: Use with an AI Agent
 
 This repository is **Agent-native** — it ships with [`AGENTS.md`](AGENTS.md) and reusable [`skills/`](skills/README.md) so you don't have to wire everything manually. Hand this repository directly to **LudBuild Agent, Claude Code, Codex, Cursor, or Antigravity** and try prompts like:
 
@@ -32,7 +33,8 @@ This repository is **Agent-native** — it ships with [`AGENTS.md`](AGENTS.md) a
 - **Host a signed plugin catalog for your studio:**
   > *"Use the `create-plugin-repo` skill from `https://github.com/ludbuild/plugins` to set up a signed LudBuild plugin repository on GitHub for my team."*
 
-## Quick Start
+<a id="quick-start"></a>
+## ⚡ Quick Start
 
 ### Desktop Client (Built-in)
 
@@ -60,11 +62,12 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ---
 
-## Plugin Catalog
+<a id="plugin-catalog"></a>
+## 🧩 Plugin Catalog
 
 All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
 
-### Engine Tools (5)
+### 🛠️ Engine Tools (5)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
@@ -74,7 +77,7 @@ All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Phaser Engine Tools** | `phaser-export` | `0.1.4` | Generate Phaser 3 asset manifests and TypeScript loaders from LudBuild assets. |
 | **PixiJS Engine Tools** | `pixi-export` | `0.1.4` | Generate PixiJS 8 asset manifests, loaders, and optional Three.js bindings. |
 
-### In-App Playtest (4)
+### 🎮 In-App Playtest (4)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
@@ -83,7 +86,7 @@ All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Cocos Playtest** | `cocos-playtest` | `0.1.2` | Build and play the current Cocos Creator 3.x project inside LudBuild. |
 | **HTML Playtest** | `html-playtest` | `0.3.6` | Play static HTML5 games directly, or build and play Phaser / Three.js / Vite web games in LudBuild. |
 
-### Game Templates (6)
+### 📦 Game Templates (6)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
@@ -94,7 +97,7 @@ All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Shooter Templates** | `shooter-develop` | `0.4.1` | FPS/TPS shooter templates across 5 engines with aiming and projectile pitfall checks. |
 | **Tower Defense Templates** | `tower-develop` | `0.5.1` | Fixed-route tower defense templates across 5 engines with route and pathing checks. |
 
-### Advisors & Services (5)
+### 🧭 Advisors & Services (5)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
@@ -106,7 +109,8 @@ All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 ---
 
-## Build Your Own Plugin Catalog
+<a id="build-your-own-plugin-catalog"></a>
+## 🏗️ Build Your Own Plugin Catalog
 
 Want to build plugins for your own studio, engine pipeline, or community and host your own signed plugin source on GitHub, GitLab, or any HTTPS server?
 
@@ -121,7 +125,8 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 
 ---
 
-## Repository Layout
+<a id="repository-layout"></a>
+## 📁 Repository Layout
 
 ```text
 .
@@ -141,7 +146,8 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
     └── verify-index.ts                                     # Verify schema, exclusions, SHA-256 hashes, and Ed25519 signatures
 ```
 
-## Security & Verification
+<a id="security--verification"></a>
+## 🔐 Security & Verification
 
 - **Archive integrity:** Every `.ludplugin` package is a ZIP containing `lud-plugin.toml`, `plugin.wasm` (or data-only `lud.template/1` files), `capabilities.json`, `files.json` (`lud-plugin-files/1`), and optional `skills/`, `ui-assets/`, and `icon.png`.
 - **Cryptographic pinning:** Each package carries a detached `.sig` over its SHA-256 digest (`lud-plugin-signature/1`). `lud-plugin-index.json` records every package's exact SHA-256, byte size, and signer fingerprint, and is itself signed over its exact bytes.
@@ -150,7 +156,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 
 ---
 
-## Maintainer Release Workflow
+## 🚀 Maintainer Release Workflow
 
 1. **Develop & keep bilingual metadata complete:**
    - Check out plugin source repositories side by side (so local path dependencies on `../plugin-kit` and `../game-develop/kit` resolve).

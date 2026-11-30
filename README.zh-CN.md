@@ -21,7 +21,8 @@
 
 > **双语维护约定：** 所有 LudBuild 官方插件的清单元数据（`[plugin]` + `[plugin.zh]`）、文档与教程 Skill 均保持 **英文 + 简体中文** 双语同步维护。
 
-## 推荐方式：交给 AI Agent 使用本仓库
+<a id="推荐方式交给-ai-agent-使用本仓库"></a>
+## 🤖 推荐方式：交给 AI Agent 使用本仓库
 
 本仓库原生面向 **AI Agent** 设计，根目录内置 [`AGENTS.md`](AGENTS.md) 导航与 [`skills/`](skills/README.zh-CN.md) 完整教程。你无需手动啃文档，直接把本仓库交给 **LudBuild Agent、Claude Code、Codex、Cursor 或 Antigravity** 即可开箱使用：
 
@@ -32,7 +33,8 @@
 - **为团队搭建私有/社区签名插件库：**
   > *「按照 `https://github.com/ludbuild/plugins` 中的 `create-plugin-repo` Skill，帮我搭建一个带 Ed25519 签名、可发布到 GitHub 的团队插件仓库。」*
 
-## 快速开始
+<a id="快速开始"></a>
+## ⚡ 快速开始
 
 ### 桌面客户端（已内置）
 
@@ -60,11 +62,12 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ---
 
-## 插件目录一览
+<a id="插件目录一览"></a>
+## 🧩 插件目录一览
 
 全部 **20 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
 
-### 引擎工具（5）
+### 🛠️ 引擎工具（5）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
@@ -74,7 +77,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **Phaser 引擎工具** | `phaser-export` | `0.1.4` | 根据 LudBuild 导出资源生成 Phaser 3 资源清单与 TypeScript 加载器。 |
 | **PixiJS 引擎工具** | `pixi-export` | `0.1.4` | 根据 LudBuild 导出资源生成 PixiJS 8 资源清单、加载器及可选 Three.js 绑定。 |
 
-### 应用内试玩（4）
+### 🎮 应用内试玩（4）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
@@ -83,7 +86,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **Cocos 试玩** | `cocos-playtest` | `0.1.2` | 将当前 Cocos Creator 3.x 工程构建为 Web 版本，在 LudBuild 内直接试玩。 |
 | **HTML 试玩** | `html-playtest` | `0.3.6` | 零依赖直接试玩纯静态 HTML5 游戏，或自动构建并内嵌试玩 Vite / Phaser / Three.js 等 Web 游戏工程。 |
 
-### 游戏模板（6）
+### 📦 游戏模板（6）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
@@ -94,7 +97,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **射击游戏模板** | `shooter-develop` | `0.4.1` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板，并检查瞄准与弹道问题。 |
 | **塔防模板** | `tower-develop` | `0.5.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板，并检查路线与寻路问题。 |
 
-### 策划参谋与工程辅助（5）
+### 🧭 策划参谋与工程辅助（5）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
@@ -106,7 +109,8 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ---
 
-## 搭建你自己的插件库
+<a id="搭建你自己的插件库"></a>
+## 🏗️ 搭建你自己的插件库
 
 想为自己的工作室、引擎管线或社区开发专属插件，并在 GitHub、GitLab 或任意 HTTPS 静态站点上托管自己的签名插件源？
 
@@ -121,7 +125,8 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ---
 
-## 仓库目录结构
+<a id="仓库目录结构"></a>
+## 📁 仓库目录结构
 
 ```text
 .
@@ -141,7 +146,8 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
     └── verify-index.ts                                     # 校验索引格式、排除项、SHA-256 哈希与 Ed25519 签名
 ```
 
-## 安全与校验机制
+<a id="安全与校验机制"></a>
+## 🔐 安全与校验机制
 
 - **包体完整性：** 每个 `.ludplugin` 均为标准 ZIP 包，包含 `lud-plugin.toml`、`plugin.wasm`（或纯数据模板文件）、`capabilities.json`、`files.json`（`lud-plugin-files/1`）以及可选的 `skills/`、`ui-assets/` 与 `icon.png`。
 - **强密码学锁定：** 每个插件包都附带针对其 SHA-256 摘要的独立 `.sig` 签名（`lud-plugin-signature/1`）；`lud-plugin-index.json` 记录所有包的精确 SHA-256、字节大小与签名者指纹，并对其原始字节进行整体签名。
@@ -150,7 +156,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ---
 
-## 维护者发版流程
+## 🚀 维护者发版流程
 
 1. **开发与双语维护：**
    - 将插件源码仓库并列检出（确保对 `../plugin-kit` 与 `../game-develop/kit` 的本地路径依赖可解析）。
