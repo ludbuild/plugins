@@ -1,0 +1,11 @@
+{
+  "excluded": [
+    "ai-passport",
+    "cocos",
+    "cocos-export",
+    "gdscript",
+    "godot",
+    "project-notes",
+    "unity"
+  ]
+}

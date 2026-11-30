@@ -1,0 +1,20 @@
+#:schema schemas/lud-plugin.schema.json
+[plugin]
+name = "example-plugin"
+display_name = "Example Plugin"
+version = "0.1.0"
+summary = "Minimal LudBuild plugin manifest example targeting ludbuild:plugin@0.1.4"
+api = "ludbuild:plugin@0.1.4"
+component = "target/wasm32-wasip2/release/example_plugin.wasm"
+
+[plugin.zh]
+display_name = "示例插件"
+summary = "面向 ludbuild:plugin@0.1.4 的最小 LudBuild 插件清单示例"
+
+[permissions]
+read = ["**"]
+platform = "read"
+
+[[skills]]
+topic = "usage"
+path = "docs/usage.md"
