@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-20_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-21_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **20 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+全部 **21 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
 
 ### 🛠️ 引擎工具（5）
 
@@ -97,11 +97,12 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **射击游戏模板** | `shooter-develop` | `0.4.1` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板，并检查瞄准与弹道问题。 |
 | **塔防模板** | `tower-develop` | `0.5.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板，并检查路线与寻路问题。 |
 
-### 🧭 策划参谋与工程辅助（5）
+### 🧭 策划参谋与工程辅助（6）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
 | **动作游戏手感参谋** | `action-game-feel` | `0.2.0` | 渐进式动作手感参谋：提炼帧级机制，事前给帧数预算与状态机配方，按需做源码无阻断体检。 |
+| **游戏音频设计参谋** | `game-audio` | `0.2.0` | 融合《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》五大声景范式：提供渐进式配乐与音效指导、曲目单推算、无缝循环寻优及混音体检。 |
 | **游戏数值设计参谋** | `game-balance` | `0.4.0` | 渐进式数值指导与推算参谋：覆盖 7 大数学内核与 26 大题材配方，支持整数曲线推算与体感建议。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |

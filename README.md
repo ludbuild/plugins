@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-20_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-21_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
+All **21 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
 
 ### 🛠️ Engine Tools (5)
 
@@ -97,11 +97,12 @@ All **20 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Shooter Templates** | `shooter-develop` | `0.4.1` | FPS/TPS shooter templates across 5 engines with aiming and projectile pitfall checks. |
 | **Tower Defense Templates** | `tower-develop` | `0.5.1` | Fixed-route tower defense templates across 5 engines with route and pathing checks. |
 
-### 🧭 Advisors & Services (5)
+### 🧭 Advisors & Services (6)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
 | **Action Game Feel Advisor** | `action-game-feel` | `0.2.0` | Frame-level action feel guide, frame-budget solver, and non-blocking combat script checkup. |
+| **Game Audio & Scoring Advisor** | `game-audio` | `0.2.0` | Progressive-disclosure game music & SFX advisor across 15 genres, cue/matrix planner, seamless loop finder, and mix checkup. |
 | **Game Balance Advisor** | `game-balance` | `0.4.0` | Numeric design guide, clean-integer curve solver, and player-feel advisor across 26 genres. |
 | **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |

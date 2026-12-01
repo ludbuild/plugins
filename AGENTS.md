@@ -20,7 +20,7 @@ This is the official signed plugin catalog for **LudBuild** (`https://github.com
 | Client compatibility | `> 0.2.2` (`0.2.3+`) |
 
 Key paths:
-- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (20 official plugins, full EN + ZH metadata)
+- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (21 official plugins, full EN + ZH metadata)
 - `packages/<name>/<name>-<version>.ludplugin[.sig]` — immutable signed plugin archives
 - `icons/<sha256>.png` — content-addressed plugin icons
 - `skills/create-plugin-repo/` — step-by-step Agent Skill & tutorial (`SKILL.md` / `SKILL.zh-CN.md`) for building custom plugins and third-party plugin repositories
@@ -40,7 +40,7 @@ Key paths:
    - **Cocos Creator 3.x:** `cocos-tool` + `cocos-playtest`
    - **Web (Phaser / PixiJS / Three.js / HTML5):** `phaser-export` / `pixi-export` + `html-playtest`
    - **Starter game templates (5 engines):** `game-develop`, `game-starter`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop`
-   - **Design advisors & services:** `action-game-feel`, `game-balance`, `level-design`, `assets`, `gamesdk`
+   - **Design advisors & services:** `action-game-feel`, `game-audio`, `game-balance`, `level-design`, `assets`, `gamesdk`
 3. Check the user's client version (`lud-cli --version`) — official plugins require LudBuild **`> 0.2.2`**.
 4. Install with `lud-cli plugin install <id>` (always let the user confirm installation prompts in the desktop client; never attempt to bypass confirmation).
 
