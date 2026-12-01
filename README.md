@@ -103,7 +103,7 @@ All **21 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | --- | --- | --- | --- |
 | **Action Game Feel Advisor** | `action-game-feel` | `0.2.0` | Frame-level action feel guide, frame-budget solver, and non-blocking combat script checkup. |
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.2.0` | Progressive-disclosure game music & SFX advisor across 15 genres, cue/matrix planner, seamless loop finder, and mix checkup. |
-| **Game Balance Advisor** | `game-balance` | `0.4.0` | Numeric design guide, clean-integer curve solver, and player-feel advisor across 26 genres. |
+| **Game Balance Advisor** | `game-balance` | `0.6.1` | Progressive-disclosure numeric & macro-scope advisor, domain-aware clean-integer solver, and commercial anti-collapse feel translator across 10 math kernels and 32 genres. |
 | **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **Game Service SDK** | `gamesdk` | `0.1.0` | Integrate accounts, achievements, cloud saves, economy, and multiplayer services into your game. |
