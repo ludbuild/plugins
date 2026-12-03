@@ -102,9 +102,9 @@ All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Action Game Feel Advisor** | `action-game-feel` | `0.4.0` | Frame-level action feel guide across 10 genres (incl. arcade belt-scrollers & Diablo II breakpoints/FHR/walk-run), 25–240Hz frame-budget solver, and non-blocking combat script checkup. |
-| **Game Audio & Scoring Advisor** | `game-audio` | `0.3.0` | Progressive-disclosure game music & SFX advisor across 6 paradigms & 16 genres (incl. Diablo II zone hysteresis, block-resume & loot foley), cue/matrix planner, seamless loop finder, and mix checkup. |
-| **Game Balance Advisor** | `game-balance` | `0.9.0` | Plain-language numeric advisor, clean-integer solver, 9 behind-the-scenes math calculators (matchup counters, fair pricing, pity/drop odds, Markov pacing, ladders, Diablo II hit/mitigation/breakpoints/NoDrop, A/B stats), and multi-table feel checkup across 37 genres. |
+| **Action Game Feel Advisor** | `action-game-feel` | `0.4.1` | Progressive-disclosure frame-level action feel guide across 10 genres (incl. arcade belt-scrollers & Diablo II breakpoints/FHR/walk-run), archetype-authentic 25–240Hz frame-budget solver, and non-blocking combat script checkup. |
+| **Game Audio & Scoring Advisor** | `game-audio` | `0.4.0` | Progressive-disclosure game music & SFX advisor across 7 paradigms & 17 genres (incl. Slay the Spire dual-stack/Round-Robin card foley & Diablo II zone hysteresis/block-resume), engine-tailored cue/matrix planner, seamless loop finder, and mix checkup. |
+| **Game Balance Advisor** | `game-balance` | `0.10.0` | Progressive-disclosure plain-language numeric advisor, domain-authentic integer solver, 10 behind-the-scenes math calculators (matchup counters, fair pricing, pity/drop odds, Markov pacing, ladders, Diablo II hit/mitigation/breakpoints/NoDrop, Slay the Spire blizzard/truncation/shop economy, A/B stats), and multi-table feel checkup across 37 genres. |
 | **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **Game Service SDK** | `gamesdk` | `0.1.0` | Integrate accounts, achievements, cloud saves, economy, and multiplayer services into your game. |
