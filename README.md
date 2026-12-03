@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-21_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-22_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,13 +65,13 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **21 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
+All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
 
 ### 🛠️ Engine Tools (5)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Godot Engine Tools** | `godot-export` | `0.6.6` | Sync LudBuild assets into native Godot resources, check projects, and run headless workflows. |
+| **Godot Engine Tools** | `godot-export` | `0.7.0` | Sync LudBuild assets (including prop kits and sprite collision/stature metadata) into native Godot resources, check projects, and run headless workflows. |
 | **Unity Engine Tools** | `unity-export` | `0.3.3` | Sync LudBuild assets into native Unity resources, prefabs, and bindings, and check projects. |
 | **Cocos Engine Tools** | `cocos-tool` | `0.3.3` | Sync LudBuild assets into native Cocos Creator resources and check projects. |
 | **Phaser Engine Tools** | `phaser-export` | `0.1.4` | Generate Phaser 3 asset manifests and TypeScript loaders from LudBuild assets. |
@@ -86,10 +86,11 @@ All **21 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Cocos Playtest** | `cocos-playtest` | `0.1.2` | Build and play the current Cocos Creator 3.x project inside LudBuild. |
 | **HTML Playtest** | `html-playtest` | `0.3.6` | Play static HTML5 games directly, or build and play Phaser / Three.js / Vite web games in LudBuild. |
 
-### 📦 Game Templates (6)
+### 📦 Game Templates (7)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.1.0` | Godot 4 2.5D belt-scroller beat-'em-up templates, 3-axis arcade combat kit, and action combat pitfall checks. |
 | **Game Foundation** | `game-develop` | `0.2.1` | General multi-engine starter templates (Godot, Cocos, Unity, Phaser, PixiJS) and Godot gameplay checks. |
 | **Platformer Templates** | `game-starter` | `0.2.1` | Playable platformer starter templates across 5 engines with replaceable placeholder assets. |
 | **Roguelike Templates** | `roguelike-develop` | `0.6.1` | Dungeon, survivors, and action-room roguelike templates across 5 engines with pitfall checks. |

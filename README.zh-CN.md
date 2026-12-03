@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-21_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-22_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,13 +65,13 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **21 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+全部 **22 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
 
 ### 🛠️ 引擎工具（5）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.6.6` | 将 LudBuild 资源同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
+| **Godot 引擎工具** | `godot-export` | `0.7.0` | 将 LudBuild 资源（含物件套件及帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
 | **Unity 引擎工具** | `unity-export` | `0.3.3` | 将 LudBuild 资源同步为 Unity 原生资源、预制体与绑定代码，并检查工程问题。 |
 | **Cocos 引擎工具** | `cocos-tool` | `0.3.3` | 将 LudBuild 资源同步为 Cocos Creator 原生资源，并检查工程问题。 |
 | **Phaser 引擎工具** | `phaser-export` | `0.1.4` | 根据 LudBuild 导出资源生成 Phaser 3 资源清单与 TypeScript 加载器。 |
@@ -86,10 +86,11 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **Cocos 试玩** | `cocos-playtest` | `0.1.2` | 将当前 Cocos Creator 3.x 工程构建为 Web 版本，在 LudBuild 内直接试玩。 |
 | **HTML 试玩** | `html-playtest` | `0.3.6` | 零依赖直接试玩纯静态 HTML5 游戏，或自动构建并内嵌试玩 Vite / Phaser / Three.js 等 Web 游戏工程。 |
 
-### 📦 游戏模板（6）
+### 📦 游戏模板（7）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
+| **横版清版动作模板** | `beatemup-develop` | `0.1.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程，注入指令缓冲/三轴判定盒/锁屏波次套件，并检查动作手感隐患。 |
 | **多引擎游戏基础** | `game-develop` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，并检查 Godot 玩法与导出隐患。 |
 | **平台跳跃模板** | `game-starter` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
