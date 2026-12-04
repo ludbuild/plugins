@@ -71,11 +71,11 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.7.0` | 将 LudBuild 资源（含物件套件及帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
-| **Unity 引擎工具** | `unity-export` | `0.3.3` | 将 LudBuild 资源同步为 Unity 原生资源、预制体与绑定代码，并检查工程问题。 |
-| **Cocos 引擎工具** | `cocos-tool` | `0.3.3` | 将 LudBuild 资源同步为 Cocos Creator 原生资源，并检查工程问题。 |
-| **Phaser 引擎工具** | `phaser-export` | `0.1.4` | 根据 LudBuild 导出资源生成 Phaser 3 资源清单与 TypeScript 加载器。 |
-| **PixiJS 引擎工具** | `pixi-export` | `0.1.4` | 根据 LudBuild 导出资源生成 PixiJS 8 资源清单、加载器及可选 Three.js 绑定。 |
+| **Godot 引擎工具** | `godot-export` | `0.8.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、物件套件、帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
+| **Unity 引擎工具** | `unity-export` | `0.4.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时）同步为 Unity 原生资源、预制体与绑定代码，并检查工程问题。 |
+| **Cocos 引擎工具** | `cocos-tool` | `0.4.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时）同步为 Cocos Creator 原生资源，并检查工程问题。 |
+| **Phaser 引擎工具** | `phaser-export` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置播放器）生成 Phaser 3 资源清单与 TypeScript 加载器。 |
+| **PixiJS 引擎工具** | `pixi-export` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置 MeshGeometry 播放器）生成 PixiJS 8 资源清单、加载器及可选 Three.js 绑定。 |
 
 ### 🎮 应用内试玩（4）
 

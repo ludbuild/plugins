@@ -71,11 +71,11 @@ All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Godot Engine Tools** | `godot-export` | `0.7.0` | Sync LudBuild assets (including prop kits and sprite collision/stature metadata) into native Godot resources, check projects, and run headless workflows. |
-| **Unity Engine Tools** | `unity-export` | `0.3.3` | Sync LudBuild assets into native Unity resources, prefabs, and bindings, and check projects. |
-| **Cocos Engine Tools** | `cocos-tool` | `0.3.3` | Sync LudBuild assets into native Cocos Creator resources and check projects. |
-| **Phaser Engine Tools** | `phaser-export` | `0.1.4` | Generate Phaser 3 asset manifests and TypeScript loaders from LudBuild assets. |
-| **PixiJS Engine Tools** | `pixi-export` | `0.1.4` | Generate PixiJS 8 asset manifests, loaders, and optional Three.js bindings. |
+| **Godot Engine Tools** | `godot-export` | `0.8.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in GDScript runtime, prop kits, and sprite collision/stature metadata) into native Godot resources, check projects, and run headless workflows. |
+| **Unity Engine Tools** | `unity-export` | `0.4.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in C# runtime) into native Unity resources, prefabs, and bindings, and check projects. |
+| **Cocos Engine Tools** | `cocos-tool` | `0.4.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in TypeScript runtime) into native Cocos Creator resources and check projects. |
+| **Phaser Engine Tools** | `phaser-export` | `0.2.0` | Generate Phaser 3 asset manifests and TypeScript loaders (including Spine 4.2 skeletal animations with built-in player) from LudBuild assets. |
+| **PixiJS Engine Tools** | `pixi-export` | `0.2.0` | Generate PixiJS 8 asset manifests, loaders (including Spine 4.2 skeletal animations with built-in MeshGeometry player), and optional Three.js bindings. |
 
 ### 🎮 In-App Playtest (4)
 
