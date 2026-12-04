@@ -20,7 +20,7 @@ This is the official signed plugin catalog for **LudBuild** (`https://github.com
 | Client compatibility | `> 0.2.2` (`0.2.3+`) |
 
 Key paths:
-- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (22 official plugins, full EN + ZH metadata)
+- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (17 official plugins, full EN + ZH metadata)
 - `packages/<name>/<name>-<version>.ludplugin[.sig]` — immutable signed plugin archives
 - `icons/<sha256>.png` — content-addressed plugin icons
 - `skills/create-plugin-repo/` — step-by-step Agent Skill & tutorial (`SKILL.md` / `SKILL.zh-CN.md`) for building custom plugins and third-party plugin repositories
@@ -35,10 +35,10 @@ Key paths:
 
 1. Inspect `lud-plugin-index.json` (or run `lud-cli plugin search --json`) to inspect the latest plugin IDs, versions, `cli` compatibility, and capabilities.
 2. Match the user's engine or workflow:
-   - **Godot:** `godot-export` + `godot-playtest`
-   - **Unity:** `unity-export` + `unity-playtest`
-   - **Cocos Creator 3.x:** `cocos-tool` + `cocos-playtest`
-   - **Web (Phaser / PixiJS / Three.js / HTML5):** `phaser-export` / `pixi-export` + `html-playtest`
+   - **Godot:** `godot-export` (sync + lint + headless + in-app playtest)
+   - **Unity:** `unity-export` (sync + lint + WebGL playtest)
+   - **Cocos Creator 3.x:** `cocos-tool` (sync + lint + web playtest)
+   - **Web (Phaser / PixiJS / Three.js / HTML5):** `web-tool` (Phaser 3 / PixiJS 8 sync + HTML5/Web playtest)
    - **Starter game templates:** `beatemup-develop`, `game-develop`, `game-starter`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop`
    - **Design advisors & services:** `action-game-feel`, `game-audio`, `game-balance`, `level-design`, `assets`, `gamesdk`
 3. Check the user's client version (`lud-cli --version`) — official plugins require LudBuild **`> 0.2.2`**.

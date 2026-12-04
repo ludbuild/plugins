@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-22_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-17_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,26 +65,16 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **22 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+全部 **17 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
 
-### 🛠️ 引擎工具（5）
-
-| 插件名称 | 包 ID | 版本 | 功能简介 |
-| --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.8.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、物件套件、帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题并支持无头导入与运行。 |
-| **Unity 引擎工具** | `unity-export` | `0.4.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时）同步为 Unity 原生资源、预制体与绑定代码，并检查工程问题。 |
-| **Cocos 引擎工具** | `cocos-tool` | `0.4.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时）同步为 Cocos Creator 原生资源，并检查工程问题。 |
-| **Phaser 引擎工具** | `phaser-export` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置播放器）生成 Phaser 3 资源清单与 TypeScript 加载器。 |
-| **PixiJS 引擎工具** | `pixi-export` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置 MeshGeometry 播放器）生成 PixiJS 8 资源清单、加载器及可选 Three.js 绑定。 |
-
-### 🎮 应用内试玩（4）
+### 🛠️ 引擎工具与试玩（4）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 试玩** | `godot-playtest` | `0.2.7` | 将本地 Godot 工程导出为 Web 版本，在 LudBuild 内直接试玩。 |
-| **Unity 试玩** | `unity-playtest` | `0.3.0` | 将当前 Unity 工程构建为 WebGL，在 LudBuild 内直接试玩。 |
-| **Cocos 试玩** | `cocos-playtest` | `0.1.2` | 将当前 Cocos Creator 3.x 工程构建为 Web 版本，在 LudBuild 内直接试玩。 |
-| **HTML 试玩** | `html-playtest` | `0.3.6` | 零依赖直接试玩纯静态 HTML5 游戏，或自动构建并内嵌试玩 Vite / Phaser / Three.js 等 Web 游戏工程。 |
+| **Godot 引擎工具** | `godot-export` | `0.9.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、物件套件、帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题、执行无头工作流，并支持一键导出在 LudBuild 内直接试玩。 |
+| **Unity 引擎工具** | `unity-export` | `0.5.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题，并支持构建 WebGL 在 LudBuild 内直接试玩。 |
+| **Cocos 引擎工具** | `cocos-tool` | `0.5.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时）同步为 Cocos Creator 3.x 原生资源，检查工程问题，并支持构建 Web 版本在 LudBuild 内直接试玩。 |
+| **Web 引擎工具** | `web-tool` | `0.1.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置播放器）生成 Phaser 3 或 PixiJS 8（含可选 Three.js 桥接）资源清单与 TypeScript 加载器，并支持零依赖或自动构建内嵌试玩 HTML5 / Web 游戏。 |
 
 ### 📦 游戏模板（7）
 

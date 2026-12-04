@@ -3,9 +3,15 @@
     "ai-passport",
     "cocos",
     "cocos-export",
+    "cocos-playtest",
     "gdscript",
     "godot",
+    "godot-playtest",
+    "html-playtest",
+    "phaser-export",
+    "pixi-export",
     "project-notes",
-    "unity"
+    "unity",
+    "unity-playtest"
   ]
 }

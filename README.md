@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-22_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-17_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,26 +65,16 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
+All **17 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
 
-### 🛠️ Engine Tools (5)
-
-| Plugin | ID | Version | Description |
-| --- | --- | --- | --- |
-| **Godot Engine Tools** | `godot-export` | `0.8.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in GDScript runtime, prop kits, and sprite collision/stature metadata) into native Godot resources, check projects, and run headless workflows. |
-| **Unity Engine Tools** | `unity-export` | `0.4.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in C# runtime) into native Unity resources, prefabs, and bindings, and check projects. |
-| **Cocos Engine Tools** | `cocos-tool` | `0.4.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in TypeScript runtime) into native Cocos Creator resources and check projects. |
-| **Phaser Engine Tools** | `phaser-export` | `0.2.0` | Generate Phaser 3 asset manifests and TypeScript loaders (including Spine 4.2 skeletal animations with built-in player) from LudBuild assets. |
-| **PixiJS Engine Tools** | `pixi-export` | `0.2.0` | Generate PixiJS 8 asset manifests, loaders (including Spine 4.2 skeletal animations with built-in MeshGeometry player), and optional Three.js bindings. |
-
-### 🎮 In-App Playtest (4)
+### 🛠️ Engine Tools & Playtest (4)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Godot Playtest** | `godot-playtest` | `0.2.7` | Export and play a local Godot project directly inside LudBuild. |
-| **Unity Playtest** | `unity-playtest` | `0.3.0` | Build and play the current Unity project as WebGL inside LudBuild. |
-| **Cocos Playtest** | `cocos-playtest` | `0.1.2` | Build and play the current Cocos Creator 3.x project inside LudBuild. |
-| **HTML Playtest** | `html-playtest` | `0.3.6` | Play static HTML5 games directly, or build and play Phaser / Three.js / Vite web games in LudBuild. |
+| **Godot Engine Tools** | `godot-export` | `0.9.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in GDScript runtime, prop kits, and sprite collision/stature metadata) into native Godot resources, check projects, run headless workflows, and playtest Godot games inside LudBuild. |
+| **Unity Engine Tools** | `unity-export` | `0.5.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in C# runtime) into native Unity resources, prefabs, and bindings, check projects, and build/playtest Unity games as WebGL inside LudBuild. |
+| **Cocos Engine Tools** | `cocos-tool` | `0.5.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in TypeScript runtime) into native Cocos Creator 3.x resources, check projects, and build/playtest inside LudBuild. |
+| **Web Engine Tools** | `web-tool` | `0.1.0` | Generate Phaser 3 or PixiJS 8 (+ optional Three.js) asset manifests and TypeScript loaders (including Spine 4.2 skeletal animations with built-in runtimes), and playtest static HTML5 or Vite/Phaser/PixiJS/Three.js web games inside LudBuild. |
 
 ### 📦 Game Templates (7)
 
