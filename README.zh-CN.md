@@ -90,9 +90,9 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.1.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程，注入指令缓冲/三轴判定盒/锁屏波次套件，并检查动作手感隐患。 |
-| **多引擎游戏基础** | `game-develop` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，并检查 Godot 玩法与导出隐患。 |
-| **平台跳跃模板** | `game-starter` | `0.2.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置可替换占位素材。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.2.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程，内置 Spine 4.2 原生桥接、独立地面柔边阴影与指令缓冲/三轴判定盒/锁屏波次套件，并检查动作手感隐患。 |
+| **多引擎游戏基础** | `game-develop` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
+| **平台跳跃模板** | `game-starter` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置射线贴地接触阴影（Godot）与可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
 | **RPG 模板** | `rpg-develop` | `0.5.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板，并检查 RPG 常见问题。 |
 | **射击游戏模板** | `shooter-develop` | `0.4.1` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板，并检查瞄准与弹道问题。 |
@@ -102,7 +102,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **动作游戏手感参谋** | `action-game-feel` | `0.4.1` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派（含《三国战纪》街机清版与《暗黑破坏神 2》帧挡位/FHR/走跑取舍），支持按流派定制的 25–240Hz 帧数预算推算与源码无阻断体检。 |
+| **动作游戏手感参谋** | `action-game-feel` | `0.4.2` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派（含《三国战纪》街机清版、2D/2.5D 脚底阴影可读性与《暗黑破坏神 2》帧挡位/FHR/走跑取舍），支持按流派定制的 25–240Hz 帧数预算推算与源码无阻断体检。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
 | **游戏数值设计参谋** | `game-balance` | `0.10.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验），支持分品类干净整数建表与全维度表格体检。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |

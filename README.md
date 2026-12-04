@@ -90,9 +90,9 @@ All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.1.0` | Godot 4 2.5D belt-scroller beat-'em-up templates, 3-axis arcade combat kit, and action combat pitfall checks. |
-| **Game Foundation** | `game-develop` | `0.2.1` | General multi-engine starter templates (Godot, Cocos, Unity, Phaser, PixiJS) and Godot gameplay checks. |
-| **Platformer Templates** | `game-starter` | `0.2.1` | Playable platformer starter templates across 5 engines with replaceable placeholder assets. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.2.0` | Godot 4 2.5D belt-scroller beat-'em-up templates with native Spine 4.2 bridge & decoupled soft ground shadows, 3-axis arcade combat kit, and action combat pitfall checks. |
+| **Game Foundation** | `game-develop` | `0.2.2` | General multi-engine starter templates (Godot, Cocos, Unity, Phaser, PixiJS), Spine & 2D contact shadow guidelines, and Godot gameplay checks. |
+| **Platformer Templates** | `game-starter` | `0.2.2` | Playable platformer starter templates across 5 engines with raycast-grounded contact shadow (Godot) and replaceable placeholder assets. |
 | **Roguelike Templates** | `roguelike-develop` | `0.6.1` | Dungeon, survivors, and action-room roguelike templates across 5 engines with pitfall checks. |
 | **RPG Templates** | `rpg-develop` | `0.5.1` | JRPG, tactics, and action RPG templates across 5 engines, whole-map support, and RPG checks. |
 | **Shooter Templates** | `shooter-develop` | `0.4.1` | FPS/TPS shooter templates across 5 engines with aiming and projectile pitfall checks. |
@@ -102,7 +102,7 @@ All **22 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Action Game Feel Advisor** | `action-game-feel` | `0.4.1` | Progressive-disclosure frame-level action feel guide across 10 genres (incl. arcade belt-scrollers & Diablo II breakpoints/FHR/walk-run), archetype-authentic 25–240Hz frame-budget solver, and non-blocking combat script checkup. |
+| **Action Game Feel Advisor** | `action-game-feel` | `0.4.2` | Progressive-disclosure frame-level action feel guide across 10 genres (incl. arcade belt-scrollers, 2D/2.5D ground-shadow readability & Diablo II breakpoints/FHR/walk-run), archetype-authentic 25–240Hz frame-budget solver, and non-blocking combat script checkup. |
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.4.0` | Progressive-disclosure game music & SFX advisor across 7 paradigms & 17 genres (incl. Slay the Spire dual-stack/Round-Robin card foley & Diablo II zone hysteresis/block-resume), engine-tailored cue/matrix planner, seamless loop finder, and mix checkup. |
 | **Game Balance Advisor** | `game-balance` | `0.10.0` | Progressive-disclosure plain-language numeric advisor, domain-authentic integer solver, 10 behind-the-scenes math calculators (matchup counters, fair pricing, pity/drop odds, Markov pacing, ladders, Diablo II hit/mitigation/breakpoints/NoDrop, Slay the Spire blizzard/truncation/shop economy, A/B stats), and multi-table feel checkup across 37 genres. |
 | **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |
