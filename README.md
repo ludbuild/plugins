@@ -71,16 +71,16 @@ All **17 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Godot Engine Tools** | `godot-export` | `0.9.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in GDScript runtime, prop kits, and sprite collision/stature metadata) into native Godot resources, check projects, run headless workflows, and playtest Godot games inside LudBuild. |
-| **Unity Engine Tools** | `unity-export` | `0.5.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in C# runtime) into native Unity resources, prefabs, and bindings, check projects, and build/playtest Unity games as WebGL inside LudBuild. |
-| **Cocos Engine Tools** | `cocos-tool` | `0.5.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in TypeScript runtime) into native Cocos Creator 3.x resources, check projects, and build/playtest inside LudBuild. |
-| **Web Engine Tools** | `web-tool` | `0.1.0` | Generate Phaser 3 or PixiJS 8 (+ optional Three.js) asset manifests and TypeScript loaders (including Spine 4.2 skeletal animations with built-in runtimes), and playtest static HTML5 or Vite/Phaser/PixiJS/Three.js web games inside LudBuild. |
+| **Godot Engine Tools** | `godot-export` | `0.10.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in GDScript runtime, combat/jump clip timings & weapon socket fallback, whole-map walkable Z-band, prop kits, and sprite collision/stature metadata) into native Godot resources, check projects, run headless workflows, and playtest Godot games inside LudBuild. |
+| **Unity Engine Tools** | `unity-export` | `0.6.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in C# runtime, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Unity resources, prefabs, and bindings, check projects, and build/playtest Unity games as WebGL inside LudBuild. |
+| **Cocos Engine Tools** | `cocos-tool` | `0.6.0` | Sync LudBuild assets (including Spine 4.2 skeletal animations with built-in TypeScript runtime, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Cocos Creator 3.x resources, check projects, and build/playtest inside LudBuild. |
+| **Web Engine Tools** | `web-tool` | `0.2.0` | Generate Phaser 3 or PixiJS 8 (+ optional Three.js) asset manifests and TypeScript loaders (including Spine 4.2 skeletal animations with clip timings, socket fallback & whole-map walkable Z-band), and playtest static HTML5 or Vite/Phaser/PixiJS/Three.js web games inside LudBuild. |
 
 ### 📦 Game Templates (7)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.2.0` | Godot 4 2.5D belt-scroller beat-'em-up templates with native Spine 4.2 bridge & decoupled soft ground shadows, 3-axis arcade combat kit, and action combat pitfall checks. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.3.0` | Godot 4 2.5D belt-scroller beat-'em-up templates (Knights of Valor paradigm: 3-phase locked-inertia jumps, on-hit cancel, first-hit hitstop gate, enemy move separation, Spine `lud_clip_timings` & whole-map `wf_walk_z_band` bridge, automated feel probe) and 9 action combat pitfall checks. |
 | **Game Foundation** | `game-develop` | `0.2.2` | General multi-engine starter templates (Godot, Cocos, Unity, Phaser, PixiJS), Spine & 2D contact shadow guidelines, and Godot gameplay checks. |
 | **Platformer Templates** | `game-starter` | `0.2.2` | Playable platformer starter templates across 5 engines with raycast-grounded contact shadow (Godot) and replaceable placeholder assets. |
 | **Roguelike Templates** | `roguelike-develop` | `0.6.1` | Dungeon, survivors, and action-room roguelike templates across 5 engines with pitfall checks. |
@@ -92,7 +92,7 @@ All **17 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Action Game Feel Advisor** | `action-game-feel` | `0.4.2` | Progressive-disclosure frame-level action feel guide across 10 genres (incl. arcade belt-scrollers, 2D/2.5D ground-shadow readability & Diablo II breakpoints/FHR/walk-run), archetype-authentic 25–240Hz frame-budget solver, and non-blocking combat script checkup. |
+| **Action Game Feel Advisor** | `action-game-feel` | `0.5.0` | Progressive-disclosure frame-level action feel guide across 10 genres (incl. KOV arcade belt-scrollers, 2D/2.5D ground-shadow readability & Diablo II breakpoints/FHR/walk-run), archetype-authentic 25–240Hz frame-budget solver, and non-blocking combat script checkup (3-phase jump, hurt buffer clear, enemy startup & Spine timing sync). |
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.4.0` | Progressive-disclosure game music & SFX advisor across 7 paradigms & 17 genres (incl. Slay the Spire dual-stack/Round-Robin card foley & Diablo II zone hysteresis/block-resume), engine-tailored cue/matrix planner, seamless loop finder, and mix checkup. |
 | **Game Balance Advisor** | `game-balance` | `0.10.0` | Progressive-disclosure plain-language numeric advisor, domain-authentic integer solver, 10 behind-the-scenes math calculators (matchup counters, fair pricing, pity/drop odds, Markov pacing, ladders, Diablo II hit/mitigation/breakpoints/NoDrop, Slay the Spire blizzard/truncation/shop economy, A/B stats), and multi-table feel checkup across 37 genres. |
 | **Level Design Advisor** | `level-design` | `0.1.0` | Analyze exported maps for spatial topology, clearance, pacing, and route balance. |

@@ -71,16 +71,16 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.9.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、物件套件、帧动画碰撞框、事件与人物净高元数据）同步为 Godot 原生资源，检查工程问题、执行无头工作流，并支持一键导出在 LudBuild 内直接试玩。 |
-| **Unity 引擎工具** | `unity-export` | `0.5.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题，并支持构建 WebGL 在 LudBuild 内直接试玩。 |
-| **Cocos 引擎工具** | `cocos-tool` | `0.5.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时）同步为 Cocos Creator 3.x 原生资源，检查工程问题，并支持构建 Web 版本在 LudBuild 内直接试玩。 |
-| **Web 引擎工具** | `web-tool` | `0.1.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画及内置播放器）生成 Phaser 3 或 PixiJS 8（含可选 Three.js 桥接）资源清单与 TypeScript 加载器，并支持零依赖或自动构建内嵌试玩 HTML5 / Web 游戏。 |
+| **Godot 引擎工具** | `godot-export` | `0.10.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、动作打击/跳跃时间窗与武器挂点回退、整图可行走纵深带、物件套件与帧动画碰撞框/净高元数据）同步为 Godot 原生资源，检查工程问题、执行无头工作流，并支持一键导出在 LudBuild 内直接试玩。 |
+| **Unity 引擎工具** | `unity-export` | `0.6.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时、动作时间窗与武器挂点回退、整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题，并支持构建 WebGL 在 LudBuild 内直接试玩。 |
+| **Cocos 引擎工具** | `cocos-tool` | `0.6.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时、动作时间窗与武器挂点回退、整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题，并支持构建 Web 版本在 LudBuild 内直接试玩。 |
+| **Web 引擎工具** | `web-tool` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画动作时间窗、挂点回退与整图纵深带）生成 Phaser 3 或 PixiJS 8（含可选 Three.js 桥接）资源清单与 TypeScript 加载器，并支持零依赖或自动构建内嵌试玩 HTML5 / Web 游戏。 |
 
 ### 📦 游戏模板（7）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.2.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程，内置 Spine 4.2 原生桥接、独立地面柔边阴影与指令缓冲/三轴判定盒/锁屏波次套件，并检查动作手感隐患。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.3.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程（三段跳锁空中惯性、命中取消、群怪首中顿帧锁、敌我招式分离、Spine `lud_clip_timings` 与整图纵深带桥接及 19 项自动化手感探针），并内置 9 项动作手感隐患检查。 |
 | **多引擎游戏基础** | `game-develop` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
 | **平台跳跃模板** | `game-starter` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置射线贴地接触阴影（Godot）与可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
@@ -92,7 +92,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **动作游戏手感参谋** | `action-game-feel` | `0.4.2` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派（含《三国战纪》街机清版、2D/2.5D 脚底阴影可读性与《暗黑破坏神 2》帧挡位/FHR/走跑取舍），支持按流派定制的 25–240Hz 帧数预算推算与源码无阻断体检。 |
+| **动作游戏手感参谋** | `action-game-feel` | `0.5.0` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派（含《三国战纪》街机清版三段跳/受击清缓冲/敌我分离/Spine 时间窗对齐、2D/2.5D 脚底阴影可读性与《暗黑破坏神 2》帧挡位/FHR/走跑取舍），支持 25–240Hz 帧数预算推算与源码无阻断体检。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
 | **游戏数值设计参谋** | `game-balance` | `0.10.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验），支持分品类干净整数建表与全维度表格体检。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
