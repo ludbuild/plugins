@@ -80,7 +80,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.3.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程（三段跳锁空中惯性、命中取消、群怪首中顿帧锁、敌我招式分离、Spine `lud_clip_timings` 与整图纵深带桥接及 19 项自动化手感探针），并内置 9 项动作手感隐患检查。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.4.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程（三段跳锁空中惯性、命中取消、群怪首中顿帧锁、敌我招式分离、Spine `lud_clip_timings` 与整图纵深带桥接、`JuiceBus` + `balance/feel_profile.json` 零重构建实时热调、25 项自动化手感探针与 200ms 类人试玩 Bot 评测器），并内置 9 项动作手感隐患检查。 |
 | **多引擎游戏基础** | `game-develop` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
 | **平台跳跃模板** | `game-starter` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置射线贴地接触阴影（Godot）与可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
@@ -92,7 +92,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **动作游戏手感参谋** | `action-game-feel` | `0.5.0` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派（含《三国战纪》街机清版三段跳/受击清缓冲/敌我分离/Spine 时间窗对齐、2D/2.5D 脚底阴影可读性与《暗黑破坏神 2》帧挡位/FHR/走跑取舍），支持 25–240Hz 帧数预算推算与源码无阻断体检。 |
+| **动作游戏手感参谋** | `action-game-feel` | `0.6.0` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派，提供逆向动力学与招式帧优求解器（`solve`）、MAP-Elites 五风格手感菜单生成器（`palette`）、25–240Hz 帧数预算推算（`preset`）与源码无阻断体检（`review`）。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
 | **游戏数值设计参谋** | `game-balance` | `0.10.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验），支持分品类干净整数建表与全维度表格体检。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
