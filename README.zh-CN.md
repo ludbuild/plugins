@@ -80,7 +80,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.5.2` | 创建完整三国战纪范式 Godot 4 2.5D 横版清版动作工程（模块化 `fighter_*.gd` 角色拆分、全表驱动精准弹反含连按防刷衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、多方向受身与倒地快起、`hitChain` 5 击保护、气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、含持盾/弩手/火弹的六类敌兵、多招式 Boss 与 Hit-Drop 掉宝、周期地刺/喷火盆机关、`JuiceBus` 自描述 `window.__ludFeel` 手感调整面板、`LudInput` 多品牌手柄与动态按键提示、59 项手感探针与 200ms 类人试玩评测），并内置 10 项动作与 CSV `keep` 隐患检查。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.6.0` | 创建完整三国战纪范式多引擎 2.5D 横版清版动作工程（全覆盖 Godot 4、Cocos Creator 3.8、Unity 6、Phaser 3、PixiJS v8 五大引擎：三轴判定盒、12 帧顿帧安全输入缓冲、精准弹反含防连按衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、多方向受身与倒地快起、`hitChain` 5 击保护、气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、含持盾/弩手/火弹的六类敌兵与 Boss 锁屏波次、周期机关与可破坏物件、自描述 `window.__ludFeel` 实时手感面板、`LudInput` 多品牌手柄与动态按键提示、规则单测与 200ms 类人 Bot 评测），并内置 10 项 Godot 动作与 CSV `keep` 隐患检查。 |
 | **多引擎游戏基础** | `game-develop` | `0.2.4` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板（内置 `window.__ludFeel` 实时手感调整面板与 `LudInput` 多品牌手柄及动态按键提示），含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
 | **平台跳跃模板** | `game-starter` | `0.2.4` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置 `window.__ludFeel` 实时跳跃手感调整面板（移速、起跳初速、重力、土狼时间）、`LudInput` 多品牌手柄与动态按键提示、射线贴地接触阴影（Godot）与可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.3` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板（内置分流派 `window.__ludFeel` 实时手感调整面板与 `LudInput` 多品牌手柄及动态按键提示）。 |
