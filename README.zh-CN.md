@@ -80,7 +80,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.4.0` | 创建三国战纪式 Godot 4 2.5D 横版清版动作工程（三段跳锁空中惯性、命中取消、群怪首中顿帧锁、敌我招式分离、Spine `lud_clip_timings` 与整图纵深带桥接、`JuiceBus` + `balance/feel_profile.json` 零重构建实时热调、25 项自动化手感探针与 200ms 类人试玩 Bot 评测器），并内置 9 项动作手感隐患检查。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.5.0` | 创建完整三国战纪范式 Godot 4 2.5D 横版清版动作工程（模块化 `fighter_*.gd` 角色拆分、全表驱动精准弹反含连按防刷衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、多方向受身与倒地快起、`hitChain` 5 击保护、气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、含持盾/弩手/火弹的六类敌兵、多招式 Boss 与 Hit-Drop 掉宝、周期地刺/喷火盆机关、`JuiceBus` 实时热调、33 项手感探针与 200ms 类人试玩评测），并内置 10 项动作与 CSV `keep` 隐患检查。 |
 | **多引擎游戏基础** | `game-develop` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
 | **平台跳跃模板** | `game-starter` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置射线贴地接触阴影（Godot）与可替换占位素材。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
