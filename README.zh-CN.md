@@ -80,19 +80,19 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.5.0` | 创建完整三国战纪范式 Godot 4 2.5D 横版清版动作工程（模块化 `fighter_*.gd` 角色拆分、全表驱动精准弹反含连按防刷衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、多方向受身与倒地快起、`hitChain` 5 击保护、气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、含持盾/弩手/火弹的六类敌兵、多招式 Boss 与 Hit-Drop 掉宝、周期地刺/喷火盆机关、`JuiceBus` 实时热调、33 项手感探针与 200ms 类人试玩评测），并内置 10 项动作与 CSV `keep` 隐患检查。 |
-| **多引擎游戏基础** | `game-develop` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板，含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
-| **平台跳跃模板** | `game-starter` | `0.2.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置射线贴地接触阴影（Godot）与可替换占位素材。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板。 |
-| **RPG 模板** | `rpg-develop` | `0.5.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板，并检查 RPG 常见问题。 |
-| **射击游戏模板** | `shooter-develop` | `0.4.1` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板，并检查瞄准与弹道问题。 |
-| **塔防模板** | `tower-develop` | `0.5.1` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板，并检查路线与寻路问题。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.5.1` | 创建完整三国战纪范式 Godot 4 2.5D 横版清版动作工程（模块化 `fighter_*.gd` 角色拆分、全表驱动精准弹反含连按防刷衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、多方向受身与倒地快起、`hitChain` 5 击保护、气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、含持盾/弩手/火弹的六类敌兵、多招式 Boss 与 Hit-Drop 掉宝、周期地刺/喷火盆机关、`JuiceBus` 自描述 `window.__ludFeel` 手感调整面板、59 项手感探针与 200ms 类人试玩评测），并内置 10 项动作与 CSV `keep` 隐患检查。 |
+| **多引擎游戏基础** | `game-develop` | `0.2.3` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板（内置 `window.__ludFeel` 实时手感调整面板与配置持久化），含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
+| **平台跳跃模板** | `game-starter` | `0.2.3` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的可游玩平台跳跃工程，内置 `window.__ludFeel` 实时跳跃手感调整面板（移速、起跳初速、重力、土狼时间）、射线贴地接触阴影（Godot）与可替换占位素材。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.6.2` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板（内置分流派 `window.__ludFeel` 实时手感调整面板）。 |
+| **RPG 模板** | `rpg-develop` | `0.5.2` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板（内置分流派 `window.__ludFeel` 实时手感与节奏调整面板），并检查 RPG 常见问题。 |
+| **射击游戏模板** | `shooter-develop` | `0.4.2` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板（内置 `window.__ludFeel` 实时射击手感调整面板），并检查瞄准与弹道问题。 |
+| **塔防模板** | `tower-develop` | `0.5.2` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板（内置 `window.__ludFeel` 实时节奏与攻防倍率调整面板），并检查路线与寻路问题。 |
 
 ### 🧭 策划参谋与工程辅助（6）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **动作游戏手感参谋** | `action-game-feel` | `0.6.0` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派，提供逆向动力学与招式帧优求解器（`solve`）、MAP-Elites 五风格手感菜单生成器（`palette`）、25–240Hz 帧数预算推算（`preset`）与源码无阻断体检（`review`）。 |
+| **动作游戏手感参谋** | `action-game-feel` | `0.6.1` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派，提供逆向动力学与招式帧优求解器（`solve`）、MAP-Elites 五风格手感菜单生成器（`palette`）、10 流派自描述 `window.__ludFeel.getSchema()`（`ui_schema`）产出与跨引擎接入指南、25–240Hz 帧数预算推算（`preset`）与源码无阻断体检（`review`）。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
 | **游戏数值设计参谋** | `game-balance` | `0.10.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验），支持分品类干净整数建表与全维度表格体检。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
