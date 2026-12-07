@@ -39,7 +39,7 @@ Key paths:
    - **Unity:** `unity-export` (sync + lint + WebGL playtest)
    - **Cocos Creator 3.x:** `cocos-tool` (sync + lint + web playtest)
    - **Web (Phaser / PixiJS / Three.js / HTML5):** `web-tool` (Phaser 3 / PixiJS 8 sync + HTML5/Web playtest)
-   - **Starter game templates:** `beatemup-develop`, `game-develop`, `game-starter`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop`
+   - **Starter game templates:** `beatemup-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop`
    - **Design advisors & services:** `action-game-feel`, `game-audio`, `game-balance`, `level-design`, `assets`, `gamesdk`
 3. Check the user's client version (`lud-cli --version`) — official plugins require LudBuild **`> 0.2.2`**.
 4. Install with `lud-cli plugin install <id>` (always let the user confirm installation prompts in the desktop client; never attempt to bypass confirmation).
