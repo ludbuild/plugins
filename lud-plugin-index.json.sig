@@ -1,1 +1,1 @@
-{"schema":"lud-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"2b04927d089eefcd2ceebe0b21ee0a1781fe88ef6f37f7bc6ea378d4665fcac0d3f09307d021babc58d2bbb4aca644bbf0eba1d7eb16a57e8ff704397b6db30b"}
+{"schema":"lud-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"fc835b0384eccf73bfab31852f11d9ec1b7bc780d90027d549f43c496778799ecd8457c350fb09fd9b392f651a5cccd561dbd52e9fae0e26de7155141d33780b"}
