@@ -71,17 +71,17 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.10.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、动作打击/跳跃时间窗与武器挂点回退、整图可行走纵深带、物件套件与帧动画碰撞框/净高元数据）同步为 Godot 原生资源，检查工程问题、执行无头工作流，并支持一键导出在 LudBuild 内直接试玩。 |
+| **Godot 引擎工具** | `godot-export` | `0.10.2` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 GDScript 运行时、动作打击/跳跃时间窗与武器挂点回退、整图可行走纵深带、物件套件与帧动画碰撞框/净高元数据）同步为 Godot 原生资源，检查工程问题（含 Godot 4 物理/信号/碰撞体缩放等静态规则）、执行无头工作流，并支持一键导出在 LudBuild 内直接试玩。 |
 | **Unity 引擎工具** | `unity-export` | `0.6.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 C# 运行时、动作时间窗与武器挂点回退、整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题，并支持构建 WebGL 在 LudBuild 内直接试玩。 |
 | **Cocos 引擎工具** | `cocos-tool` | `0.6.0` | 将 LudBuild 资源（含 Spine 4.2 骨骼动画及内置 TypeScript 运行时、动作时间窗与武器挂点回退、整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题，并支持构建 Web 版本在 LudBuild 内直接试玩。 |
-| **Web 引擎工具** | `web-tool` | `0.2.0` | 根据 LudBuild 导出资源（含 Spine 4.2 骨骼动画动作时间窗、挂点回退与整图纵深带）生成 Phaser 3 或 PixiJS 8（含可选 Three.js 桥接）资源清单与 TypeScript 加载器，并支持零依赖或自动构建内嵌试玩 HTML5 / Web 游戏。 |
+| **Web 引擎工具** | `web-tool` | `0.3.0` | 根据 LudBuild 导出资源（含 Spine 4.2、3D 模型与 3D 场景）生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与 TypeScript 加载器，提供 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）与 Web 游戏 HUD/像素/WebGL 静态体检（`lint`），并支持零依赖或自动构建内嵌试玩 HTML5 / Web 游戏。 |
 
 ### 📦 游戏模板（7）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
 | **横版清版动作模板** | `beatemup-develop` | `0.6.1` | 创建完整三国战纪 / 怒之铁拳 4 范式多引擎 2.5D 横版清版动作工程（全覆盖 Godot 4、Cocos Creator 3.8、Unity 6、Phaser 3、PixiJS v8 五大引擎：三轴判定盒、先转身再出招/起跳/举盾与连段回头、12 帧顿帧安全输入缓冲与 4f `A+B`/`A+B+C` 组合键容错、逐角色局部首中顿帧、两阶段公平互击与屏外不受击门禁、仅正面精准弹反含防连按衰减与 30f 敌硬直/1.5x 反击窗、护盾破防、抓投双向锁定 `GRABBED`、多方向受身与倒地快起、不随换招重置的 KOV `hitChain`（玩家 100f / 敌 120f）+ 110f 累计硬直保护、80 点集气满溢进气珠爆气 MAX 与超必杀、可切换道具栏与可弹反三轴飞行物、禁挥刀锁头的六类敌兵与 Boss 受击次序掉宝表/半血狂暴锁屏波次、周期机关与可破坏物件、自描述 `window.__ludFeel` 实时手感面板、`LudInput` 多品牌手柄与动态按键提示、规则单测与 200ms 类人 Bot 评测），并内置 13 项 Godot 动作与 CSV `keep` 隐患检查。 |
-| **多引擎游戏基础** | `game-develop` | `0.2.4` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板（内置 `window.__ludFeel` 实时手感调整面板与 `LudInput` 多品牌手柄及动态按键提示），含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
+| **多引擎游戏基础** | `game-develop` | `0.2.6` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板（内置 `window.__ludFeel` 实时手感调整面板、`window.__ludTest` 试玩诊断与软锁遥测及 `LudInput` 多品牌手柄与动态按键提示），含 Spine 与 2D 接地阴影规范及 Godot 玩法与导出隐患检查。 |
 | **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.4.2` | 创建经典 2D 平台跳跃（`platformer`）或神之天平范式横版动作 RPG（`action`）工程，全覆盖 Godot 4、Cocos 3.8、Unity 6、Phaser 3、PixiJS v8 五大引擎：内置双通道顿帧输入锁存、先转身再起手与地面锁脚步、武器重量连斩与 `8↔9` 挑斩连击、5 帧完美防御 / 150f 回复延迟 / 500f 破盾与盾击、单挥首中 ST 精力与无敌凭依技、敌人 200f BREAK（`1.3×` 易伤 + 递进抗性）、武器精通永久领悟嘉隆被动（`airtime>=5` 二段跳/疾跑/磁吸/破防追击）、10 盘天平配平与同组冲突裁决、5 进制弹跳掉落、存档水晶与 Boss 结界、`action-kit` 注入、`window.__ludFeel`、`LudInput` 多品牌手柄、4 篇源码提炼 Skill 与 9 项隐患检查。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.6.3` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板（内置分流派 `window.__ludFeel` 实时手感调整面板与 `LudInput` 多品牌手柄及动态按键提示）。 |
 | **RPG 模板** | `rpg-develop` | `0.5.3` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板（内置分流派 `window.__ludFeel` 实时手感与节奏调整面板、`LudInput` 多品牌手柄与动态按键提示），并检查 RPG 常见问题。 |
@@ -94,7 +94,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | --- | --- | --- | --- |
 | **动作游戏手感参谋** | `action-game-feel` | `0.6.1` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派，提供逆向动力学与招式帧优求解器（`solve`）、MAP-Elites 五风格手感菜单生成器（`palette`）、10 流派自描述 `window.__ludFeel.getSchema()`（`ui_schema`）产出与跨引擎接入指南、25–240Hz 帧数预算推算（`preset`）与源码无阻断体检（`review`）。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
-| **游戏数值设计参谋** | `game-balance` | `0.11.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验），支持分品类干净整数建表、普通 JSON/多表跨表硬错体检及战斗脚本（GD/TS/JS/CS/Lua）数值坑联合扫描。 |
+| **游戏数值设计参谋** | `game-balance` | `0.12.0` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验）、源码直读蒙特卡洛分水平×分输入端模拟（`simulate`，含 Wilson 95% CI 与基线回归对比），支持分品类干净整数建表、普通 JSON/多表跨表硬错体检及战斗脚本（GD/TS/JS/CS/Lua）数值坑联合扫描。 |
 | **关卡设计参谋** | `level-design` | `0.1.0` | 分析导出地图的空间拓扑、通行净空、节奏与动线设计，给出可落地的关卡优化建议。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游戏服务 SDK** | `gamesdk` | `0.1.0` | 为游戏工程集成账号、成就、云存档、经济系统与联机等在线服务。 |
