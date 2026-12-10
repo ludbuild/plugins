@@ -71,7 +71,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.11.0` | 将 LudBuild 资源（含 Spine 4.2、内置 `frame_player.gd` 与 `prop_player.gd` 运行时、3D `BoneAttachment3D` 骨骼挂点、无头 `NavigationRegion3D` 烘焙、2D 跨高度层 `NavigationLink2D`、原生 `TileSet` 地形集与 UI 9-Slice `Theme`）同步为 Godot 原生资源，检查工程问题（34+ 条 Godot 4 物理/信号/Shader/UID/导出静态规则与自动修复）、检测无头运行 `SCRIPT ERROR`，并支持一键内嵌试玩。 |
+| **Godot 引擎工具** | `godot-export` | `0.11.1` | 将 LudBuild 资源（含 Spine 4.2、内置 `frame_player.gd` 与 `prop_player.gd` 运行时、3D `BoneAttachment3D` 骨骼挂点、无头 `NavigationRegion3D` 烘焙、2D 跨高度层 `NavigationLink2D`、原生 `TileSet` 地形集与 UI 9-Slice `Theme`）同步为 Godot 原生资源，检查工程问题（34+ 条 Godot 4 物理/信号/Shader/UID/导出静态规则与自动修复）、检测无头运行 `SCRIPT ERROR`，并支持一键内嵌试玩。 |
 | **Unity 引擎工具** | `unity-export` | `0.7.0` | 将 LudBuild 资源（含 Spine 4.2 与零 GC 粒子 C# 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题（27+ 条 C#/YAML/WebGL/DOTS/像素静态规则、`.CompareTag` 自动修复与 `UnityLockfile` 预检），并支持构建 WebGL 在 LudBuild 内直接试玩。 |
 | **Cocos 引擎工具** | `cocos-tool` | `0.7.0` | 将 LudBuild 资源（含 Spine 4.2 与零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
 | **Web 引擎工具** | `web-tool` | `0.4.0` | 根据 LudBuild 导出资源生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
