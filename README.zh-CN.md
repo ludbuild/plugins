@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-17_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-15_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **17 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+全部 **15 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
 
 ### 🛠️ 引擎工具与试玩（4）
 
@@ -88,13 +88,11 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **射击游戏模板** | `shooter-develop` | `0.4.6` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板（内置双画风 3D Billboard 补给/信标与 HUD 贴图包 `scifi_tactical` / `retro_boomer`、对象池与 `MaterialPropertyBlock` 弹体、指针锁与双摇杆控制、`window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`，并支持跨引擎瞄准与弹道问题检查）。 |
 | **塔防模板** | `tower-develop` | `0.5.6` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板（内置双画风炮塔/敌军/HUD 贴图包 `tactical_defense` / `pixel_16bit`、`window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`，并支持跨引擎路线与寻路问题检查）。 |
 
-### 🧭 策划参谋与工程辅助（6）
+### 🧭 策划参谋与工程辅助（4）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **动作游戏手感参谋** | `action-game-feel` | `0.6.1` | 渐进式动作手感参谋：覆盖 10 大公理与 10 大流派，提供逆向动力学与招式帧优求解器（`solve`）、MAP-Elites 五风格手感菜单生成器（`palette`）、10 流派自描述 `window.__ludFeel.getSchema()`（`ui_schema`）产出与跨引擎接入指南、25–240Hz 帧数预算推算（`preset`）与源码无阻断体检（`review`）。 |
 | **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
-| **游戏数值设计参谋** | `game-balance` | `0.12.1` | 说人话的渐进式游戏数值参谋：覆盖 37 种题材与 15 套内核，内置 10 类后台计算器（克制矩阵、公道定价、保底/掉率、回合步数、天梯赛制、暗黑 2 命中/减伤/挡位/NoDrop、杀戮尖塔暴雪掉率/截断结算/商店删牌、试玩 A/B 检验）、源码直读蒙特卡洛分水平×分输入端模拟（`simulate`，含 Wilson 95% CI 与基线回归对比；已修复清版 `encounters.csv` 波次表误判与 `fighters.csv` `attack_power`/`role=player` 读取），支持分品类干净整数建表、普通 JSON/多表跨表硬错体检及战斗脚本（GD/TS/JS/CS/Lua）数值坑联合扫描。 |
 | **关卡设计参谋** | `level-design` | `0.2.0` | 融合《暗黑破坏神 2》(1.14d) 三大建图范式的渐进式关卡参谋：覆盖 6 种世界构建范式与 9 类游戏原型映射（`catalog` / `guide`），提供 15 门向乐高地牢、固定十字骨架、主城空门洞朝向版与野外封边+洗牌景点的确定性双流蓝图求解器（`plan`），以及单图空间拓扑、多房间套组门洞对齐和生成脚本防坑的非阻断体检（`review` / `route` / `compare`）。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游戏服务 SDK** | `gamesdk` | `0.1.0` | 为游戏工程集成账号、成就、云存档、经济系统与联机等在线服务。 |

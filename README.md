@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-17_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-15_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **17 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
+All **15 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), require LudBuild client **`> 0.2.2`**, and provide full English + Chinese metadata.
 
 ### 🛠️ Engine Tools & Playtest (4)
 
@@ -88,13 +88,11 @@ All **17 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`), requir
 | **Shooter Templates** | `shooter-develop` | `0.4.6` | FPS/TPS shooter templates across 5 engines with 2 switchable pickup/weapon/beacon sprite packs (`scifi_tactical`, `retro_boomer`), pooled `MaterialPropertyBlock` projectiles, Pointer Lock & twin-stick controls, live `window.__ludFeel` & `window.__ludTest`, `LudAudio`/`LudSave`/`LudInput`, and multi-engine aiming/projectile pitfall checks. |
 | **Tower Defense Templates** | `tower-develop` | `0.5.6` | Fixed-route tower defense templates across 5 engines with 2 switchable tower/enemy/HUD sprite packs (`tactical_defense`, `pixel_16bit`), live `window.__ludFeel` & `window.__ludTest`, `LudAudio`/`LudSave`/`LudInput`, and multi-engine route/pathing checks. |
 
-### 🧭 Advisors & Services (6)
+### 🧭 Advisors & Services (4)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Action Game Feel Advisor** | `action-game-feel` | `0.6.1` | Progressive-disclosure frame-level action feel guide across 10 genres, deterministic Inverse Dynamics kinematics & move frame-advantage solver (`solve`), MAP-Elites 5-style Feel Menu generator (`palette`), self-describing `window.__ludFeel.getSchema()` (`ui_schema`) emission & cross-engine guide, 25–240Hz frame-budget calculator (`preset`), and non-blocking combat script checkup (`review`). |
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.4.0` | Progressive-disclosure game music & SFX advisor across 7 paradigms & 17 genres (incl. Slay the Spire dual-stack/Round-Robin card foley & Diablo II zone hysteresis/block-resume), engine-tailored cue/matrix planner, seamless loop finder, and mix checkup. |
-| **Game Balance Advisor** | `game-balance` | `0.12.1` | Progressive-disclosure plain-language numeric advisor, domain-authentic integer solver, 10 behind-the-scenes math calculators (matchup counters, fair pricing, pity/drop odds, Markov pacing, ladders, Diablo II hit/mitigation/breakpoints/NoDrop, Slay the Spire blizzard/truncation/shop economy, A/B stats), source-extracted Monte Carlo `PlayStyle × InputModel` simulator (`simulate`) with Wilson 95% CI & baseline diffing (now accurately parsing beat-'em-up `fighters.csv` `attack_power`/`role=player` and `encounters.csv` wave tables), and joint table (CSV/TSV/JSON) + combat script (GD/TS/JS/CS/Lua) balance reviewer across 37 genres. |
 | **Level Design Advisor** | `level-design` | `0.2.0` | Progressive-disclosure world & level generation advisor across 6 construction paradigms & 9 genre archetypes (distilling Diablo II 1.14d 15-mask Lego dungeons, permille loops, 24-ticket aging stickers, decoupled 2-stage spawns, whole-base town gate variants, and POI-shuffled wilderness), deterministic SplitMix64 blueprint solver (`plan`), and non-blocking spatial, room-kit doorway seam, and procedural-script checkups (`review`, `route`, `compare`). |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **Game Service SDK** | `gamesdk` | `0.1.0` | Integrate accounts, achievements, cloud saves, economy, and multiplayer services into your game. |

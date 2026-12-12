@@ -1,9 +1,11 @@
 {
   "excluded": [
+    "action-game-feel",
     "ai-passport",
     "cocos",
     "cocos-export",
     "cocos-playtest",
+    "game-balance",
     "game-starter",
     "gdscript",
     "godot",
