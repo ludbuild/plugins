@@ -151,35 +151,38 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ## 🚀 Maintainer Release Workflow
 
 1. **Develop & keep bilingual metadata complete:**
-   - Check out plugin source repositories side by side (so local path dependencies on `../plugin-kit` and `../game-develop/kit` resolve).
+   - Check each source manifest for local dependencies. All seven game plugins share `crates/game-kit` in `ludbuild-game-templates`.
    - Bump `version` in `lud-plugin.toml` and `Cargo.toml` (never overwrite an already published version).
    - Ensure both `[plugin]` (English) and `[plugin.zh]` (`display_name`, `summary`, `[plugin.zh.ops]`) are complete and up to date, and keep `cli` semver compatibility accurate.
-2. **Test and build the WASI P2 component:**
+2. **Build the plugin.** For a standalone Rust plugin, run `cargo test` and `cargo build --release --locked --target wasm32-wasip2` in its source checkout. For game templates, run `bun run verify` at the template repository root and check the log for skipped steps.
 
-   ```sh
-   cargo test
-   cargo build --release --target wasm32-wasip2
+3. **Pack and sign.** From this catalog checkout, set `PLUGIN_DIR` to the built plugin directory or `dist/staged-plugins/<name>` in the template checkout. Set `SIGNING_KEY` to the absolute path of the official publisher’s private key outside Git (fingerprint `18a1aecf37b595eb`). This Bash example checks for an existing version before copying.
+
+   ```bash
+   set -eu
+   name=$(basename "$PLUGIN_DIR")
+   out=$(mktemp -d)
+   lud-cli plugin pack "$PLUGIN_DIR" --out "$out"
+   files=("$out"/*.ludplugin)
+   test "${#files[@]}" -eq 1
+   pkg=${files[0]}
+   test -f "$pkg"
+   dest="packages/$name"
+   mkdir -p "$dest"
+   test ! -e "$dest/${pkg##*/}"
+   test ! -e "$dest/${pkg##*/}.sig"
+   lud-cli plugin sign "$pkg" --key "$SIGNING_KEY"
+   cp -n "$pkg" "$pkg.sig" "$dest/"
    ```
 
-3. **Pack, sign, and update the catalog** (with the publisher Ed25519 private key at `~/.config/ludbuild-plugins/signing-key.pem`, fingerprint `18a1aecf37b595eb`):
+   The directory basename must match the plugin ID. For source builds, the LudBuild repository’s `scripts/release/plugin-repo.ts` can build, pack and sign in one step. Staged templates lack Cargo manifests, so use the direct pack command above.
+
+4. **Regenerate the index, apply catalog policy and verify every signature.** Keep historical archives when retiring entries via `catalog-policy.json`.
 
    ```sh
-   # Pack and sign into packages/<name>/
-   lud-cli plugin pack <plugin-dir> --out ./packages/<name>
-   lud-cli plugin sign ./packages/<name>/<name>-<version>.ludplugin \
-     --key ~/.config/ludbuild-plugins/signing-key.pem
-
-   # Rebuild and sign lud-plugin-index.json
-   lud-cli plugin index . --name ludbuild \
-     --key ~/.config/ludbuild-plugins/signing-key.pem
-   ```
-
-   *(Or from a LudBuild monorepo checkout: `bun scripts/release/plugin-repo.ts --repo <this-repo> --plugins <plugin-dir>...`.)*
-
-4. **Apply catalog policy & verify everything before pushing:**
-
-   ```sh
-   bun scripts/curate-index.ts --key ~/.config/ludbuild-plugins/signing-key.pem
+   set -eu
+   lud-cli plugin index . --name ludbuild --key "$SIGNING_KEY"
+   bun scripts/curate-index.ts --key "$SIGNING_KEY"
    bun scripts/verify-index.ts
    ```
 

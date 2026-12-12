@@ -151,35 +151,38 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 ## 🚀 维护者发版流程
 
 1. **开发与双语维护：**
-   - 将插件源码仓库并列检出（确保对 `../plugin-kit` 与 `../game-develop/kit` 的本地路径依赖可解析）。
+   - 独立插件按各自清单准备路径依赖。七个游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。
    - 在 `lud-plugin.toml` 与 `Cargo.toml` 中递增 `version`（不要覆盖已发布的历史版本）。
    - 确保英文 `[plugin]` 与中文 `[plugin.zh]`（`display_name`、`summary`、`[plugin.zh.ops]`）同步完整，并核对 `cli` 客户端版本兼容范围。
-2. **在插件目录内跑测试并构建 WASI P2 组件：**
+2. **构建插件。** 独立 Rust 插件在源码目录执行 `cargo test` 和 `cargo build --release --locked --target wasm32-wasip2`。游戏模板在模板仓库根目录运行 `bun run verify`，检查日志是否有跳过项。
 
-   ```sh
-   cargo test
-   cargo build --release --target wasm32-wasip2
+3. **打包与签名。** 在本目录仓库执行。`PLUGIN_DIR` 指向构建好的插件目录，模板使用模板仓库下的 `dist/staged-plugins/<名称>`。`SIGNING_KEY` 为仓库外的官方发布私钥绝对路径，签名者指纹为 `18a1aecf37b595eb`。以下 Bash 示例复制前会检查同版本文件是否已存在。
+
+   ```bash
+   set -eu
+   name=$(basename "$PLUGIN_DIR")
+   out=$(mktemp -d)
+   lud-cli plugin pack "$PLUGIN_DIR" --out "$out"
+   files=("$out"/*.ludplugin)
+   test "${#files[@]}" -eq 1
+   pkg=${files[0]}
+   test -f "$pkg"
+   dest="packages/$name"
+   mkdir -p "$dest"
+   test ! -e "$dest/${pkg##*/}"
+   test ! -e "$dest/${pkg##*/}.sig"
+   lud-cli plugin sign "$pkg" --key "$SIGNING_KEY"
+   cp -n "$pkg" "$pkg.sig" "$dest/"
    ```
 
-3. **打包、签名并更新索引**（发布私钥位于 `~/.config/ludbuild-plugins/signing-key.pem`，指纹 `18a1aecf37b595eb`）：
+   目录名需与插件 ID 一致。主仓的 `scripts/release/plugin-repo.ts` 可直接构建、打包和签名源码插件。模板成品目录缺少 `Cargo.toml`，使用上面的直接打包命令。
+
+4. **重建索引、应用目录策略并验证全部签名。** 通过 `catalog-policy.json` 下架时保留历史包。
 
    ```sh
-   # 打包并签名到 packages/<name>/
-   lud-cli plugin pack <plugin-dir> --out ./packages/<name>
-   lud-cli plugin sign ./packages/<name>/<name>-<version>.ludplugin \
-     --key ~/.config/ludbuild-plugins/signing-key.pem
-
-   # 生成并签名 lud-plugin-index.json
-   lud-cli plugin index . --name ludbuild \
-     --key ~/.config/ludbuild-plugins/signing-key.pem
-   ```
-
-   *（在 LudBuild 主仓库中也可使用一键脚本：`bun scripts/release/plugin-repo.ts --repo <本仓库路径> --plugins <插件目录>...`。）*
-
-4. **应用目录策略并做全量校验：**
-
-   ```sh
-   bun scripts/curate-index.ts --key ~/.config/ludbuild-plugins/signing-key.pem
+   set -eu
+   lud-cli plugin index . --name ludbuild --key "$SIGNING_KEY"
+   bun scripts/curate-index.ts --key "$SIGNING_KEY"
    bun scripts/verify-index.ts
    ```
 

@@ -61,7 +61,7 @@ Core workflow summary:
 
 1. Never overwrite an already published `packages/<name>/<name>-<version>.ludplugin` — always bump `version`.
 2. Ensure every plugin manifest includes complete bilingual metadata (`[plugin]` + `[plugin.zh]` + `[plugin.zh.ops]`).
-3. Pack, sign, and regenerate `lud-plugin-index.json` + `.sig` via `lud-cli plugin pack/sign/index` (or `scripts/release/plugin-repo.ts`).
+3. Pack, sign, and regenerate `lud-plugin-index.json` + `.sig` via `lud-cli plugin pack/sign/index` (or `scripts/release/plugin-repo.ts` in the LudBuild checkout for source builds). Pack prebuilt game templates directly from `dist/staged-plugins/<name>`.
 4. Run `bun scripts/curate-index.ts --key <key-path>` and `bun scripts/verify-index.ts` and verify zero errors.
 5. Update **both** `README.md` and `README.zh-CN.md` whenever plugins or versions change.
 
