@@ -78,22 +78,24 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 ### 📦 游戏模板（7）
 
+65 个可玩模板覆盖 Godot、Cocos、Unity、Phaser 和 PixiJS。使用 LudBuild 0.3.26 及以上版本，Agent 可在试玩时查询游戏支持的动作并检查执行结果。各模板和引擎支持的操作有差异。已有项目保留原有代码。
+
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.6.6` | 创建完整三国战纪 / 怒之铁拳 4 范式多引擎 2.5D 横版清版动作工程（全覆盖 Godot 4、Cocos Creator 3.8、Unity 6、Phaser 3、PixiJS v8 五大引擎：室外多视差清版默认推荐 `scrolling_scene(view:"belt")` 与五引擎统一 `footY` 深度排序、声明式 `balance/assets.json` 零胶水自动挂载、SOR4 九档 `balance/feedbacks.csv` 统一驱动顿帧/冻结推镜/震屏/屏闪/震动/VFX/SFX、`AudioDirector` 直连 `.randomizer.tres` 随机音效池与双轨 BGM 交叉淡入淡出、`wf beatemup-develop bind` 一键自动绑定命令、SOR4 锁屏墙撞反弹、杂兵空降入场、Boss 55f 推镜警告进场、标题/暂停/通关/战败交互流、三轴判定盒与 12 帧缓冲、精准弹反/破防/抓投双向锁定/受身快起、气珠爆气与超必杀、4 套多画风道具与机关贴图包、Frame-Animation-First 两波并行 BOM 指南、`LudAudio`/`LudSave`/`LudInput`、规则单测与 200ms 类人 Bot 评测），并内置 17 项动作与表驱动门禁检查。 |
-| **多引擎游戏基础** | `game-develop` | `0.2.8` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的通用游戏模板（内置双画风透明贴图包 `arcade_vibrant` / `pixel_16bit`、`window.__ludFeel` 实时手感面板、`window.__ludTest` 试玩诊断与软锁遥测、`LudAudio` 24 路优先级语音池、`LudSave` 原子化版本迁移存档及 `LudInput` 运行时改键/触控/多品牌手柄提示），含 Spine 与 2D 接地阴影规范及多引擎玩法隐患检查。 |
-| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.4.5` | 创建经典 2D 平台跳跃（`platformer`）或神之天平范式横版动作 RPG（`action`）工程，全覆盖 Godot 4、Cocos 3.8、Unity 6、Phaser 3、PixiJS v8 五大引擎：内置双画风透明贴图包（`fantasy_painted` / `pixel_16bit`）、双通道顿帧输入锁存、先转身再起手与地面锁脚步、武器重量连斩与 `8↔9` 挑斩连击、5 帧完美防御 / 150f 回复延迟 / 500f 破盾与盾击、单挥首中 ST 精力与无敌凭依技、敌人 200f BREAK（`1.3×` 易伤 + 递进抗性）、武器精通永久领悟嘉隆被动（`airtime>=5` 二段跳/疾跑/磁吸/破防追击）、10 盘天平配平与同组冲突裁决、5 进制弹跳掉落、存档水晶与 Boss 结界、`action-kit` 注入、`window.__ludFeel`、`window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`、4 篇源码提炼 Skill 与多引擎隐患检查。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.7.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 或 PixiJS v8 的地牢、幸存者或动作房间肉鸽模板（内置双画风透明贴图包 `dark_dungeon` / `pixel_16bit`，支持暗黑 2 式 15 门向千分比环路拼接、A/B 轮换变体、`+15` 主题房、24 票地面做旧贴纸与独立 `repopulate` 刷怪流，内置零 GC 平铺数组空间哈希、分流派 `window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput` 及多引擎流派检查）。 |
-| **RPG 模板** | `rpg-develop` | `0.6.1` | 创建适用于 Godot 4、Cocos 3.8、Unity 6、Phaser 3 与 PixiJS v8 的 JRPG、战棋或动作 RPG 模板（内置双画风透明贴图包 `classic_jrpg` / `pixel_16bit`，动作 RPG 支持暗黑 2 式 `RiftBuilder` 15 门向秘境拼装、1.14d 两段式怪池与独立重刷怪流，内置分流派 `window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`、整图支持及多引擎 RPG 常见问题检查）。 |
-| **射击游戏模板** | `shooter-develop` | `0.4.6` | 创建适用于 Godot、Cocos、Unity、Phaser+Three 或 PixiJS+Three 的 FPS/TPS 射击模板（内置双画风 3D Billboard 补给/信标与 HUD 贴图包 `scifi_tactical` / `retro_boomer`、对象池与 `MaterialPropertyBlock` 弹体、指针锁与双摇杆控制、`window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`，并支持跨引擎瞄准与弹道问题检查）。 |
-| **塔防模板** | `tower-develop` | `0.5.6` | 创建适用于 Godot、Cocos、Unity、Phaser 或 PixiJS 的固定路线塔防模板（内置双画风炮塔/敌军/HUD 贴图包 `tactical_defense` / `pixel_16bit`、`window.__ludFeel` 与 `window.__ludTest`、`LudAudio`/`LudSave`/`LudInput`，并支持跨引擎路线与寻路问题检查）。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.6.7` | 横版清版战斗、敌人波次、纵深排序和受击反馈。 |
+| **多引擎游戏基础** | `game-develop` | `0.2.9` | 提供可切换精灵的基础工程，支持实时调整手感和查看游戏状态。 |
+| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.4.6` | 平台跳跃与横版动作 RPG，支持验证跳跃和移动。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.7.2` | 地下城、生存和动作房间。随机性检查区分引擎调用与自定义函数。 |
+| **RPG 模板** | `rpg-develop` | `0.6.2` | 回合制、战棋和动作 RPG。伤害检查提示核对实际结算逻辑。 |
+| **射击游戏模板** | `shooter-develop` | `0.4.7` | 第一人称、第三人称游戏模板，支持查看试玩状态。 |
+| **塔防模板** | `tower-develop` | `0.5.7` | 固定路线塔防，可核对建塔、金币变化和波次。 |
 
 ### 🧭 策划参谋与工程辅助（4）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **游戏音频设计参谋** | `game-audio` | `0.4.0` | 融合《杀戮尖塔》《暗黑破坏神 2》《仙剑三》《胧村正》《三国战纪》《神之天平》《CS》《MGT2》七大声景范式与 17 种流派：提供零串味渐进式配乐与音效指导、分引擎曲目单与音效矩阵推算、无缝循环寻优及混音体检。 |
-| **关卡设计参谋** | `level-design` | `0.2.0` | 融合《暗黑破坏神 2》(1.14d) 三大建图范式的渐进式关卡参谋：覆盖 6 种世界构建范式与 9 类游戏原型映射（`catalog` / `guide`），提供 15 门向乐高地牢、固定十字骨架、主城空门洞朝向版与野外封边+洗牌景点的确定性双流蓝图求解器（`plan`），以及单图空间拓扑、多房间套组门洞对齐和生成脚本防坑的非阻断体检（`review` / `route` / `compare`）。 |
+| **游戏音频设计参谋** | `game-audio` | `0.4.2` | 配乐、音效设计与混音检查，核对循环标记和 Godot 导入设置。 |
+| **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游戏服务 SDK** | `gamesdk` | `0.1.0` | 为游戏工程集成账号、成就、云存档、经济系统与联机等在线服务。 |
 
