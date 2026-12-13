@@ -97,7 +97,7 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.4.2` | Music and sound design guidance, mix checks and loop evidence including Godot import settings. |
 | **Level Design Advisor** | `level-design` | `0.2.1` | Level planning and review. Checks exported local maps without a workspace mirror and reports skipped spatial checks. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
-| **LudIsle Game SDK** | `gamesdk` | `0.4.0` | Connect Godot, Unity, Cocos Creator, and Web games to LudIsle. On LudBuild 0.3.32+, use `web-tool` and a local 9-app developer session on Mac to check connectivity, report events and achievements, and collect receipts during playtest. |
+| **LudIsle Game SDK** | `gamesdk` | `0.4.1` | Install LudIsle bindings for Godot, Unity, Cocos Creator and Web. Restores the original Web SDK. Run `lud-cli gamesdk setup` to replace an unchanged 0.4.0 script. LudBuild Web preview runs offline. Test platform calls in a compatible LudIsle player. |
 
 ---
 
