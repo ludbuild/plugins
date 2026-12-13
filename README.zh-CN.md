@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **15 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名、要求客户端版本 **`> 0.2.2`**，并内置完整的中英文名称、简介与操作说明。
+全部 **15 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
 
 ### 🛠️ 引擎工具与试玩（4）
 
@@ -97,7 +97,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **游戏音频设计参谋** | `game-audio` | `0.4.2` | 配乐、音效设计与混音检查，核对循环标记和 Godot 导入设置。 |
 | **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
-| **游筑岛游戏 SDK** | `gamesdk` | `0.3.0` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛浮层、成就和游戏事件。 |
+| **游筑岛游戏 SDK** | `gamesdk` | `0.4.0` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛。此版本需要 LudBuild 0.3.32 及以上。在 Mac 上配合 `web-tool` 和本地九 APP 联调服务，可在网页试玩时检查连接、上报事件和成就、领取回执。 |
 
 ---
 
