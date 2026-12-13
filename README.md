@@ -97,7 +97,7 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 | **Game Audio & Scoring Advisor** | `game-audio` | `0.4.2` | Music and sound design guidance, mix checks and loop evidence including Godot import settings. |
 | **Level Design Advisor** | `level-design` | `0.2.1` | Level planning and review. Checks exported local maps without a workspace mirror and reports skipped spatial checks. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
-| **Game Service SDK** | `gamesdk` | `0.1.0` | Integrate accounts, achievements, cloud saves, economy, and multiplayer services into your game. |
+| **LudIsle Game SDK** | `gamesdk` | `0.3.0` | Connect Godot, Unity, Cocos Creator, and Web games to LudIsle for overlays, achievements, and game events. |
 
 ---
 

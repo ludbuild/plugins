@@ -97,7 +97,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **游戏音频设计参谋** | `game-audio` | `0.4.2` | 配乐、音效设计与混音检查，核对循环标记和 Godot 导入设置。 |
 | **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
-| **游戏服务 SDK** | `gamesdk` | `0.1.0` | 为游戏工程集成账号、成就、云存档、经济系统与联机等在线服务。 |
+| **游筑岛游戏 SDK** | `gamesdk` | `0.3.0` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛浮层、成就和游戏事件。 |
 
 ---
 
