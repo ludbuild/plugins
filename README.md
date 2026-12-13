@@ -82,13 +82,13 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.6.7` | Belt-scrolling combat, enemy waves, depth sorting and hit feedback. |
-| **Game Foundation** | `game-develop` | `0.2.9` | Starter projects with switchable sprites, live feel tuning and gameplay state inspection. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.4.6` | Platforming and side-scrolling action RPGs with jump and movement checks. |
-| **Roguelike Templates** | `roguelike-develop` | `0.7.2` | Dungeon, survival and action rooms. Randomness checks distinguish engine calls from custom helpers. |
-| **RPG Templates** | `rpg-develop` | `0.6.2` | Turn-based, tactical and action RPGs. Damage checks prompt review of the actual resolution rules. |
-| **Shooter Templates** | `shooter-develop` | `0.4.7` | First-person and third-person gameplay with playtest state inspection. |
-| **Tower Defense Templates** | `tower-develop` | `0.5.7` | Fixed-route tower defense with placement, economy and wave checks. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.6.8` | Belt-scrolling combat, enemy waves, depth sorting and hit feedback. |
+| **Game Foundation** | `game-develop` | `0.2.10` | Starter projects with switchable sprites, live feel tuning and gameplay state inspection. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.4.7` | Platforming and side-scrolling action RPGs with jump and movement checks. |
+| **Roguelike Templates** | `roguelike-develop` | `0.7.3` | Dungeon, survival and action rooms. Randomness checks distinguish engine calls from custom helpers. |
+| **RPG Templates** | `rpg-develop` | `0.6.3` | Turn-based, tactical and action RPGs. Damage checks prompt review of the actual resolution rules. |
+| **Shooter Templates** | `shooter-develop` | `0.4.8` | First-person and third-person gameplay with playtest state inspection. |
+| **Tower Defense Templates** | `tower-develop` | `0.5.8` | Fixed-route tower defense with placement, economy and wave checks. |
 
 ### 🧭 Advisors & Services (4)
 
