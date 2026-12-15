@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-15_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-16_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **15 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
+All **16 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
 
 ### 🛠️ Engine Tools & Playtest (4)
 
@@ -90,7 +90,7 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 | **Shooter Templates** | `shooter-develop` | `0.4.8` | First-person and third-person gameplay with playtest state inspection. |
 | **Tower Defense Templates** | `tower-develop` | `0.5.8` | Fixed-route tower defense with placement, economy and wave checks. |
 
-### 🧭 Advisors & Services (4)
+### 🧭 Advisors & Services (5)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
@@ -98,6 +98,7 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 | **Level Design Advisor** | `level-design` | `0.2.1` | Level planning and review. Checks exported local maps without a workspace mirror and reports skipped spatial checks. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **LudIsle Game SDK** | `gamesdk` | `0.4.2` | Install LudIsle bindings for Godot, Unity, Cocos Creator and Web, wire gameplay scene context (`mode` / `begin_phase` / `attribute` / `end_phase`) and key event telemetry for the LudIsle in-game Agent, and audit against the host state machine via `lud-cli gamesdk telemetry`. |
+| **Ludisle Publisher** | `ludisle-publish` | `0.4.0` | Package Godot, Cocos, Unity, and Web games (hosted `.pck`, native standalone, or `web/any` HTML5), sync 8-slot Steam-aligned store artwork and metadata, and submit builds directly to Ludisle (游筑岛) for review (`>=0.3.35`). |
 
 ---
 

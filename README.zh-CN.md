@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-15_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-16_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **15 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+全部 **16 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
 
 ### 🛠️ 引擎工具与试玩（4）
 
@@ -90,7 +90,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **射击游戏模板** | `shooter-develop` | `0.4.8` | 第一人称、第三人称游戏模板，支持查看试玩状态。 |
 | **塔防模板** | `tower-develop` | `0.5.8` | 固定路线塔防，可核对建塔、金币变化和波次。 |
 
-### 🧭 策划参谋与工程辅助（4）
+### 🧭 策划参谋与工程辅助（5）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
@@ -98,6 +98,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游筑岛游戏 SDK** | `gamesdk` | `0.4.2` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK，支持面向游筑岛局内 Agent 的对局场景（`mode` / `begin_phase` / `attribute` / `end_phase`）与关键事件埋点，并通过 `lud-cli gamesdk telemetry` 按宿主状态机离线校验。 |
+| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.0` | 支持 Godot / Cocos / Unity / Web 工程出包（托管包、原生独立包、跨平台 `web/any` 包）、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.3.35`）。 |
 
 ---
 
