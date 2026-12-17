@@ -98,7 +98,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 | **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游筑岛游戏 SDK** | `gamesdk` | `0.4.3` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK，支持面向游筑岛局内 Agent 的对局场景（`mode` / `begin_phase` / `attribute` / `end_phase`）与关键事件埋点，并通过 `lud-cli gamesdk telemetry` 按宿主状态机离线校验。Godot 安装后会自动暂存首帧埋点，按顺序分帧发送。 |
-| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.0` | 支持 Godot / Cocos / Unity / Web 工程出包（托管包、原生独立包、跨平台 `web/any` 包）、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.3.35`）。 |
+| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.1` | 支持 Godot（`.pck` 托管包 / 自动生成 `wasm-manifest.json` 的单线程 Web 包）、Cocos Creator `3.8.8`（双端共享资源包）、Unity 与 Web 工程按 macOS / Windows / Web 多平台勾选出包；提供 VS Code 风格分标签表单与商店预览页、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.3.35`）。 |
 
 ---
 
