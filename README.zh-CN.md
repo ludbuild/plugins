@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-16_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-14_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,9 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **16 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+全部 **14 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+
+LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-sound-design`（声音设计）和 `game-level-design`（关卡设计与路线检查）。这些技能无需安装顾问插件。历史安装包保留在 `packages/` 中。
 
 ### 🛠️ 引擎工具与试玩（4）
 
@@ -82,20 +84,18 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.7.0` | 五引擎对齐的横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
-| **多引擎游戏基础** | `game-develop` | `0.3.0` | 五引擎对齐的起步工程，接入单源规格与 LudCore 核、可切换精灵、实时手感调参、跨引擎静态检查与试玩状态查询。 |
-| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.5.0` | 五引擎对齐的平台跳跃与横版动作 RPG，接入单源规格与 LudCore 核、9 项手感齐平、五引擎平衡机器人及多引擎 `action-kit`/`lint`。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.8.0` | 五引擎对齐的地下城、幸存者与动作房间肉鸽，接入单源规格与 LudCore 核、全引擎双套贴图包及跨引擎随机性与静态检查。 |
-| **RPG 模板** | `rpg-develop` | `0.7.0` | 五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
-| **射击游戏模板** | `shooter-develop` | `0.5.0` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
-| **塔防模板** | `tower-develop` | `0.6.0` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.7.1` | 五引擎对齐的横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
+| **多引擎游戏基础** | `game-develop` | `0.3.1` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
+| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.5.1` | 五引擎对齐的平台跳跃与横版动作 RPG，接入单源规格与 LudCore 核、9 项手感齐平、五引擎平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.8.1` | 五引擎对齐的地下城、幸存者与动作房间肉鸽，接入单源规格与 LudCore 核、全引擎双套贴图包及跨引擎随机性与静态检查。 |
+| **RPG 模板** | `rpg-develop` | `0.7.1` | 五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
+| **射击游戏模板** | `shooter-develop` | `0.5.1` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
+| **塔防模板** | `tower-develop` | `0.6.1` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
 
-### 🧭 策划参谋与工程辅助（5）
+### 🧭 工程工具与服务（3）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **游戏音频设计参谋** | `game-audio` | `0.4.2` | 配乐、音效设计与混音检查，核对循环标记和 Godot 导入设置。 |
-| **关卡设计参谋** | `level-design` | `0.2.1` | 关卡规划与审查。无工作区镜像时可检查本地导出的地图，并标明跳过的空间检查。 |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游筑岛游戏 SDK** | `gamesdk` | `0.4.3` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK，支持面向游筑岛局内 Agent 的对局场景（`mode` / `begin_phase` / `attribute` / `end_phase`）与关键事件埋点，并通过 `lud-cli gamesdk telemetry` 按宿主状态机离线校验。Godot 安装后会自动暂存首帧埋点，按顺序分帧发送。 |
 | **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.6` | 支持 Godot（`.pck` 托管包按工程自动匹配 4.5 / 4.7.2 共享播放器，及自动生成 `wasm-manifest.json` 的单线程 Web 包）、Cocos Creator `3.8.8`（基于标准 `src/settings.json` 与 `startScene` UUID 的双端共享内容包，兼容 macOS/Windows 宿主机导出及 Web 包，无需改造工程目录）、Unity 与 Web 工程按 macOS / Windows / Web 多平台勾选出包；提供 VS Code 风格分标签表单与商店预览页、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.5`）。 |

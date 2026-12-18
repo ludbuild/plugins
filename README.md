@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-16_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-14_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,9 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **16 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
+All **14 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
+
+LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-design` for audio and `game-level-design` for layouts and routes. These skills require no advisor plugin. Historical packages remain available in `packages/`.
 
 ### 🛠️ Engine Tools & Playtest (4)
 
@@ -82,20 +84,18 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.7.0` | Five-engine aligned belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
-| **Game Foundation** | `game-develop` | `0.3.0` | Five-engine starter projects with single-source spec + LudCore kernel, switchable sprites, live feel tuning, cross-engine lint, and gameplay state inspection. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.5.0` | Five-engine platforming and side-scrolling action RPGs with single-source spec + LudCore rules, 9-control feel parity, balance bots, and multi-engine `action-kit`/`lint`. |
-| **Roguelike Templates** | `roguelike-develop` | `0.8.0` | Five-engine dungeon, survival, and action rooms with single-source specs + LudCore kernels, bundled art packs across all engines, and cross-engine randomness/lint checks. |
-| **RPG Templates** | `rpg-develop` | `0.7.0` | Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
-| **Shooter Templates** | `shooter-develop` | `0.5.0` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
-| **Tower Defense Templates** | `tower-develop` | `0.6.0` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.7.1` | Five-engine aligned belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
+| **Game Foundation** | `game-develop` | `0.3.1` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.5.1` | Five-engine platforming and side-scrolling action RPGs with single-source spec + LudCore rules, 9-control feel parity, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
+| **Roguelike Templates** | `roguelike-develop` | `0.8.1` | Five-engine dungeon, survival, and action rooms with single-source specs + LudCore kernels, bundled art packs across all engines, and cross-engine randomness/lint checks. |
+| **RPG Templates** | `rpg-develop` | `0.7.1` | Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
+| **Shooter Templates** | `shooter-develop` | `0.5.1` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
+| **Tower Defense Templates** | `tower-develop` | `0.6.1` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
 
-### 🧭 Advisors & Services (5)
+### 🧭 Project Tools & Services (3)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Game Audio & Scoring Advisor** | `game-audio` | `0.4.2` | Music and sound design guidance, mix checks and loop evidence including Godot import settings. |
-| **Level Design Advisor** | `level-design` | `0.2.1` | Level planning and review. Checks exported local maps without a workspace mirror and reports skipped spatial checks. |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **LudIsle Game SDK** | `gamesdk` | `0.4.3` | Install LudIsle bindings for Godot, Unity, Cocos Creator and Web, wire gameplay scene context (`mode` / `begin_phase` / `attribute` / `end_phase`) and key event telemetry for the LudIsle in-game Agent, and audit against the host state machine via `lud-cli gamesdk telemetry`. Godot setup now includes a queue that buffers startup reports and sends bursts across frames. |
 | **Ludisle Publisher** | `ludisle-publish` | `0.4.6` | Package Godot (`.pck` with automatic 4.5 / 4.7.2 runtime matching / single-thread HTML5 with `wasm-manifest.json`), Cocos Creator `3.8.8` (standard `src/settings.json` + `startScene` UUID cross-platform shared content on macOS & Windows hosts, plus Web), Unity, and Web games with multi-platform macOS / Windows / Web selection, VS Code tabbed form + store preview UI, 8-slot Steam-aligned artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.5`). |
