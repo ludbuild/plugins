@@ -98,7 +98,7 @@ The 65 playable templates span Godot, Cocos, Unity, Phaser and PixiJS. With LudB
 | --- | --- | --- | --- |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
 | **LudIsle Game SDK** | `gamesdk` | `0.4.3` | Install LudIsle bindings for Godot, Unity, Cocos Creator and Web, wire gameplay scene context (`mode` / `begin_phase` / `attribute` / `end_phase`) and key event telemetry for the LudIsle in-game Agent, and audit against the host state machine via `lud-cli gamesdk telemetry`. Godot setup now includes a queue that buffers startup reports and sends bursts across frames. |
-| **Ludisle Publisher** | `ludisle-publish` | `0.4.6` | Package Godot (`.pck` with automatic 4.5 / 4.7.2 runtime matching / single-thread HTML5 with `wasm-manifest.json`), Cocos Creator `3.8.8` (standard `src/settings.json` + `startScene` UUID cross-platform shared content on macOS & Windows hosts, plus Web), Unity, and Web games with multi-platform macOS / Windows / Web selection, VS Code tabbed form + store preview UI, 8-slot Steam-aligned artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.5`). |
+| **Ludisle Publisher** | `ludisle-publish` | `0.4.7` | Package Godot (`.pck` with semantic `4.5`/`4.7` runtime auto-resolution / single-thread Web `game.tar`), Cocos Creator `3.8.8` (single-file `game.tar` cross-platform shared content & Web `merge_all_json` with build-integrity checks), Unity, and Web games; provides declarative `content`/`media_contract`, multi-platform selection, VS Code tabbed form + store preview UI, draft deletion, 8-slot artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.24`). |
 
 ---
 
