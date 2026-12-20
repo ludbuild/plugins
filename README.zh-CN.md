@@ -89,7 +89,7 @@ Godot、Cocos、Unity、Phaser 和 PixiJS 的 65 个可玩模板均内置移动�
 | **横版清版动作模板** | `beatemup-develop` | `0.9.1` | 五引擎对齐的 2.5D 横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
 | **多引擎游戏基础** | `game-develop` | `0.4.1` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
 | **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.7.1` | 五引擎对齐的 2D 平台跳跃（默认，含土狼时间/跳跃缓冲/可变跳高/非对称下落重力）与通用模块化横版动作模板，接入单源规格与 LudCore 核、实时 LudFeel 手感、平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.9.1` | 五引擎对齐的地下城、幸存者与动作房间肉鸽，接入单源规格与 LudCore 核、全引擎双套贴图包及跨引擎随机性与静态检查。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.10.0` | 覆盖五引擎的地牢、幸存者与动作房间模板。幸存者支持可选的精英宝箱与三组武器和被动联动。 |
 | **RPG 模板** | `rpg-develop` | `0.8.1` | 五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
 | **射击游戏模板** | `shooter-develop` | `0.6.1` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
 | **塔防模板** | `tower-develop` | `0.7.1` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
