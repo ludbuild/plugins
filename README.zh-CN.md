@@ -100,7 +100,7 @@ Godot、Cocos、Unity、Phaser 和 PixiJS 的 65 个可玩模板均内置移动�
 | --- | --- | --- | --- |
 | **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
 | **游筑岛游戏 SDK** | `gamesdk` | `0.4.4` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK，支持面向游筑岛局内 Agent 的对局场景（`mode` / `begin_phase` / `attribute` / `end_phase`）与关键事件埋点，并通过 `lud-cli gamesdk telemetry` 按宿主状态机离线校验。Godot 安装后会自动暂存首帧埋点，按顺序分帧发送。 |
-| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.7` | 支持 Godot（`.pck` 托管包按 `4.5` / `4.7` 语义版本线自动解析共享播放器，及单线程 Web `game.tar`）、Cocos Creator `3.8.8`（单文件 `game.tar` 双端共享内容包与 Web `merge_all_json` 单包，内置全引擎产物完整性门禁）、Unity 与 Web 工程按 macOS / Windows / Web 多平台出包；输出声明式 `content` / `media_contract` 契约，支持未提交草稿删除、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.24`）。 |
+| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.8` | 支持 Godot（`.pck` 托管包按 `4.5` / `4.7` 语义版本线自动解析共享播放器，自动检测 `[autoload]` `*res://` / `*uid://` 接入并为桌面包声明 `game_sdk` 插件由服务端解析最新版，及单线程 Web `game.tar`）、Cocos Creator `3.8.8`（单文件 `game.tar` 双端共享内容包与 Web `merge_all_json` 单包，内置全引擎产物完整性门禁）、Unity 与 Web 工程按 macOS / Windows / Web 多平台出包；输出声明式 `content` / `media_contract` 契约，支持未提交草稿删除、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.24`）。 |
 
 ---
 
