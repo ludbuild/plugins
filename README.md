@@ -99,7 +99,7 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
 | **Asset Checker** | `assets` | `0.1.6` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
-| **LudIsle Game SDK** | `gamesdk` | `0.4.4` | Install LudIsle bindings for Godot, Unity, Cocos Creator and Web, wire gameplay scene context (`mode` / `begin_phase` / `attribute` / `end_phase`) and key event telemetry for the LudIsle in-game Agent, and audit against the host state machine via `lud-cli gamesdk telemetry`. Godot setup now includes a queue that buffers startup reports and sends bursts across frames. |
+| **LudIsle Game SDK** | `gamesdk` | `0.5.4` | Connect Godot, Unity, Cocos Creator and Web games to LudIsle. Run `lud-cli gamesdk features --engine cocos` for examples that handle late achievement receipts, restore friend status after reconnecting and retry leaderboard uploads without duplicating scores. |
 | **Ludisle Publisher** | `ludisle-publish` | `0.4.8` | Package Godot (`.pck` with semantic `4.5`/`4.7` runtime auto-resolution, automatic desktop `game_sdk` plugin detection via `[autoload]` `*res://` / `*uid://`, and single-thread Web `game.tar`), Cocos Creator `3.8.8` (single-file `game.tar` cross-platform shared content & Web `merge_all_json` with build-integrity checks), Unity, and Web games; provides declarative `content`/`media_contract`, multi-platform selection, VS Code tabbed form + store preview UI, draft deletion, 8-slot artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.24`). |
 
 ---
