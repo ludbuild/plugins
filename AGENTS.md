@@ -20,7 +20,7 @@ This is the official signed plugin catalog for **LudBuild** (`https://github.com
 | Client compatibility | `> 0.2.2` (`0.2.3+`) |
 
 Key paths:
-- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (14 official plugins, full EN + ZH metadata)
+- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (15 official plugins, full EN + ZH metadata)
 - `packages/<name>/<name>-<version>.ludplugin[.sig]` — immutable signed plugin archives
 - `icons/<sha256>.png` — content-addressed plugin icons
 - `skills/create-plugin-repo/` — step-by-step Agent Skill & tutorial (`SKILL.md` / `SKILL.zh-CN.md`) for building custom plugins and third-party plugin repositories
@@ -39,7 +39,7 @@ Key paths:
    - **Unity:** `unity-export` (sync + lint + WebGL playtest)
    - **Cocos Creator 3.x:** `cocos-tool` (sync + lint + web playtest)
    - **Web (Phaser / PixiJS / Three.js / HTML5):** `web-tool` (Phaser 3 / PixiJS 8 sync + HTML5/Web playtest)
-   - **Starter game templates:** `beatemup-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shooter-develop`, `tower-develop`
+   - **Starter game templates:** `beatemup-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shmup-develop`, `shooter-develop`, `tower-develop`
    - **Project tools & services:** `assets`, `gamesdk`, `ludisle-publish`
    - **Game design:** Use built-in Agent skills `game-optimize`, `game-sound-design` and `game-level-design`. No advisor plugin installation is needed.
 3. Check the user's client version (`lud-cli --version`) — official plugins require LudBuild **`> 0.2.2`**.

@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-14_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-15_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **14 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
+All **15 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
 
 LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-design` for audio and `game-level-design` for layouts and routes. These skills require no advisor plugin. Historical packages remain available in `packages/`.
 
@@ -78,9 +78,9 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 | **Cocos Engine Tools** | `cocos-tool` | `0.8.5` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with `WfYSortContainer` `wfFootY` sorting & obstacle colliders, zero-alloc particle/Y-sort TypeScript runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Cocos Creator 3.x resources, check projects (15+ TS lifecycle/hot-loop/resource rules), and build/playtest inside LudBuild. |
 | **Web Engine Tools** | `web-tool` | `0.5.5` | Generate Phaser 3, PixiJS 8, or standalone Three.js asset manifests and TypeScript loaders (with `scrolling_scene` 2.5D belt depth mode, unified `footY` depth/`zIndex` & `updateActorDepth`, `WfModelAnimator`, `SkeletonUtils.clone`, bone-tracked `SOCKET`s, `RoomEnvironment` PBR IBL, `disposeObject3D`, `WfCameraRig` & `wf-dom-ui.ts`), scaffold fixed-timestep Vite + Three.js + Rapier 3D starters (`scaffold-three`), lint 13 Web game HUD/3D/WebGL pitfalls (`lint`), package portal-ready ZIPs (`package-zip`), and playtest inside LudBuild. |
 
-### 📦 Game Templates (7)
+### 📦 Game Templates (8)
 
-All 65 playable templates across Godot, Cocos, Unity, Phaser and PixiJS include touch controls on mobile. Controls vary by game, from tapping the board to moving and aiming with two fingers. With LudBuild 0.3.26+, the Agent can query the running game’s actions and inspect the results. Supported commands vary by template and engine. Existing projects keep their current code.
+All 70 playable templates across Godot, Cocos, Unity, Phaser and PixiJS include touch controls on mobile. Controls vary by game, from tapping the board to moving and aiming with two fingers. With LudBuild 0.3.26+, the Agent can query the running game’s actions and inspect the results. Supported commands vary by template and engine. Existing projects keep their current code.
 
 In new Web projects, reopening a workbench preview keeps saves in the same project. Rooms and Survivors keep separate wallets. FPS and TPS games retry failed checkpoint saves during play. A pending checkpoint works for respawning in the current session and can still be lost if you close the game before the write succeeds.
 
@@ -91,6 +91,7 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.3` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
 | **Roguelike Templates** | `roguelike-develop` | `0.10.2` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests and three weapon and passive combinations. |
 | **RPG Templates** | `rpg-develop` | `0.9.2` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.1.0` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
 | **Shooter Templates** | `shooter-develop` | `0.6.4` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
 | **Tower Defense Templates** | `tower-develop` | `0.7.3` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
 
@@ -154,7 +155,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ## 🚀 Maintainer Release Workflow
 
 1. **Develop & keep bilingual metadata complete:**
-   - Check each source manifest for local dependencies. All seven game plugins share `crates/game-kit` in `ludbuild-game-templates`.
+   - Check each source manifest for local dependencies. All eight game plugins share `crates/game-kit` in `ludbuild-game-templates`.
    - Bump `version` in `lud-plugin.toml` and `Cargo.toml` (never overwrite an already published version).
    - Ensure both `[plugin]` (English) and `[plugin.zh]` (`display_name`, `summary`, `[plugin.zh.ops]`) are complete and up to date, and keep `cli` semver compatibility accurate.
 2. **Build the plugin.** For a standalone Rust plugin, run `cargo test` and `cargo build --release --locked --target wasm32-wasip2` in its source checkout. For game templates, run `bun run verify` at the template repository root and check the log for skipped steps.
