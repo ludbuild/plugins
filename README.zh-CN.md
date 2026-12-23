@@ -73,10 +73,10 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **Godot 引擎工具** | `godot-export` | `0.12.4` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `z_index` 排序/`lud_walk_z_band` 元数据、多变体 `sound-pool/1.0` 原生 `AudioStreamRandomizer` `.randomizer.tres` 导出、内置 `frame_player.gd` 与 `prop_player.gd` 运行时、3D `BoneAttachment3D` 骨骼挂点、无头 `NavigationRegion3D` 烘焙、2D 跨高度层 `NavigationLink2D`、原生 `TileSet` 地形集与 UI 9-Slice `Theme`）同步为 Godot 原生资源，检查工程问题（34+ 条 Godot 4 物理/信号/Shader/UID/导出静态规则与自动修复）、检测无头运行 `SCRIPT ERROR`，并支持一键内嵌试玩。 |
-| **Unity 引擎工具** | `unity-export` | `0.8.3` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `sortingOrder`/障碍 `PolygonCollider2D`、零 GC 粒子 C# 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题（27+ 条 C#/YAML/WebGL/DOTS/像素静态规则、`.CompareTag` 自动修复与 `UnityLockfile` 预检），并支持构建 WebGL 在 LudBuild 内直接试玩。 |
-| **Cocos 引擎工具** | `cocos-tool` | `0.8.3` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与 `WfYSortContainer` `wfFootY` 排序/障碍碰撞体、零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
-| **Web 引擎工具** | `web-tool` | `0.5.3` | 根据 LudBuild 导出资源生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
+| **Godot 引擎工具** | `godot-export` | `0.12.5` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `z_index` 排序/`lud_walk_z_band` 元数据、多变体 `sound-pool/1.0` 原生 `AudioStreamRandomizer` `.randomizer.tres` 导出、内置 `frame_player.gd` 与 `prop_player.gd` 运行时、3D `BoneAttachment3D` 骨骼挂点、无头 `NavigationRegion3D` 烘焙、2D 跨高度层 `NavigationLink2D`、原生 `TileSet` 地形集与 UI 9-Slice `Theme`）同步为 Godot 原生资源，检查工程问题（34+ 条 Godot 4 物理/信号/Shader/UID/导出静态规则与自动修复）、检测无头运行 `SCRIPT ERROR`，并支持一键内嵌试玩。 |
+| **Unity 引擎工具** | `unity-export` | `0.8.4` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `sortingOrder`/障碍 `PolygonCollider2D`、零 GC 粒子 C# 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题（27+ 条 C#/YAML/WebGL/DOTS/像素静态规则、`.CompareTag` 自动修复与 `UnityLockfile` 预检），并支持构建 WebGL 在 LudBuild 内直接试玩。 |
+| **Cocos 引擎工具** | `cocos-tool` | `0.8.4` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与 `WfYSortContainer` `wfFootY` 排序/障碍碰撞体、零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
+| **Web 引擎工具** | `web-tool` | `0.5.4` | 根据 LudBuild 导出资源生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
 
 ### 📦 游戏模板（7）
 
@@ -86,21 +86,21 @@ Godot、Cocos、Unity、Phaser 和 PixiJS 的 65 个可玩模板均内置移动�
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.9.1` | 五引擎对齐的 2.5D 横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
-| **多引擎游戏基础** | `game-develop` | `0.4.2` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
-| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.7.1` | 五引擎对齐的 2D 平台跳跃（默认，含土狼时间/跳跃缓冲/可变跳高/非对称下落重力）与通用模块化横版动作模板，接入单源规格与 LudCore 核、实时 LudFeel 手感、平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.10.0` | 覆盖五引擎的地牢、幸存者与动作房间模板。幸存者支持可选的精英宝箱与三组武器和被动联动。 |
-| **RPG 模板** | `rpg-develop` | `0.9.0` | 五引擎动作 RPG 可用 `--loot` 开启掉落换装。五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
-| **射击游戏模板** | `shooter-develop` | `0.6.2` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
-| **塔防模板** | `tower-develop` | `0.7.1` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.9.2` | 五引擎对齐的 2.5D 横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
+| **多引擎游戏基础** | `game-develop` | `0.4.3` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
+| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.7.2` | 五引擎对齐的 2D 平台跳跃（默认，含土狼时间/跳跃缓冲/可变跳高/非对称下落重力）与通用模块化横版动作模板，接入单源规格与 LudCore 核、实时 LudFeel 手感、平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.10.1` | 覆盖五引擎的地牢、幸存者与动作房间模板。幸存者支持可选的精英宝箱与三组武器和被动联动。 |
+| **RPG 模板** | `rpg-develop` | `0.9.1` | 五引擎动作 RPG 可用 `--loot` 开启掉落换装。五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
+| **射击游戏模板** | `shooter-develop` | `0.6.3` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
+| **塔防模板** | `tower-develop` | `0.7.2` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
 
 ### 🧭 工程工具与服务（3）
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **资源检查** | `assets` | `0.1.6` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
-| **游筑岛游戏 SDK** | `gamesdk` | `0.5.4` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK。运行 `lud-cli gamesdk features --engine cocos` 查看 Cocos 示例，学习如何跨场景接收成就回执、断线重连后恢复好友状态，以及重试上传排行榜成绩时避免重复提交。 |
-| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.8` | 支持 Godot（`.pck` 托管包按 `4.5` / `4.7` 语义版本线自动解析共享播放器，自动检测 `[autoload]` `*res://` / `*uid://` 接入并为桌面包声明 `game_sdk` 插件由服务端解析最新版，及单线程 Web `game.tar`）、Cocos Creator `3.8.8`（单文件 `game.tar` 双端共享内容包与 Web `merge_all_json` 单包，内置全引擎产物完整性门禁）、Unity 与 Web 工程按 macOS / Windows / Web 多平台出包；输出声明式 `content` / `media_contract` 契约，支持未提交草稿删除、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.24`）。 |
+| **资源检查** | `assets` | `0.1.7` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
+| **游筑岛游戏 SDK** | `gamesdk` | `0.5.5` | 为 Godot、Unity、Cocos Creator 和 Web 游戏接入游筑岛 SDK。运行 `lud-cli gamesdk features --engine cocos` 查看 Cocos 示例，学习如何跨场景接收成就回执、断线重连后恢复好友状态，以及重试上传排行榜成绩时避免重复提交。 |
+| **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.9` | 支持 Godot（`.pck` 托管包按 `4.5` / `4.7` 语义版本线自动解析共享播放器，自动检测 `[autoload]` `*res://` / `*uid://` 接入并为桌面包声明 `game_sdk` 插件由服务端解析最新版，及单线程 Web `game.tar`）、Cocos Creator `3.8.8`（单文件 `game.tar` 双端共享内容包与 Web `merge_all_json` 单包，内置全引擎产物完整性门禁）、Unity 与 Web 工程按 macOS / Windows / Web 多平台出包；输出声明式 `content` / `media_contract` 契约，支持未提交草稿删除、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.24`）。 |
 
 ---
 
