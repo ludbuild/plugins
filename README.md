@@ -100,7 +100,7 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
 | **Asset Checker** | `assets` | `0.1.8` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
-| **LudIsle Game SDK** | `gamesdk` | `0.5.5` | Connect Godot, Unity, Cocos Creator and Web games to LudIsle. Run `lud-cli gamesdk features --engine cocos` for examples that handle late achievement receipts, restore friend status after reconnecting and retry leaderboard uploads without duplicating scores. |
+| **LudIsle Game SDK** | `gamesdk` | `0.6.0` | Connect Godot, Unity (embedded UPM package `Packages/com.xiaojiu.game-sdk/`), Cocos Creator, and Web games to LudIsle with structured `PollStatus` async pollers, request-ID event & Remote Play receipts, safe JSON/float serialization, and offline/WebKit graceful fallback. |
 | **Ludisle Publisher** | `ludisle-publish` | `0.4.10` | Package Godot (`.pck` with semantic `4.5`/`4.7` runtime auto-resolution, automatic desktop `game_sdk` plugin detection via `[autoload]` `*res://` / `*uid://`, and single-thread Web `game.tar`), Cocos Creator `3.8.8` (single-file `game.tar` cross-platform shared content & Web `merge_all_json` with build-integrity checks), Unity, and Web games; provides declarative `content`/`media_contract`, multi-platform selection, VS Code tabbed form + store preview UI, draft deletion, 8-slot artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.24`). |
 
 ---
