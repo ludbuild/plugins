@@ -44,10 +44,12 @@ const policy: { excluded: string[] } = JSON.parse(
 const excluded = new Set(policy.excluded);
 
 let packages = 0;
+const indexedNames = new Set<string>();
 for (const entry of index.plugins) {
   if (excluded.has(entry.name)) {
     throw new Error(`Excluded plugin is listed: ${entry.name}`);
   }
+  indexedNames.add(entry.name);
   for (const version of entry.versions) {
     const path = resolve(root, version.url);
     if (
@@ -78,6 +80,31 @@ for (const entry of index.plugins) {
   }
 }
 
+const collections = Array.isArray(index.collections) ? index.collections : [];
+const collectionIds = new Set<string>();
+for (const collection of collections) {
+  if (!collection.id || collectionIds.has(collection.id)) {
+    throw new Error(`Invalid or duplicate collection id: ${String(collection.id)}`);
+  }
+  collectionIds.add(collection.id);
+  if (!Array.isArray(collection.plugins) || collection.plugins.length === 0) {
+    throw new Error(`Collection ${collection.id} has no plugins`);
+  }
+  for (const name of collection.plugins) {
+    if (excluded.has(name) || !indexedNames.has(name)) {
+      throw new Error(`Collection ${collection.id} references unknown or excluded plugin: ${name}`);
+    }
+  }
+  if (collection.icon) {
+    const iconPath = resolve(root, "icons", `${collection.icon.sha256}.png`);
+    const iconBytes = readFileSync(iconPath);
+    const iconHash = createHash("sha256").update(iconBytes).digest("hex");
+    if (iconBytes.length !== collection.icon.size || iconHash !== collection.icon.sha256) {
+      throw new Error(`Invalid collection icon for ${collection.id}: ${collection.icon.sha256}`);
+    }
+  }
+}
+
 console.log(
-  `Verified ${index.plugins.length} plugins, ${packages} ${PACKAGE_EXTENSION} package hashes/signatures (signer ${fingerprint}), and default-catalog exclusions.`,
+  `Verified ${index.plugins.length} plugins, ${collections.length} collections, ${packages} ${PACKAGE_EXTENSION} package hashes/signatures (signer ${fingerprint}), and default-catalog exclusions.`,
 );

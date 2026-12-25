@@ -4,14 +4,20 @@ name = "example-plugin"
 display_name = "Example Plugin"
 version = "0.1.0"
 icon = "icon.png"
-summary = "Minimal bilingual LudBuild plugin manifest example targeting ludbuild:plugin@0.1.4."
-api = "ludbuild:plugin@0.1.4"
-cli = ">0.2.2"
+summary = "Minimal bilingual LudBuild plugin manifest example targeting ludbuild:plugin@0.1.5."
+api = "ludbuild:plugin@0.1.5"
+cli = ">=0.5.1"
+# Optional: target game engines (omit or leave empty for universal / all-engine plugins).
+# 可选：声明目标游戏引擎（留空或省略表示全引擎通用）；可选 slug 如 godot / unity / cocos / phaser / pixi / threejs。
+engines = ["godot"]
+# Optional: functional discovery tags (up to 8 lowercase slugs, e.g. export / playtest / lint / template / sdk / assets).
+# 可选：功能发现标签（最多 8 个小写 slug，也会参与同源 collections.json 的自动收录匹配）。
+tags = ["lint"]
 component = "target/wasm32-wasip2/release/example_plugin.wasm"
 
 [plugin.zh]
 display_name = "示例插件"
-summary = "面向 ludbuild:plugin@0.1.4 的双语 LudBuild 插件清单最小示例。"
+summary = "面向 ludbuild:plugin@0.1.5 的双语 LudBuild 插件清单最小示例。"
 
 [plugin.zh.ops]
 hello = "向当前工程输出一条示例检查结果。"

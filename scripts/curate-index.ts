@@ -61,6 +61,14 @@ for (const entry of index.plugins) {
 const excluded = new Set(policy.excluded);
 const removed = index.plugins.filter((entry: { name: string }) => excluded.has(entry.name));
 index.plugins = index.plugins.filter((entry: { name: string }) => !excluded.has(entry.name));
+if (Array.isArray(index.collections)) {
+  index.collections = index.collections
+    .map((collection: { plugins?: string[] }) => ({
+      ...collection,
+      plugins: (collection.plugins ?? []).filter((name: string) => !excluded.has(name)),
+    }))
+    .filter((collection: { plugins: string[] }) => collection.plugins.length > 0);
+}
 
 const output = Buffer.from(JSON.stringify(index));
 const signature = {

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "godot-creator-pack",
+    "title": {
+      "en": "Godot Creator Pack",
+      "zh": "Godot 创作套件"
+    },
+    "summary": {
+      "en": "Core Godot 4 workflow: native asset sync & playtest, asset reference checks, and LudIsle GameSDK.",
+      "zh": "Godot 4 核心工作流：原生资源同步与试玩、资源引用检查与游筑岛 GameSDK。"
+    },
+    "engines": ["godot"],
+    "tags": ["starter"],
+    "match": {
+      "engines": ["godot"],
+      "include_universal": true,
+      "tags": ["export", "playtest", "assets", "sdk"],
+      "exclude_tags": ["template"]
+    }
+  },
+  {
+    "id": "unity-creator-pack",
+    "title": {
+      "en": "Unity Creator Pack",
+      "zh": "Unity 创作套件"
+    },
+    "summary": {
+      "en": "Core Unity workflow: asset/prefab sync & WebGL playtest, asset reference checks, and LudIsle GameSDK.",
+      "zh": "Unity 核心工作流：资源/预制体同步与 WebGL 试玩、资源引用检查与游筑岛 GameSDK。"
+    },
+    "engines": ["unity"],
+    "tags": ["starter"],
+    "match": {
+      "engines": ["unity"],
+      "include_universal": true,
+      "tags": ["export", "playtest", "assets", "sdk"],
+      "exclude_tags": ["template"]
+    }
+  },
+  {
+    "id": "cocos-creator-pack",
+    "title": {
+      "en": "Cocos Creator Pack",
+      "zh": "Cocos 创作套件"
+    },
+    "summary": {
+      "en": "Core Cocos Creator 3.x workflow: native resource sync & web playtest, asset reference checks, and LudIsle GameSDK.",
+      "zh": "Cocos Creator 3.x 核心工作流：原生资源同步与网页试玩、资源引用检查与游筑岛 GameSDK。"
+    },
+    "engines": ["cocos"],
+    "tags": ["starter"],
+    "match": {
+      "engines": ["cocos"],
+      "include_universal": true,
+      "tags": ["export", "playtest", "assets", "sdk"],
+      "exclude_tags": ["template"]
+    }
+  },
+  {
+    "id": "web-creator-pack",
+    "title": {
+      "en": "Web H5 Creator Pack",
+      "zh": "Web H5 创作套件"
+    },
+    "summary": {
+      "en": "Core Phaser / PixiJS / Three.js workflow: typed loaders & inline playtest, asset reference checks, and LudIsle GameSDK.",
+      "zh": "Phaser / PixiJS / Three.js 核心工作流：强类型加载器与内嵌试玩、资源引用检查与游筑岛 GameSDK。"
+    },
+    "engines": ["phaser", "pixi", "threejs"],
+    "tags": ["starter"],
+    "match": {
+      "engines": ["phaser", "pixi", "threejs"],
+      "include_universal": true,
+      "tags": ["export", "playtest", "assets", "sdk"],
+      "exclude_tags": ["template"]
+    }
+  },
+  {
+    "id": "game-templates-pack",
+    "title": {
+      "en": "Game Starter Templates",
+      "zh": "玩法模板合集"
+    },
+    "summary": {
+      "en": "Multi-engine starter scaffolds across 8 genres (Roguelike, Platformer, RPG, Beat-'em-up, Shmup, Shooter, Tower Defense, and General Starter).",
+      "zh": "覆盖 8 大品类的多引擎游戏起步模板（肉鸽、平台跳跃、RPG、横版清版、纵版射击、FPS/TPS、塔防与通用基础模板）。"
+    },
+    "engines": ["godot", "unity", "cocos", "phaser", "pixi", "threejs"],
+    "tags": ["template"],
+    "match": {
+      "tags": ["template"]
+    }
+  }
+]

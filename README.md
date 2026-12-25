@@ -73,10 +73,10 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Godot Engine Tools** | `godot-export` | `0.12.6` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `z_index` sorting & `lud_walk_z_band` metadata, multi-variant `sound-pool/1.0` `AudioStreamRandomizer` `.randomizer.tres` export, built-in `frame_player.gd` & `prop_player.gd` GDScript runtimes, `BoneAttachment3D` sockets, headless `NavigationRegion3D` baking, multi-elevation `NavigationLink2D`, native `TileSet` terrains, and UI 9-slice `Theme`s) into native Godot resources, check projects (34+ Godot 4 gameplay/physics/shader/UID/export rules with auto-fix), detect headless `SCRIPT ERROR`s, and playtest Godot games inside LudBuild. |
-| **Unity Engine Tools** | `unity-export` | `0.8.5` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `sortingOrder` & `PolygonCollider2D` obstacles, zero-GC particle runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Unity resources, prefabs, and bindings, check projects (27+ C#/YAML/WebGL/DOTS/pixel static rules with `.CompareTag` auto-fix & `UnityLockfile` preflight), and build/playtest Unity games as WebGL inside LudBuild. |
-| **Cocos Engine Tools** | `cocos-tool` | `0.8.5` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with `WfYSortContainer` `wfFootY` sorting & obstacle colliders, zero-alloc particle/Y-sort TypeScript runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Cocos Creator 3.x resources, check projects (15+ TS lifecycle/hot-loop/resource rules), and build/playtest inside LudBuild. |
-| **Web Engine Tools** | `web-tool` | `0.5.5` | Generate Phaser 3, PixiJS 8, or standalone Three.js asset manifests and TypeScript loaders (with `scrolling_scene` 2.5D belt depth mode, unified `footY` depth/`zIndex` & `updateActorDepth`, `WfModelAnimator`, `SkeletonUtils.clone`, bone-tracked `SOCKET`s, `RoomEnvironment` PBR IBL, `disposeObject3D`, `WfCameraRig` & `wf-dom-ui.ts`), scaffold fixed-timestep Vite + Three.js + Rapier 3D starters (`scaffold-three`), lint 13 Web game HUD/3D/WebGL pitfalls (`lint`), package portal-ready ZIPs (`package-zip`), and playtest inside LudBuild. |
+| **Godot Engine Tools** | `godot-export` | `0.12.7` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `z_index` sorting & `lud_walk_z_band` metadata, multi-variant `sound-pool/1.0` `AudioStreamRandomizer` `.randomizer.tres` export, built-in `frame_player.gd` & `prop_player.gd` GDScript runtimes, `BoneAttachment3D` sockets, headless `NavigationRegion3D` baking, multi-elevation `NavigationLink2D`, native `TileSet` terrains, and UI 9-slice `Theme`s) into native Godot resources, check projects (34+ Godot 4 gameplay/physics/shader/UID/export rules with auto-fix), detect headless `SCRIPT ERROR`s, and playtest Godot games inside LudBuild. |
+| **Unity Engine Tools** | `unity-export` | `0.8.6` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `sortingOrder` & `PolygonCollider2D` obstacles, zero-GC particle runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Unity resources, prefabs, and bindings, check projects (27+ C#/YAML/WebGL/DOTS/pixel static rules with `.CompareTag` auto-fix & `UnityLockfile` preflight), and build/playtest Unity games as WebGL inside LudBuild. |
+| **Cocos Engine Tools** | `cocos-tool` | `0.8.6` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with `WfYSortContainer` `wfFootY` sorting & obstacle colliders, zero-alloc particle/Y-sort TypeScript runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Cocos Creator 3.x resources, check projects (15+ TS lifecycle/hot-loop/resource rules), and build/playtest inside LudBuild. |
+| **Web Engine Tools** | `web-tool` | `0.5.6` | Generate Phaser 3, PixiJS 8, or standalone Three.js asset manifests and TypeScript loaders (with `scrolling_scene` 2.5D belt depth mode, unified `footY` depth/`zIndex` & `updateActorDepth`, `WfModelAnimator`, `SkeletonUtils.clone`, bone-tracked `SOCKET`s, `RoomEnvironment` PBR IBL, `disposeObject3D`, `WfCameraRig` & `wf-dom-ui.ts`), scaffold fixed-timestep Vite + Three.js + Rapier 3D starters (`scaffold-three`), lint 13 Web game HUD/3D/WebGL pitfalls (`lint`), package portal-ready ZIPs (`package-zip`), and playtest inside LudBuild. |
 
 ### 📦 Game Templates (8)
 
@@ -86,22 +86,34 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.9.5` | Five-engine aligned 2.5D belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
-| **Game Foundation** | `game-develop` | `0.4.6` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.5` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
-| **Roguelike Templates** | `roguelike-develop` | `0.11.2` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests, three weapon and passive combinations, and an optional dev/preview `[F8]` live balance telemetry HUD & bridge. |
-| **RPG Templates** | `rpg-develop` | `0.9.4` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
-| **Vertical Shooter Templates** | `shmup-develop` | `0.1.2` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
-| **Shooter Templates** | `shooter-develop` | `0.6.6` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
-| **Tower Defense Templates** | `tower-develop` | `0.7.5` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.9.6` | Five-engine aligned 2.5D belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
+| **Game Foundation** | `game-develop` | `0.4.7` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.6` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
+| **Roguelike Templates** | `roguelike-develop` | `0.11.3` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests, three weapon and passive combinations, and an optional dev/preview `[F8]` live balance telemetry HUD & bridge. |
+| **RPG Templates** | `rpg-develop` | `0.9.5` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.1.3` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
+| **Shooter Templates** | `shooter-develop` | `0.6.7` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
+| **Tower Defense Templates** | `tower-develop` | `0.7.6` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
 
 ### 🧭 Project Tools & Services (3)
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Asset Checker** | `assets` | `0.1.8` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
-| **LudIsle Game SDK** | `gamesdk` | `0.6.0` | Connect Godot, Unity (embedded UPM package `Packages/com.xiaojiu.game-sdk/`), Cocos Creator, and Web games to LudIsle with structured `PollStatus` async pollers, request-ID event & Remote Play receipts, safe JSON/float serialization, and offline/WebKit graceful fallback. |
+| **Asset Checker** | `assets` | `0.1.9` | Check missing, outdated, and unexported LudBuild asset references across game source code. |
+| **LudIsle Game SDK** | `gamesdk` | `0.6.1` | Connect Godot, Unity (embedded UPM package `Packages/com.xiaojiu.game-sdk/`), Cocos Creator, and Web games to LudIsle with structured `PollStatus` async pollers, request-ID event & Remote Play receipts, safe JSON/float serialization, and offline/WebKit graceful fallback. |
 | **Ludisle Publisher** | `ludisle-publish` | `0.4.10` | Package Godot (`.pck` with semantic `4.5`/`4.7` runtime auto-resolution, automatic desktop `game_sdk` plugin detection via `[autoload]` `*res://` / `*uid://`, and single-thread Web `game.tar`), Cocos Creator `3.8.8` (single-file `game.tar` cross-platform shared content & Web `merge_all_json` with build-integrity checks), Unity, and Web games; provides declarative `content`/`media_contract`, multi-platform selection, VS Code tabbed form + store preview UI, draft deletion, 8-slot artwork sync, and direct submission to Ludisle (游筑岛) (`>=0.4.24`). |
+
+### 📚 Curated Plugin Collections (5)
+
+Defined declaratively in [`collections.json`](collections.json) and expanded into `lud-plugin-index.json` at index build time for one-click workspace setup (`LudBuild >= 0.5.1`):
+
+| Collection | ID | Target Engines | Included Plugins |
+| --- | --- | --- | --- |
+| **Godot Creator Pack** | `godot-creator-pack` | `godot` | `godot-export`, `assets`, `gamesdk` |
+| **Unity Creator Pack** | `unity-creator-pack` | `unity` | `unity-export`, `assets`, `gamesdk` |
+| **Cocos Creator Pack** | `cocos-creator-pack` | `cocos` | `cocos-tool`, `assets`, `gamesdk` |
+| **Web H5 Creator Pack** | `web-creator-pack` | `phaser`, `pixi`, `threejs` | `web-tool`, `assets`, `gamesdk` |
+| **Game Starter Templates** | `game-templates-pack` | `godot`, `unity`, `cocos`, `phaser`, `pixi`, `threejs` | `beatemup-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shmup-develop`, `shooter-develop`, `tower-develop` |
 
 ---
 
@@ -137,6 +149,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ├── examples/lud-plugin.toml                                # Bilingual manifest template
 ├── skills/                                                 # Reusable Agent skills & developer tutorials (EN + ZH)
 ├── catalog-policy.json                                     # Default-catalog exclusion policy
+├── collections.json                                        # Declarative rules for curated official plugin collections
 └── scripts/
     ├── curate-index.ts                                     # Apply catalog-policy.json and re-sign index
     └── verify-index.ts                                     # Verify schema, exclusions, SHA-256 hashes, and Ed25519 signatures
