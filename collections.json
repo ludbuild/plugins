@@ -82,10 +82,10 @@
       "zh": "玩法模板合集"
     },
     "summary": {
-      "en": "Multi-engine starter scaffolds across 9 genres (3D Action RPG for Godot, Roguelike, Platformer, RPG, Beat-'em-up, Shmup, Shooter, Tower Defense, and General Starter).",
-      "zh": "覆盖 9 大品类的多引擎游戏起步模板（Godot 第三人称 3D 动作 RPG、肉鸽、平台跳跃、RPG、横版清版、纵版射击、FPS/TPS、塔防与通用基础模板）。"
+      "en": "Multi-engine starter scaffolds across 10 genres (3D Action RPG for Godot, Cards, Roguelike, Platformer, RPG, Beat-'em-up, Shmup, Shooter, Tower Defense, and General Starter).",
+      "zh": "覆盖 10 大品类的多引擎游戏起步模板（Godot 第三人称 3D 动作 RPG、卡牌、肉鸽、平台跳跃、RPG、横版清版、纵版射击、FPS/TPS、塔防与通用基础模板）。"
     },
-    "engines": ["godot", "unity", "cocos", "phaser", "pixi", "threejs"],
+    "engines": ["godot", "unity", "cocos", "phaser", "pixi", "threejs", "web"],
     "tags": ["template"],
     "match": {
       "tags": ["template"]
