@@ -80,6 +80,8 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 
 ### 📦 Game Templates (10)
 
+The nine multi-engine packages below require **LudBuild 0.6.6 or later** at the listed versions. They store shared files once and create complete, independent projects. Earlier clients can still install the latest compatible version from the catalog. The Godot-only third-person Action RPG keeps its existing requirements.
+
 All 76 playable projects across Godot, Cocos, Unity, Phaser and PixiJS include touch controls on mobile. The card plugin adds a standalone Web project with touch controls. Controls vary by game, from tapping the board to moving and aiming with two fingers. With LudBuild 0.3.26+, the Agent can query the running game’s actions and inspect the results. Supported commands vary by template and engine. Existing projects keep their current code.
 
 In new Web projects, reopening a workbench preview keeps saves in the same project. Rooms and Survivors keep separate wallets. FPS and TPS games retry failed checkpoint saves during play. A pending checkpoint works for respawning in the current session and can still be lost if you close the game before the write succeeds.
@@ -87,15 +89,15 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
 | **Third-person Action RPG** | `arpg3d-develop` | `0.9.0` | A Godot 4.7 melee adventure with lock-on, combos, parries, four encounters and checkpoints. Tune model scale and the lock-on camera independently. |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.9.6` | Five-engine aligned 2.5D belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
-| **Card Game Starter** | `card-develop` | `0.2.1` | Start a solo card game in static Web, Godot, Unity, Phaser, PixiJS or Cocos. Play ordered combos or turn-based defense, try one stage or draft between three, and edit the card data. Requires LudBuild 0.6.1+. |
-| **Game Foundation** | `game-develop` | `0.4.7` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.6` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
-| **Roguelike Templates** | `roguelike-develop` | `0.11.3` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests, three weapon and passive combinations, and an optional dev/preview `[F8]` live balance telemetry HUD & bridge. |
-| **RPG Templates** | `rpg-develop` | `0.9.5` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
-| **Vertical Shooter Templates** | `shmup-develop` | `0.1.3` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
-| **Shooter Templates** | `shooter-develop` | `0.6.7` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
-| **Tower Defense Templates** | `tower-develop` | `0.7.6` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.9.7` | Five-engine aligned 2.5D belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
+| **Card Game Starter** | `card-develop` | `0.2.2` | Start a solo card game in static Web, Godot, Unity, Phaser, PixiJS or Cocos. Play ordered combos or turn-based defense, try one stage or draft between three, and edit the card data. |
+| **Game Foundation** | `game-develop` | `0.4.8` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.7` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
+| **Roguelike Templates** | `roguelike-develop` | `0.11.4` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests, three weapon and passive combinations, and an optional dev/preview `[F8]` live balance telemetry HUD & bridge. |
+| **RPG Templates** | `rpg-develop` | `0.9.6` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.1.4` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
+| **Shooter Templates** | `shooter-develop` | `0.6.8` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
+| **Tower Defense Templates** | `tower-develop` | `0.7.7` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
 
 ### 🧭 Project Tools & Services (3)
 
