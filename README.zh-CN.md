@@ -100,10 +100,12 @@ Godot、Cocos、Unity、Phaser 和 PixiJS 的 70 个可玩模板均内置移动�
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
 | **资源检查** | `assets` | `0.1.9` | 检查工程中缺失、过期或尚未导出的 LudBuild 资源引用。 |
-| **游筑岛游戏 SDK** | `gamesdk` | `0.7.0` | 为 Godot、Unity（嵌入式 UPM 包 `Packages/com.xiaojiu.game-sdk/`）、Cocos Creator 和 Web 游戏接入游筑岛 SDK。可在 LudBuild 0.6.2 及以上版本的网页试玩中模拟成就、排行榜、存档冲突和离线回执。 |
+| **游筑岛游戏 SDK** | `gamesdk` | `0.8.0` | 为 Godot、Unity（嵌入式 UPM 包 `Packages/com.xiaojiu.game-sdk/`）、Cocos Creator 和 Web 游戏接入游筑岛 SDK。用本地 Mock 试玩和运行 Web 单元测试，再用游筑岛官方沙箱联调 Web 包。 |
 | **游筑岛 Ludisle 发布** | `ludisle-publish` | `0.4.10` | 支持 Godot（`.pck` 托管包按 `4.5` / `4.7` 语义版本线自动解析共享播放器，自动检测 `[autoload]` `*res://` / `*uid://` 接入并为桌面包声明 `game_sdk` 插件由服务端解析最新版，及单线程 Web `game.tar`）、Cocos Creator `3.8.8`（单文件 `game.tar` 双端共享内容包与 Web `merge_all_json` 单包，内置全引擎产物完整性门禁）、Unity 与 Web 工程按 macOS / Windows / Web 多平台出包；输出声明式 `content` / `media_contract` 契约，支持未提交草稿删除、8 槽位宣发图与资料双向同步及直传游筑岛（Ludisle）送审（要求客户端 `>=0.4.24`）。 |
 
-**GameSDK 0.7.0** 需要高于 0.6.1 的客户端。在 GameSDK 设置里开启默认关闭的「本地试玩沙箱」，点「设为项目值」并重新试玩。发布静态网页游戏时，请只打包整理好的 `dist/` 目录，避免带上插件安装包和工程配置。
+**GameSDK 0.8.0** 需要 LudBuild 0.6.2 或更高版本。在 GameSDK 设置中开启默认关闭的「本地试玩 Mock」，点「设为项目值」并重新试玩，可模拟成就、排行榜、存档冲突和离线回执。
+
+Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameSDKMock().sdk` 传给实际玩法代码。联调时执行 `lud-cli gamesdk sandbox-setup`，再用 `node tests/ludisle/ludisle-sandbox-cli.mjs --dir ./dist --csp` 启动游筑岛官方 Web 沙箱，导入创作者配置。发布时只打包游戏构建目录，排除 `tests/`、插件包和工程配置。
 
 ### 📚 官方推荐插件集合（5）
 
