@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-15_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-16_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **15 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+全部 **16 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
 
 LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-sound-design`（声音设计）和 `game-level-design`（关卡设计与路线检查）。这些技能无需安装顾问插件。历史安装包保留在 `packages/` 中。
 
@@ -78,14 +78,15 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 | **Cocos 引擎工具** | `cocos-tool` | `0.8.6` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与 `WfYSortContainer` `wfFootY` 排序/障碍碰撞体、零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
 | **Web 引擎工具** | `web-tool` | `0.5.6` | 根据 LudBuild 导出资源生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
 
-### 📦 游戏模板（8）
+### 📦 游戏模板（9）
 
-Godot、Cocos、Unity、Phaser 和 PixiJS 的 70 个可玩模板均内置移动端触控。操作随玩法变化，例如点按地图建塔，或双指同时移动和瞄准。使用 LudBuild 0.3.26 及以上版本，Agent 可在试玩时查询游戏支持的动作并检查执行结果。各模板和引擎支持的操作有差异。已有项目保留原有代码。
+Godot、Cocos、Unity、Phaser 和 PixiJS 的 71 个可玩模板均内置移动端触控。操作随玩法变化，例如点按地图建塔，或双指同时移动和瞄准。使用 LudBuild 0.3.26 及以上版本，Agent 可在试玩时查询游戏支持的动作并检查执行结果。各模板和引擎支持的操作有差异。已有项目保留原有代码。
 
 新建网页工程在工作台重新试玩时会沿用本项目的存档。房间和幸存者玩法分别保存钱包。第一人称和第三人称射击会在游戏中重试失败的检查点存档。等待写入期间仍可在本局复活，若写入成功前退出游戏，该检查点进度可能丢失。
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
+| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.9.0` | Godot 4.7 近战冒险，包含锁定、连击、弹反、四场战斗和检查点存档。可独立调整模型比例与锁定镜头。 |
 | **横版清版动作模板** | `beatemup-develop` | `0.9.6` | 五引擎对齐的 2.5D 横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
 | **多引擎游戏基础** | `game-develop` | `0.4.7` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
 | **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.7.6` | 五引擎对齐的 2D 平台跳跃（默认，含土狼时间/跳跃缓冲/可变跳高/非对称下落重力）与通用模块化横版动作模板，接入单源规格与 LudCore 核、实时 LudFeel 手感、平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
@@ -117,7 +118,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 | **Unity 创作套件** | `unity-creator-pack` | `unity` | `unity-export`、`assets`、`gamesdk` |
 | **Cocos 创作套件** | `cocos-creator-pack` | `cocos` | `cocos-tool`、`assets`、`gamesdk` |
 | **Web H5 创作套件** | `web-creator-pack` | `phaser`、`pixi`、`threejs` | `web-tool`、`assets`、`gamesdk` |
-| **玩法模板合集** | `game-templates-pack` | `godot`、`unity`、`cocos`、`phaser`、`pixi`、`threejs` | `beatemup-develop`、`game-develop`、`platformer-develop`、`roguelike-develop`、`rpg-develop`、`shmup-develop`、`shooter-develop`、`tower-develop` |
+| **玩法模板合集** | `game-templates-pack` | `godot`、`unity`、`cocos`、`phaser`、`pixi`、`threejs` | `arpg3d-develop`、`beatemup-develop`、`game-develop`、`platformer-develop`、`roguelike-develop`、`rpg-develop`、`shmup-develop`、`shooter-develop`、`tower-develop` |
 
 ---
 
@@ -172,7 +173,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 ## 🚀 维护者发版流程
 
 1. **开发与双语维护：**
-   - 独立插件按各自清单准备路径依赖。八个游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。
+   - 独立插件按各自清单准备路径依赖。九个游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。
    - 在 `lud-plugin.toml` 与 `Cargo.toml` 中递增 `version`（不要覆盖已发布的历史版本）。
    - 确保英文 `[plugin]` 与中文 `[plugin.zh]`（`display_name`、`summary`、`[plugin.zh.ops]`）同步完整，并核对 `cli` 客户端版本兼容范围。
 2. **构建插件。** 独立 Rust 插件在源码目录执行 `cargo test` 和 `cargo build --release --locked --target wasm32-wasip2`。游戏模板在模板仓库根目录运行 `bun run verify`，检查日志是否有跳过项。
