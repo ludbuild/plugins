@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![Plugins](https://img.shields.io/badge/plugins-18_official-2563eb?style=flat-square)](#plugin-catalog)
+[![Plugins](https://img.shields.io/badge/plugins-19_official-2563eb?style=flat-square)](#plugin-catalog)
 [![Agent Ready](https://img.shields.io/badge/Agent_Ready-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#recommended-use-with-an-ai-agent)
 [![Client Compatibility](https://img.shields.io/badge/LudBuild_Client-%3E0.2.2-16a34a?style=flat-square)](#quick-start)
 [![Index Schema](https://img.shields.io/badge/index-lud--plugin--index%2F2-6366f1?style=flat-square)](#repository-layout)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="plugin-catalog"></a>
 ## 🧩 Plugin Catalog
 
-All **18 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
+All **19 official plugins** are signed with Ed25519 (`18a1aecf37b595eb`) and provide full English + Chinese metadata. Each version lists its minimum client version in the catalog.
 
 LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-design` for audio and `game-level-design` for layouts and routes. These skills require no advisor plugin. Historical packages remain available in `packages/`.
 
@@ -80,25 +80,31 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 
 ### 📦 Game Templates (11)
 
-The nine multi-engine packages and the Phaser strategy starter below require **LudBuild 0.6.6 or later** at the listed versions. They store shared files once and create complete, independent projects. Earlier clients can still install the latest compatible version from the catalog. The Godot-only third-person Action RPG keeps its existing requirements.
+Choose from **20 game types** in Godot, Cocos, Unity, Phaser, PixiJS or standalone Web. Each of the **120 projects** keeps its own files after creation. Change gameplay settings in the project.
 
-All 80 playable projects across Godot, Cocos, Unity, Phaser and PixiJS include touch controls on mobile. The card plugin adds a standalone Web project with touch controls. Controls vary by game, from tapping the board to moving and aiming with two fingers. With LudBuild 0.3.26+, the Agent can query the running game’s actions and inspect the results. Supported commands vary by template and engine. Existing projects keep their current code.
+The listed versions of `platformer-develop`, `roguelike-develop` and `tower-develop` require **LudBuild 0.8.0** for bundled skill scripts. The other eight require 0.6.6 or later. Earlier clients can install the latest compatible release from the same catalog.
 
 In new Web projects, reopening a workbench preview keeps saves in the same project. Rooms and Survivors keep separate wallets. FPS and TPS games retry failed checkpoint saves during play. A pending checkpoint works for respawning in the current session and can still be lost if you close the game before the write succeeds.
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Third-person Action RPG** | `arpg3d-develop` | `0.9.1` | A Godot 4.7 melee adventure with lock-on, combos, parries, four encounters and checkpoints. Tune model scale and the lock-on camera independently. |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.9.8` | Five-engine aligned 2.5D belt-scrolling combat, single-source data + LudCore rules, enemy waves, depth sorting, multi-engine `combat-kit`/`bind`/`lint`, and hit feedback. |
-| **Card Game Starter** | `card-develop` | `0.2.3` | Start a solo card game in static Web, Godot, Unity, Phaser, PixiJS or Cocos. Play ordered combos or turn-based defense, try one stage or draft between three, and edit the card data. |
-| **Game Foundation** | `game-develop` | `0.4.9` | Five-engine starter projects with single-source spec, `StarterSim`/`StarterBots` LudCore kernel, generated `feel_schema` profiles, switchable sprites, cross-engine lint, and gameplay state inspection. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.7.8` | Five-engine 2D platformer (default, with tuned coyote/buffer/variable-jump/fall-gravity feel) and modular side-scrolling action starter with single-source spec + LudCore rules, live LudFeel, balance bots, bundled art across all engines, and multi-engine `action-kit`/`lint`. |
-| **Roguelike Templates** | `roguelike-develop` | `0.11.5` | Five engines with dungeon, survival, and action room templates. Survival includes optional elite chests, three weapon and passive combinations, and an optional dev/preview `[F8]` live balance telemetry HUD & bridge. |
-| **RPG Templates** | `rpg-develop` | `0.9.7` | Optional `--loot` adds equipment drops to action RPGs on all five engines. Five-engine turn-based, tactical, and action RPGs with single-source specs + LudCore kernels, bundled art packs, five-engine `whole-map` kit, and cross-engine lint. |
-| **Vertical Shooter Templates** | `shmup-develop` | `0.1.5` | Five-engine vertical arcade flight shooter with single-source spec + LudCore rules, cycling spread/laser weapons, missiles, bullet-canceling bombs, 3-stage multi-part bosses, focus-slow, procedural SFX/VFX, 2-style art packs, and cross-engine lint. |
-| **Shooter Templates** | `shooter-develop` | `0.6.9` | Five-engine FPS and TPS templates with single-source spec + LudCore rules, bundled 2-style art packs across all engines, cross-engine lint, and playtest state inspection. |
-| **Strategy Game Starter** | `slg-develop` | `0.1.0` | Four independent Phaser 3 projects with 13 scenarios across campaigns, real-time bases, turn-based 4X and offline alliance drills. Preview orders, review battle reports and resume from a save. |
-| **Tower Defense Templates** | `tower-develop` | `0.7.8` | Five-engine fixed-route tower defense with single-source spec + LudCore rules, bundled 2-style art packs, placement/economy/wave checks, and cross-engine lint. |
+| **Third-person Action RPG** | `arpg3d-develop` | `0.10.0` | Third-person melee combat with lock-on, combos, upgrades and checkpoints. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.0` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
+| **Card game starter** | `card-develop` | `0.3.0` | A solo card game with ordered combos, turn-based defense and configurable stages. |
+| **Game Foundation** | `game-develop` | `0.5.0` | A starter with shared rules, input handling and a playtest bridge. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.1` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
+| **Roguelike Templates** | `roguelike-develop` | `0.12.1` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
+| **RPG Templates** | `rpg-develop` | `0.10.0` | Party-based, tactical and action RPGs with skills for progression, grid combat and real-time battles. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.2.0` | A vertical shooter with weapon switching, missiles and enemy formations. |
+| **Shooter Templates** | `shooter-develop` | `0.7.0` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
+| **Strategy game starter** | `slg-develop` | `0.2.0` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
+| **Tower Defense Templates** | `tower-develop` | `0.8.1` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
+
+### 📚 Skill Packs (1)
+
+| Plugin | ID | Version | Description |
+| --- | --- | --- | --- |
+| **Genre Tuning** | `genre-tuning` | `0.1.1` | 14 skills for 24 genres. Run calculations for combat, production chains, match-three boards and rhythm timing. Requires LudBuild 0.8.0 or later. |
 
 ### 🧭 Project Tools & Services (3)
 
@@ -152,6 +158,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ├── README.zh-CN.md                                         # Simplified Chinese catalog overview
 ├── lud-plugin-index.json                                   # Signed catalog index (lud-plugin-index/2)
 ├── lud-plugin-index.json.sig                               # Detached Ed25519 signature (lud-plugin-signature/1)
+├── lud-plugin-templates.json                               # Signed template entries and engines by package digest
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin   # Plugin ZIP archive
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
 ├── icons/<sha256>.png                                      # Content-addressed plugin icons
@@ -177,8 +184,8 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ## 🚀 Maintainer Release Workflow
 
 1. **Develop & keep bilingual metadata complete:**
-   - Check each source manifest for local dependencies. The nine game plugins with WASM components share `crates/game-kit` in `ludbuild-game-templates`. The same repository stages `card-develop` and `slg-develop` as data-only template plugins.
-   - Bump `version` in `lud-plugin.toml` and `Cargo.toml` (never overwrite an already published version).
+   - Check each source manifest for local dependencies. The nine game plugins with WASM components share `crates/game-kit` in `ludbuild-game-templates`. The same repository stages `card-develop` and `slg-develop` as data-only template plugins. It also stages `genre-tuning` as a skills-only plugin.
+   - Bump `version` in `lud-plugin.toml` and, where present, `Cargo.toml` (never overwrite an already published version).
    - Ensure both `[plugin]` (English) and `[plugin.zh]` (`display_name`, `summary`, `[plugin.zh.ops]`) are complete and up to date, and keep `cli` semver compatibility accurate.
 2. **Build the plugin.** For a standalone Rust plugin, run `cargo test` and `cargo build --release --locked --target wasm32-wasip2` in its source checkout. For game templates, run `bun run verify` at the template repository root and check the log for skipped steps.
 
