@@ -76,11 +76,11 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 | **Godot Engine Tools** | `godot-export` | `0.12.7` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `z_index` sorting & `lud_walk_z_band` metadata, multi-variant `sound-pool/1.0` `AudioStreamRandomizer` `.randomizer.tres` export, built-in `frame_player.gd` & `prop_player.gd` GDScript runtimes, `BoneAttachment3D` sockets, headless `NavigationRegion3D` baking, multi-elevation `NavigationLink2D`, native `TileSet` terrains, and UI 9-slice `Theme`s) into native Godot resources, check projects (34+ Godot 4 gameplay/physics/shader/UID/export rules with auto-fix), detect headless `SCRIPT ERROR`s, and playtest Godot games inside LudBuild. |
 | **Unity Engine Tools** | `unity-export` | `0.8.6` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with unified `footY` `sortingOrder` & `PolygonCollider2D` obstacles, zero-GC particle runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Unity resources, prefabs, and bindings, check projects (27+ C#/YAML/WebGL/DOTS/pixel static rules with `.CompareTag` auto-fix & `UnityLockfile` preflight), and build/playtest Unity games as WebGL inside LudBuild. |
 | **Cocos Engine Tools** | `cocos-tool` | `0.8.6` | Sync LudBuild assets (including Spine 4.2, `scrolling_scene` 2.5D belt depth mode with `WfYSortContainer` `wfFootY` sorting & obstacle colliders, zero-alloc particle/Y-sort TypeScript runtimes, clip timings, weapon socket fallback & whole-map walkable Z-band) into native Cocos Creator 3.x resources, check projects (15+ TS lifecycle/hot-loop/resource rules), and build/playtest inside LudBuild. |
-| **Web Engine Tools** | `web-tool` | `0.5.6` | Generate Phaser 3, PixiJS 8, or standalone Three.js asset manifests and TypeScript loaders (with `scrolling_scene` 2.5D belt depth mode, unified `footY` depth/`zIndex` & `updateActorDepth`, `WfModelAnimator`, `SkeletonUtils.clone`, bone-tracked `SOCKET`s, `RoomEnvironment` PBR IBL, `disposeObject3D`, `WfCameraRig` & `wf-dom-ui.ts`), scaffold fixed-timestep Vite + Three.js + Rapier 3D starters (`scaffold-three`), lint 13 Web game HUD/3D/WebGL pitfalls (`lint`), package portal-ready ZIPs (`package-zip`), and playtest inside LudBuild. |
+| **Web Engine Tools** | `web-tool` | `0.6.0` | Generate LudLite, Phaser 3, PixiJS 8, or standalone Three.js asset manifests and TypeScript loaders (with `scrolling_scene` 2.5D belt depth mode, unified `footY` depth/`zIndex` & `updateActorDepth`, `WfModelAnimator`, `SkeletonUtils.clone`, bone-tracked `SOCKET`s, `RoomEnvironment` PBR IBL, `disposeObject3D`, `WfCameraRig` & `wf-dom-ui.ts`), scaffold fixed-timestep Vite + Three.js + Rapier 3D starters (`scaffold-three`), lint 13 Web game HUD/3D/WebGL pitfalls (`lint`), package portal-ready ZIPs (`package-zip`), and playtest inside LudBuild. |
 
 ### 📦 Game Templates (11)
 
-Choose from **20 game types** in Godot, Cocos, Unity, Phaser, PixiJS or standalone Web. Each of the **120 projects** keeps its own files after creation. Change gameplay settings in the project.
+Choose from **20 game types** in Godot, Cocos, Unity, Phaser, PixiJS or [LudLite](https://github.com/ludbuild/ludlite/releases/tag/v0.1.0) (Web). All 20 Web projects include LudLite 0.1.0. Each of the **120 projects** keeps its own files after creation. Change gameplay settings in the project.
 
 The listed versions of `platformer-develop`, `roguelike-develop` and `tower-develop` require **LudBuild 0.8.0** for bundled skill scripts. The other eight require 0.6.6 or later. Earlier clients can install the latest compatible release from the same catalog.
 
@@ -88,17 +88,17 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Third-person Action RPG** | `arpg3d-develop` | `0.10.0` | Third-person melee combat with lock-on, combos, upgrades and checkpoints. |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.0` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
-| **Card game starter** | `card-develop` | `0.3.0` | A solo card game with ordered combos, turn-based defense and configurable stages. |
-| **Game Foundation** | `game-develop` | `0.5.0` | A starter with shared rules, input handling and a playtest bridge. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.1` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
-| **Roguelike Templates** | `roguelike-develop` | `0.12.1` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
-| **RPG Templates** | `rpg-develop` | `0.10.0` | Party-based, tactical and action RPGs with skills for progression, grid combat and real-time battles. |
-| **Vertical Shooter Templates** | `shmup-develop` | `0.2.0` | A vertical shooter with weapon switching, missiles and enemy formations. |
-| **Shooter Templates** | `shooter-develop` | `0.7.0` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
-| **Strategy game starter** | `slg-develop` | `0.2.0` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
-| **Tower Defense Templates** | `tower-develop` | `0.8.1` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
+| **Third-person Action RPG** | `arpg3d-develop` | `0.10.1` | Third-person melee combat with lock-on, combos, upgrades and checkpoints. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.1` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
+| **Card game starter** | `card-develop` | `0.3.1` | A solo card game with ordered combos, turn-based defense and configurable stages. |
+| **Game Foundation** | `game-develop` | `0.5.1` | A starter with shared rules, input handling and a playtest bridge. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.2` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
+| **Roguelike Templates** | `roguelike-develop` | `0.12.2` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
+| **RPG Templates** | `rpg-develop` | `0.10.1` | Party-based, tactical and action RPGs with skills for progression, grid combat and real-time battles. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.2.1` | A vertical shooter with weapon switching, missiles and enemy formations. |
+| **Shooter Templates** | `shooter-develop` | `0.7.1` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
+| **Strategy game starter** | `slg-develop` | `0.2.1` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
+| **Tower Defense Templates** | `tower-develop` | `0.8.2` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
 
 ### 📚 Skill Packs (1)
 
@@ -127,7 +127,7 @@ Defined declaratively in [`collections.json`](collections.json) and expanded int
 | **Godot Creator Pack** | `godot-creator-pack` | `godot` | `godot-export`, `assets`, `gamesdk` |
 | **Unity Creator Pack** | `unity-creator-pack` | `unity` | `unity-export`, `assets`, `gamesdk` |
 | **Cocos Creator Pack** | `cocos-creator-pack` | `cocos` | `cocos-tool`, `assets`, `gamesdk` |
-| **Web H5 Creator Pack** | `web-creator-pack` | `phaser`, `pixi`, `threejs` | `web-tool`, `assets`, `gamesdk` |
+| **Web H5 Creator Pack** | `web-creator-pack` | `phaser`, `pixi`, `threejs`, `web` | `web-tool`, `assets`, `gamesdk` |
 | **Game Starter Templates** | `game-templates-pack` | `godot`, `unity`, `cocos`, `phaser`, `pixi`, `threejs`, `web` | `arpg3d-develop`, `beatemup-develop`, `card-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shmup-develop`, `shooter-develop`, `slg-develop`, `tower-develop` |
 
 ---

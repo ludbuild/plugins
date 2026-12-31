@@ -63,13 +63,13 @@
       "zh": "Web H5 创作套件"
     },
     "summary": {
-      "en": "Core Phaser / PixiJS / Three.js workflow: typed loaders & inline playtest, asset reference checks, and LudIsle GameSDK.",
-      "zh": "Phaser / PixiJS / Three.js 核心工作流：强类型加载器与内嵌试玩、资源引用检查与游筑岛 GameSDK。"
+      "en": "Core LudLite / Phaser / PixiJS / Three.js workflow: typed loaders & inline playtest, asset reference checks, and LudIsle GameSDK.",
+      "zh": "LudLite / Phaser / PixiJS / Three.js 核心工作流：强类型加载器与内嵌试玩、资源引用检查与游筑岛 GameSDK。"
     },
-    "engines": ["phaser", "pixi", "threejs"],
+    "engines": ["phaser", "pixi", "threejs", "web"],
     "tags": ["starter"],
     "match": {
-      "engines": ["phaser", "pixi", "threejs"],
+      "engines": ["phaser", "pixi", "threejs", "web"],
       "include_universal": true,
       "tags": ["export", "playtest", "assets", "sdk"],
       "exclude_tags": ["template"]

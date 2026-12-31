@@ -76,11 +76,11 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 | **Godot 引擎工具** | `godot-export` | `0.12.7` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `z_index` 排序/`lud_walk_z_band` 元数据、多变体 `sound-pool/1.0` 原生 `AudioStreamRandomizer` `.randomizer.tres` 导出、内置 `frame_player.gd` 与 `prop_player.gd` 运行时、3D `BoneAttachment3D` 骨骼挂点、无头 `NavigationRegion3D` 烘焙、2D 跨高度层 `NavigationLink2D`、原生 `TileSet` 地形集与 UI 9-Slice `Theme`）同步为 Godot 原生资源，检查工程问题（34+ 条 Godot 4 物理/信号/Shader/UID/导出静态规则与自动修复）、检测无头运行 `SCRIPT ERROR`，并支持一键内嵌试玩。 |
 | **Unity 引擎工具** | `unity-export` | `0.8.6` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与统一 `footY` `sortingOrder`/障碍 `PolygonCollider2D`、零 GC 粒子 C# 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Unity 原生资源、预制体与绑定代码，检查工程问题（27+ 条 C#/YAML/WebGL/DOTS/像素静态规则、`.CompareTag` 自动修复与 `UnityLockfile` 预检），并支持构建 WebGL 在 LudBuild 内直接试玩。 |
 | **Cocos 引擎工具** | `cocos-tool` | `0.8.6` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与 `WfYSortContainer` `wfFootY` 排序/障碍碰撞体、零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
-| **Web 引擎工具** | `web-tool` | `0.5.6` | 根据 LudBuild 导出资源生成 Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
+| **Web 引擎工具** | `web-tool` | `0.6.0` | 根据 LudBuild 导出资源生成 LudLite、Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
 
 ### 📦 游戏模板（11）
 
-**20 种玩法**均支持 Godot、Cocos、Unity、Phaser、PixiJS 和独立 Web，共 **120 个可创建工程**。创建后可在工程内调整玩法，卸载模板插件不影响已有工程。
+**20 种玩法**均支持 Godot、Cocos、Unity、Phaser、PixiJS 和 [LudLite](https://github.com/ludbuild/ludlite/releases/tag/v0.1.0)（Web），共 **120 个可创建工程**。20 个 Web 工程都随附 LudLite 0.1.0。创建后可在工程内调整玩法，卸载模板插件不影响已有工程。
 
 下表中 `platformer-develop`、`roguelike-develop` 与 `tower-develop` 随技能附带脚本，所列版本需要 **LudBuild 0.8.0** 及以上版本。其余八个模板包需要 0.6.6 及以上版本。旧客户端仍可安装与其兼容的最新版本。
 
@@ -88,17 +88,17 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.10.0` | 第三人称近战，支持锁定、连击、成长和检查点。 |
-| **横版清版动作模板** | `beatemup-develop` | `0.10.0` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
-| **卡牌游戏起步模板** | `card-develop` | `0.3.0` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
-| **多引擎游戏基础** | `game-develop` | `0.5.0` | 通用工程，含玩法规则、输入处理和试玩接口。 |
-| **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.1` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.12.1` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
-| **RPG 模板** | `rpg-develop` | `0.10.0` | 小队角色扮演、战棋与动作角色扮演，附成长、网格战斗和即时战斗调优技能。 |
-| **飞机大战模板** | `shmup-develop` | `0.2.0` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
-| **射击游戏模板** | `shooter-develop` | `0.7.0` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
-| **战略游戏起步模板** | `slg-develop` | `0.2.0` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
-| **塔防模板** | `tower-develop` | `0.8.1` | 固定路线塔防，可检查建塔位置、敌人路径和波次平衡。 |
+| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.10.1` | 第三人称近战，支持锁定、连击、成长和检查点。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.10.1` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
+| **卡牌游戏起步模板** | `card-develop` | `0.3.1` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
+| **多引擎游戏基础** | `game-develop` | `0.5.1` | 通用工程，含玩法规则、输入处理和试玩接口。 |
+| **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.2` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.12.2` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
+| **RPG 模板** | `rpg-develop` | `0.10.1` | 小队角色扮演、战棋与动作角色扮演，附成长、网格战斗和即时战斗调优技能。 |
+| **飞机大战模板** | `shmup-develop` | `0.2.1` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
+| **射击游戏模板** | `shooter-develop` | `0.7.1` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
+| **战略游戏起步模板** | `slg-develop` | `0.2.1` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
+| **塔防模板** | `tower-develop` | `0.8.2` | 固定路线塔防，可检查建塔位置、敌人路径和波次平衡。 |
 
 ### 📚 技能包（1）
 
@@ -127,7 +127,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 | **Godot 创作套件** | `godot-creator-pack` | `godot` | `godot-export`、`assets`、`gamesdk` |
 | **Unity 创作套件** | `unity-creator-pack` | `unity` | `unity-export`、`assets`、`gamesdk` |
 | **Cocos 创作套件** | `cocos-creator-pack` | `cocos` | `cocos-tool`、`assets`、`gamesdk` |
-| **Web H5 创作套件** | `web-creator-pack` | `phaser`、`pixi`、`threejs` | `web-tool`、`assets`、`gamesdk` |
+| **Web H5 创作套件** | `web-creator-pack` | `phaser`、`pixi`、`threejs`、`web` | `web-tool`、`assets`、`gamesdk` |
 | **玩法模板合集** | `game-templates-pack` | `godot`、`unity`、`cocos`、`phaser`、`pixi`、`threejs`、`web` | `arpg3d-develop`、`beatemup-develop`、`card-develop`、`game-develop`、`platformer-develop`、`roguelike-develop`、`rpg-develop`、`shmup-develop`、`shooter-develop`、`slg-develop`、`tower-develop` |
 
 ---
