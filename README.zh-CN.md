@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-18_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-19_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **18 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+全部 **19 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
 
 LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-sound-design`（声音设计）和 `game-level-design`（关卡设计与路线检查）。这些技能无需安装顾问插件。历史安装包保留在 `packages/` 中。
 
@@ -80,25 +80,31 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 
 ### 📦 游戏模板（11）
 
-下表中 9 个多引擎插件和 Phaser 战略插件的所列版本需要 **LudBuild 0.6.6 及以上版本**。安装包只存一份相同内容，创建的每个游戏工程仍有完整、独立的文件。旧客户端可继续从目录安装与其兼容的最新版本。仅支持 Godot 的第三人称 3D 动作 RPG 维持原有版本要求。
+**20 种玩法**均支持 Godot、Cocos、Unity、Phaser、PixiJS 和独立 Web，共 **120 个可创建工程**。创建后可在工程内调整玩法，卸载模板插件不影响已有工程。
 
-Godot、Cocos、Unity、Phaser 和 PixiJS 的 80 个可玩模板均内置移动端触控。卡牌插件另带一个支持触控的静态 Web 工程。操作随玩法变化，例如点按地图建塔，或双指同时移动和瞄准。使用 LudBuild 0.3.26 及以上版本，Agent 可在试玩时查询游戏支持的动作并检查执行结果。各模板和引擎支持的操作有差异。已有项目保留原有代码。
+下表中 `platformer-develop`、`roguelike-develop` 与 `tower-develop` 随技能附带脚本，所列版本需要 **LudBuild 0.8.0** 及以上版本。其余八个模板包需要 0.6.6 及以上版本。旧客户端仍可安装与其兼容的最新版本。
 
 新建网页工程在工作台重新试玩时会沿用本项目的存档。房间和幸存者玩法分别保存钱包。第一人称和第三人称射击会在游戏中重试失败的检查点存档。等待写入期间仍可在本局复活，若写入成功前退出游戏，该检查点进度可能丢失。
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.9.1` | Godot 4.7 近战冒险，包含锁定、连击、弹反、四场战斗和检查点存档。可独立调整模型比例与锁定镜头。 |
-| **横版清版动作模板** | `beatemup-develop` | `0.9.8` | 五引擎对齐的 2.5D 横版清版战斗、单源规格与 LudCore 规则核、敌人波次、纵深排序、多引擎 `combat-kit`/`bind`/`lint` 与受击反馈。 |
-| **卡牌游戏起步模板** | `card-develop` | `0.2.3` | 用静态 Web、Godot、Unity、Phaser、PixiJS 或 Cocos 创建单人卡牌游戏。可选顺序连牌或回合护航、单站练习或三站选牌，牌表可编辑。 |
-| **多引擎游戏基础** | `game-develop` | `0.4.9` | 五引擎对齐的起步工程，接入单源规格、`StarterSim`/`StarterBots` LudCore 核、声明式 `feel_schema` 手感生成、可切换精灵、跨引擎静态检查与试玩状态查询。 |
-| **平台跳跃与横版动作 RPG 模板** | `platformer-develop` | `0.7.8` | 五引擎对齐的 2D 平台跳跃（默认，含土狼时间/跳跃缓冲/可变跳高/非对称下落重力）与通用模块化横版动作模板，接入单源规格与 LudCore 核、实时 LudFeel 手感、平衡机器人、全引擎双套贴图包及多引擎 `action-kit`/`lint`。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.11.5` | 覆盖五引擎的地牢、幸存者与动作房间模板。幸存者支持可选的精英宝箱、三组武器和被动联动，以及开发/预览专用可选 `F8` 实时压迫遥测浮层与预览桥接。 |
-| **RPG 模板** | `rpg-develop` | `0.9.7` | 五引擎动作 RPG 可用 `--loot` 开启掉落换装。五引擎对齐的回合制、战棋与动作 RPG，接入单源规格与 LudCore 核、全引擎双套贴图包、五引擎 `whole-map` 整图套件与跨引擎检查。 |
-| **飞机大战模板** | `shmup-develop` | `0.1.5` | 五引擎对齐的纵版飞行射击模板，接入单源规格与 LudCore 核、散弹/激光双主武轮换升级、追踪/直飞导弹、清屏炸弹、三关多部位首领、慢速精准躲弹、程序化音效特效、双套贴图包及跨引擎弹幕与判定检查。 |
-| **射击游戏模板** | `shooter-develop` | `0.6.9` | 五引擎对齐的第一/第三人称射击模板，接入单源规格与 LudCore 核、全引擎双套贴图包、跨引擎静态检查与试玩状态查询。 |
-| **战略游戏起步模板** | `slg-develop` | `0.1.0` | 四个独立的 Phaser 3 工程，覆盖战役争夺、即时基地、回合制 4X 和离线联盟演练，共 13 种战况。可预览调令、复盘战报和续档。 |
-| **塔防模板** | `tower-develop` | `0.7.8` | 五引擎对齐的固定路线塔防，接入单源规格与 LudCore 核、全引擎双套贴图包、建塔/经济/波次规则验证与跨引擎检查。 |
+| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.10.0` | 第三人称近战，支持锁定、连击、成长和检查点。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.10.0` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
+| **卡牌游戏起步模板** | `card-develop` | `0.3.0` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
+| **多引擎游戏基础** | `game-develop` | `0.5.0` | 通用工程，含玩法规则、输入处理和试玩接口。 |
+| **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.1` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.12.1` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
+| **RPG 模板** | `rpg-develop` | `0.10.0` | 小队角色扮演、战棋与动作角色扮演，附成长、网格战斗和即时战斗调优技能。 |
+| **飞机大战模板** | `shmup-develop` | `0.2.0` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
+| **射击游戏模板** | `shooter-develop` | `0.7.0` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
+| **战略游戏起步模板** | `slg-develop` | `0.2.0` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
+| **塔防模板** | `tower-develop` | `0.8.1` | 固定路线塔防，可检查建塔位置、敌人路径和波次平衡。 |
+
+### 📚 技能包（1）
+
+| 插件名称 | 包 ID | 版本 | 功能简介 |
+| --- | --- | --- | --- |
+| **玩法数值调优** | `genre-tuning` | `0.1.1` | 14 项技能覆盖 24 类玩法，附格斗、生产链、三消和音游的试算脚本。需要 LudBuild 0.8.0 及以上版本。 |
 
 ### 🧭 工程工具与服务（3）
 
@@ -152,6 +158,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 ├── README.zh-CN.md                                         # 简体中文插件目录说明
 ├── lud-plugin-index.json                                   # 已签名的插件索引（lud-plugin-index/2）
 ├── lud-plugin-index.json.sig                               # 索引独立 Ed25519 签名（lud-plugin-signature/1）
+├── lud-plugin-templates.json                               # 按插件包摘要列出的模板与引擎，附独立签名
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin   # 插件 ZIP 发布包
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
 ├── icons/<sha256>.png                                      # 内容寻址插件图标
@@ -177,8 +184,8 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 ## 🚀 维护者发版流程
 
 1. **开发与双语维护：**
-   - 独立插件按各自清单准备路径依赖。九个带 WASM 组件的游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。同仓库的 `card-develop` 和 `slg-develop` 以纯模板形式打包。
-   - 在 `lud-plugin.toml` 与 `Cargo.toml` 中递增 `version`（不要覆盖已发布的历史版本）。
+   - 独立插件按各自清单准备路径依赖。九个带 WASM 组件的游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。同仓库的 `card-develop` 和 `slg-develop` 以纯模板形式打包。纯技能包 `genre-tuning` 也在该仓库打包。
+   - 在 `lud-plugin.toml` 与对应的 `Cargo.toml`（如有）中递增 `version`（不要覆盖已发布的历史版本）。
    - 确保英文 `[plugin]` 与中文 `[plugin.zh]`（`display_name`、`summary`、`[plugin.zh.ops]`）同步完整，并核对 `cli` 客户端版本兼容范围。
 2. **构建插件。** 独立 Rust 插件在源码目录执行 `cargo test` 和 `cargo build --release --locked --target wasm32-wasip2`。游戏模板在模板仓库根目录运行 `bun run verify`，检查日志是否有跳过项。
 

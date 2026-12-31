@@ -20,7 +20,7 @@ This is the official signed plugin catalog for **LudBuild** (`https://github.com
 | Client compatibility | `> 0.2.2` (`0.2.3+`) |
 
 Key paths:
-- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (18 official plugins, full EN + ZH metadata)
+- `lud-plugin-index.json` + `lud-plugin-index.json.sig` — signed catalog index (19 official plugins, full EN + ZH metadata)
 - `packages/<name>/<name>-<version>.ludplugin[.sig]` — immutable signed plugin archives
 - `icons/<sha256>.png` — content-addressed plugin icons
 - `skills/create-plugin-repo/` — step-by-step Agent Skill & tutorial (`SKILL.md` / `SKILL.zh-CN.md`) for building custom plugins and third-party plugin repositories
@@ -39,9 +39,9 @@ Key paths:
    - **Unity:** `unity-export` (sync + lint + WebGL playtest)
    - **Cocos Creator 3.x:** `cocos-tool` (sync + lint + web playtest)
    - **Web (Phaser / PixiJS / Three.js / HTML5):** `web-tool` (Phaser 3 / PixiJS 8 sync + HTML5/Web playtest)
-   - **Starter game templates:** `arpg3d-develop` (Godot), `beatemup-develop`, `card-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shmup-develop`, `shooter-develop`, `slg-develop` (Phaser), `tower-develop`
+   - **Starter game templates:** `arpg3d-develop`, `beatemup-develop`, `card-develop`, `game-develop`, `platformer-develop`, `roguelike-develop`, `rpg-develop`, `shmup-develop`, `shooter-develop`, `slg-develop`, `tower-develop`
    - **Project tools & services:** `assets`, `gamesdk`, `ludisle-publish`
-   - **Game design:** Use built-in Agent skills `game-optimize`, `game-sound-design` and `game-level-design`. No advisor plugin installation is needed.
+   - **Game design:** Use built-in Agent skills `game-optimize`, `game-sound-design` and `game-level-design`. For genre-specific calculations and guides, install `genre-tuning` (LudBuild 0.8.0+).
 3. Check the user's client version (`lud-cli --version`) — official plugins require LudBuild **`> 0.2.2`**.
 4. Install with `lud-cli plugin install <id>` (always let the user confirm installation prompts in the desktop client; never attempt to bypass confirmation).
 

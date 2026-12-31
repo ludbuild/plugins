@@ -1,0 +1,1 @@
+{"schema":"lud-plugin-signature/1","public_key":"8d14f132abccc721d1f3a9512a55e20af108f845c0159051f8b9700d9adc2dff","value":"3705800a30c0f11c646e98eef681e89f5d8c5c5fb6f00ae99fdbe8dcb87c80f5d4a859a300f63c1c8526c1ffb865b8d2cb2bbebc34f27436102faac36e7c9607"}
