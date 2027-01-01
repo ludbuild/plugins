@@ -6,7 +6,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-[![官方插件](https://img.shields.io/badge/官方插件-20_个-2563eb?style=flat-square)](#插件目录一览)
+[![官方插件](https://img.shields.io/badge/官方插件-19_个-2563eb?style=flat-square)](#插件目录一览)
 [![Agent 友好](https://img.shields.io/badge/Agent_友好-AGENTS.md_%2B_Skills-7c3aed?style=flat-square)](#推荐方式交给-ai-agent-使用本仓库)
 [![客户端兼容](https://img.shields.io/badge/LudBuild_客户端-%3E0.2.2-16a34a?style=flat-square)](#快速开始)
 [![索引协议](https://img.shields.io/badge/索引协议-lud--plugin--index%2F2-6366f1?style=flat-square)](#仓库目录结构)
@@ -65,7 +65,7 @@ lud-cli plugin source add https://raw.githubusercontent.com/ludbuild/plugins/ref
 <a id="插件目录一览"></a>
 ## 🧩 插件目录一览
 
-全部 **20 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
+全部 **19 个官方插件**均使用 Ed25519（`18a1aecf37b595eb`）签名，并内置完整的中英文名称、简介与操作说明。各版本所需的最低客户端版本见插件索引。
 
 LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-sound-design`（声音设计）和 `game-level-design`（关卡设计与路线检查）。这些技能无需安装顾问插件。历史安装包保留在 `packages/` 中。
 
@@ -78,7 +78,7 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 | **Cocos 引擎工具** | `cocos-tool` | `0.8.6` | 将 LudBuild 资源（含 Spine 4.2、`scrolling_scene` 2.5D 纵深清版模式与 `WfYSortContainer` `wfFootY` 排序/障碍碰撞体、零分配粒子/Y-Sort TypeScript 运行时、动作时间窗、武器挂点回退与整图可行走纵深带）同步为 Cocos Creator 3.x 原生资源，检查工程问题（15+ 条 TS 生命周期/热路径/资源静态规则），并支持构建 Web 版本在 LudBuild 内直接试玩。 |
 | **Web 引擎工具** | `web-tool` | `0.6.0` | 根据 LudBuild 导出资源生成 LudLite、Phaser 3、PixiJS 8 或独立 Three.js 资源清单与加载器（含 `scrolling_scene` 2.5D 纵深清版模式、统一 `footY` depth/`zIndex` 与 `updateActorDepth`、`WfModelAnimator`、`SkeletonUtils.clone`、骨骼 `SOCKET` 动态跟随、`RoomEnvironment` PBR 环境光、`disposeObject3D`、`WfCameraRig` 与 `wf-dom-ui.ts`），提供固定步长 Vite + Three.js + Rapier 3D 起步工程（`scaffold-three`）、13 条 Web 游戏静态体检（`lint`）、门户发布打包（`package-zip`）及内嵌试玩。 |
 
-### 📦 游戏模板（12）
+### 📦 游戏模板（11）
 
 **21 种玩法**均支持 Godot、Cocos、Unity、Phaser、PixiJS 和 [LudLite](https://github.com/ludbuild/ludlite/releases/tag/v0.1.0)（Web），共 **126 个可创建工程**。21 个 Web 工程都随附 LudLite 0.1.0。创建后可在工程内调整玩法，卸载模板插件不影响已有工程。
 
@@ -88,14 +88,13 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **第三人称 3D 动作 RPG** | `arpg3d-develop` | `0.10.1` | 第三人称近战，支持锁定、连击、成长和检查点。 |
 | **横版清版动作模板** | `beatemup-develop` | `0.10.1` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
 | **卡牌游戏起步模板** | `card-develop` | `0.3.1` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
 | **多引擎游戏基础** | `game-develop` | `0.5.1` | 通用工程，含玩法规则、输入处理和试玩接口。 |
 | **增量游戏模板** | `incremental-develop` | `0.2.0` | 在六种引擎中采集、加工和发货。从同一存档对比升级前后的净收益、回本时间和订单进度。需要 LudBuild 0.8.0 及以上版本。 |
 | **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.2` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
 | **Roguelike 模板** | `roguelike-develop` | `0.12.2` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
-| **RPG 模板** | `rpg-develop` | `0.10.2` | 小队角色扮演、战棋与动作角色扮演，附成长、网格战斗和即时战斗调优技能。 |
+| **RPG 模板** | `rpg-develop` | `0.11.0` | 小队回合制、战棋、俯视角动作和第三人称 3D RPG，附成长、目标锁定、连击与弹反调优技能。 |
 | **飞机大战模板** | `shmup-develop` | `0.2.1` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
 | **射击游戏模板** | `shooter-develop` | `0.7.1` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
 | **战略游戏起步模板** | `slg-develop` | `0.2.1` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
@@ -129,7 +128,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 | **Unity 创作套件** | `unity-creator-pack` | `unity` | `unity-export`、`assets`、`gamesdk` |
 | **Cocos 创作套件** | `cocos-creator-pack` | `cocos` | `cocos-tool`、`assets`、`gamesdk` |
 | **Web H5 创作套件** | `web-creator-pack` | `phaser`、`pixi`、`threejs`、`web` | `web-tool`、`assets`、`gamesdk` |
-| **玩法模板合集** | `game-templates-pack` | `godot`、`unity`、`cocos`、`phaser`、`pixi`、`threejs`、`web` | `arpg3d-develop`、`beatemup-develop`、`card-develop`、`game-develop`、`incremental-develop`、`platformer-develop`、`roguelike-develop`、`rpg-develop`、`shmup-develop`、`shooter-develop`、`slg-develop`、`tower-develop` |
+| **玩法模板合集** | `game-templates-pack` | `godot`、`unity`、`cocos`、`phaser`、`pixi`、`threejs`、`web` | `beatemup-develop`、`card-develop`、`game-develop`、`incremental-develop`、`platformer-develop`、`roguelike-develop`、`rpg-develop`、`shmup-develop`、`shooter-develop`、`slg-develop`、`tower-develop` |
 
 ---
 
