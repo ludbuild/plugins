@@ -82,23 +82,25 @@ LudBuild Agent includes `game-optimize` for balance and controls, `game-sound-de
 
 Choose from **21 game types** in Godot, Cocos, Unity, Phaser, PixiJS or [LudLite](https://github.com/ludbuild/ludlite/releases/tag/v0.1.0) (Web). All 21 Web projects include LudLite 0.1.0. Each of the **126 projects** keeps its own files after creation. Change gameplay settings in the project.
 
-The listed versions of `platformer-develop`, `roguelike-develop` and `tower-develop` require **LudBuild 0.8.0** for bundled skill scripts. The other nine require 0.6.6 or later. Earlier clients can install the latest compatible release from the same catalog.
+Clients with gameplay grouping discover games and engines from the [signed template catalog](lud-plugin-templates.json) for each compatible package. Installed plugins supply their own groups and forms. Publishers can declare [`group.json`](skills/create-plugin-repo/references/manifest-and-index.md) beside the first template without registering games in the client.
+
+The listed versions of `incremental-develop`, `platformer-develop`, `roguelike-develop` and `tower-develop` require **LudBuild 0.8.0** for bundled skill scripts. The other seven require 0.6.6 or later. Earlier clients can install the latest compatible release from the same catalog.
 
 In new Web projects, reopening a workbench preview keeps saves in the same project. Rooms and Survivors keep separate wallets. FPS and TPS games retry failed checkpoint saves during play. A pending checkpoint works for respawning in the current session and can still be lost if you close the game before the write succeeds.
 
 | Plugin | ID | Version | Description |
 | --- | --- | --- | --- |
-| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.1` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
-| **Card game starter** | `card-develop` | `0.3.1` | A solo card game with ordered combos, turn-based defense and configurable stages. |
-| **Game Foundation** | `game-develop` | `0.5.1` | A starter with shared rules, input handling and a playtest bridge. |
-| **Incremental Game Templates** | `incremental-develop` | `0.2.0` | Gather, refine and ship goods across six engines. Compare net earnings, break-even time and order progress from the same save. Requires LudBuild 0.8.0 or later. |
-| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.2` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
-| **Roguelike Templates** | `roguelike-develop` | `0.12.2` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
-| **RPG Templates** | `rpg-develop` | `0.11.0` | Party, tactical, top-down action and third-person 3D RPGs. Includes guides for progression, lock-on, combos and parry timing. |
-| **Vertical Shooter Templates** | `shmup-develop` | `0.2.1` | A vertical shooter with weapon switching, missiles and enemy formations. |
-| **Shooter Templates** | `shooter-develop` | `0.7.1` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
-| **Strategy game starter** | `slg-develop` | `0.2.1` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
-| **Tower Defense Templates** | `tower-develop` | `0.8.3` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
+| **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.2` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
+| **Card game starter** | `card-develop` | `0.3.2` | A solo card game with ordered combos, turn-based defense and configurable stages. |
+| **Game Foundation** | `game-develop` | `0.5.2` | A starter with shared rules, input handling and a playtest bridge. |
+| **Incremental Game Templates** | `incremental-develop` | `0.2.1` | Gather, refine and ship goods across six engines. Compare net earnings, break-even time and order progress from the same save. Requires LudBuild 0.8.0 or later. |
+| **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.3` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
+| **Roguelike Templates** | `roguelike-develop` | `0.12.3` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
+| **RPG Templates** | `rpg-develop` | `0.11.1` | Party, tactical, top-down action and third-person 3D RPGs. Includes guides for progression, lock-on, combos and parry timing. |
+| **Vertical Shooter Templates** | `shmup-develop` | `0.2.2` | A vertical shooter with weapon switching, missiles and enemy formations. |
+| **Shooter Templates** | `shooter-develop` | `0.7.2` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
+| **Strategy game starter** | `slg-develop` | `0.2.2` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
+| **Tower Defense Templates** | `tower-develop` | `0.8.4` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
 
 ### 📚 Skill Packs (1)
 
@@ -158,7 +160,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ├── README.zh-CN.md                                         # Simplified Chinese catalog overview
 ├── lud-plugin-index.json                                   # Signed catalog index (lud-plugin-index/2)
 ├── lud-plugin-index.json.sig                               # Detached Ed25519 signature (lud-plugin-signature/1)
-├── lud-plugin-templates.json                               # Signed template entries and engines by package digest
+├── lud-plugin-templates.json                               # Signed groups and template engines by package digest
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin   # Plugin ZIP archive
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
 ├── icons/<sha256>.png                                      # Content-addressed plugin icons
@@ -184,7 +186,7 @@ You can drop `skills/create-plugin-repo/` directly into Claude Code, Codex, Curs
 ## 🚀 Maintainer Release Workflow
 
 1. **Develop & keep bilingual metadata complete:**
-   - Check each source manifest for local dependencies. The ten game plugins with WASM components share `crates/game-kit` in `ludbuild-game-templates`. The same repository stages `card-develop` and `slg-develop` as data-only template plugins. It also stages `genre-tuning` as a skills-only plugin.
+   - Check each source manifest for local dependencies. The nine game plugins with WASM components share `crates/game-kit` in `ludbuild-game-templates`. The same repository stages `card-develop` and `slg-develop` as data-only template plugins. It also stages `genre-tuning` as a skills-only plugin.
    - Bump `version` in `lud-plugin.toml` and, where present, `Cargo.toml` (never overwrite an already published version).
    - Ensure both `[plugin]` (English) and `[plugin.zh]` (`display_name`, `summary`, `[plugin.zh.ops]`) are complete and up to date, and keep `cli` semver compatibility accurate.
 2. **Build the plugin.** For a standalone Rust plugin, run `cargo test` and `cargo build --release --locked --target wasm32-wasip2` in its source checkout. For game templates, run `bun run verify` at the template repository root and check the log for skipped steps.

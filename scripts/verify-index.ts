@@ -38,12 +38,26 @@ if (index.schema !== INDEX_SCHEMA) {
   throw new Error(`Invalid index schema: ${String(index.schema)} (expected ${INDEX_SCHEMA})`);
 }
 
+const signed = JSON.parse(readFileSync(resolve(root, "lud-plugin-templates.json"), "utf8"));
+if (
+  signed.signature.schema !== SIGNATURE_SCHEMA ||
+  signed.signature.public_key !== signature.public_key ||
+  !verify(null, Buffer.from(signed.manifest), key, Buffer.from(signed.signature.value, "hex"))
+) {
+  throw new Error("Invalid template index signature");
+}
+const templates = JSON.parse(signed.manifest);
+if (templates.name !== index.name || templates.schema !== "lud-plugin-templates/2") {
+  throw new Error("Expected a signed template index with gameplay groups for this source");
+}
+
 const policy: { excluded: string[] } = JSON.parse(
   readFileSync(resolve(root, "catalog-policy.json"), "utf8"),
 );
 const excluded = new Set(policy.excluded);
 
 let packages = 0;
+let games = 0;
 const indexedNames = new Set<string>();
 for (const entry of index.plugins) {
   if (excluded.has(entry.name)) {
@@ -76,6 +90,28 @@ for (const entry of index.plugins) {
     ) {
       throw new Error(`Invalid package: ${version.url}`);
     }
+    if (version.protocols?.includes("lud.template/1")) {
+      const engines = templates.packages[version.sha256];
+      const ops = new Set(version.ops.map(({ op }: { op: string }) => op));
+      if (!engines || !Object.keys(engines).length || Object.keys(engines).some(op => !ops.has(op))) {
+        throw new Error(`Missing or mismatched template operations for ${version.url}`);
+      }
+      // The publisher orders versions from oldest to newest. Historical releases may lack groups.
+      if (version === entry.versions.at(-1)) {
+        const remaining = new Set(Object.keys(engines));
+        for (const group of templates.groups[version.sha256] ?? []) {
+          const choices = new Set<string>();
+          for (const op of group.ops) {
+            if (!remaining.delete(op)) throw new Error(`Invalid group member ${op} in ${version.url}`);
+            choices.add(engines[op].split("@")[0]);
+          }
+          if (!choices.size || choices.size !== group.ops.length) {
+            throw new Error(`Missing or ambiguous engine choice in ${version.url}`);
+          }
+          games++;
+        }
+      }
+    }
     packages++;
   }
 }
@@ -106,5 +142,5 @@ for (const collection of collections) {
 }
 
 console.log(
-  `Verified ${index.plugins.length} plugins, ${collections.length} collections, ${packages} ${PACKAGE_EXTENSION} package hashes/signatures (signer ${fingerprint}), and default-catalog exclusions.`,
+  `Verified ${index.plugins.length} plugins, ${collections.length} collections, ${games} game groups, ${packages} ${PACKAGE_EXTENSION} package hashes/signatures (signer ${fingerprint}), and default-catalog exclusions.`,
 );

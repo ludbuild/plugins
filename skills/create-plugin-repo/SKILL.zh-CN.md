@@ -118,6 +118,7 @@ my-ludbuild-plugins/
 ├── README.zh-CN.md                            # 中文插件库说明
 ├── lud-plugin-index.json                      # 自动生成并签名的插件索引
 ├── lud-plugin-index.json.sig                  # 索引独立 Ed25519 签名
+├── lud-plugin-templates.json                  # 有模板时生成，内含签名
 ├── icons/<sha256>.png                         # 内容寻址插件图标（自动提取）
 └── packages/
     └── my-game-helper/
@@ -155,6 +156,7 @@ lud-cli plugin index . --name my-studio --key "$KEY"
 
 核对生成结果：
 - 仓库根目录已生成 `lud-plugin-index.json` 与 `lud-plugin-index.json.sig`。
+- 含 `lud.template/1` 的插件源同时生成 `lud-plugin-templates.json`。按[模板声明](references/manifest-and-index.zh-CN.md)核对玩法分组、操作名和引擎，连同主索引一起发布。
 - `packages/my-game-helper/` 下包含 `.ludplugin` 与 `.ludplugin.sig`。
 - 记录命令输出的 16 位十六进制 `signer` 指纹，并写入你仓库的 `README.md` 与 `README.zh-CN.md`，方便用户在首次信任时核验。
 
@@ -167,6 +169,7 @@ LudBuild 原生支持直接添加 **本机 Git 仓库路径**（或本机 `http:
 ```sh
 # 先提交到本地仓库
 git add README.md README.zh-CN.md lud-plugin-index.json lud-plugin-index.json.sig icons packages
+if [ -f lud-plugin-templates.json ]; then git add lud-plugin-templates.json; fi
 git commit -m "feat(catalog): 发布 my-game-helper 0.1.0"
 
 # 仅预览来源与签名者信息（不写入配置）

@@ -82,23 +82,25 @@ LudBuild Agent 内置 `game-optimize`（数值平衡与操作手感）、`game-s
 
 **21 种玩法**均支持 Godot、Cocos、Unity、Phaser、PixiJS 和 [LudLite](https://github.com/ludbuild/ludlite/releases/tag/v0.1.0)（Web），共 **126 个可创建工程**。21 个 Web 工程都随附 LudLite 0.1.0。创建后可在工程内调整玩法，卸载模板插件不影响已有工程。
 
-下表中 `platformer-develop`、`roguelike-develop` 与 `tower-develop` 随技能附带脚本，所列版本需要 **LudBuild 0.8.0** 及以上版本。其余九个模板包需要 0.6.6 及以上版本。旧客户端仍可安装与其兼容的最新版本。
+支持玩法分组的客户端会从 [签名模板目录](lud-plugin-templates.json) 自动发现每个兼容包的玩法和引擎。安装后使用本机包里的分组和模板表单。发布者可在首个模板旁声明 [`group.json`](skills/create-plugin-repo/references/manifest-and-index.zh-CN.md)，无需在客户端登记玩法。
+
+下表中 `incremental-develop`、`platformer-develop`、`roguelike-develop` 与 `tower-develop` 随技能附带脚本，所列版本需要 **LudBuild 0.8.0** 及以上版本。其余七个模板包需要 0.6.6 及以上版本。旧客户端仍可安装与其兼容的最新版本。
 
 新建网页工程在工作台重新试玩时会沿用本项目的存档。房间和幸存者玩法分别保存钱包。第一人称和第三人称射击会在游戏中重试失败的检查点存档。等待写入期间仍可在本局复活，若写入成功前退出游戏，该检查点进度可能丢失。
 
 | 插件名称 | 包 ID | 版本 | 功能简介 |
 | --- | --- | --- | --- |
-| **横版清版动作模板** | `beatemup-develop` | `0.10.1` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
-| **卡牌游戏起步模板** | `card-develop` | `0.3.1` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
-| **多引擎游戏基础** | `game-develop` | `0.5.1` | 通用工程，含玩法规则、输入处理和试玩接口。 |
-| **增量游戏模板** | `incremental-develop` | `0.2.0` | 在六种引擎中采集、加工和发货。从同一存档对比升级前后的净收益、回本时间和订单进度。需要 LudBuild 0.8.0 及以上版本。 |
-| **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.2` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
-| **Roguelike 模板** | `roguelike-develop` | `0.12.2` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
-| **RPG 模板** | `rpg-develop` | `0.11.0` | 小队回合制、战棋、俯视角动作和第三人称 3D RPG，附成长、目标锁定、连击与弹反调优技能。 |
-| **飞机大战模板** | `shmup-develop` | `0.2.1` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
-| **射击游戏模板** | `shooter-develop` | `0.7.1` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
-| **战略游戏起步模板** | `slg-develop` | `0.2.1` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
-| **塔防模板** | `tower-develop` | `0.8.3` | 固定路线塔防，可检查建塔位置、敌人路径和波次平衡。 |
+| **横版清版动作模板** | `beatemup-develop` | `0.10.2` | 2.5D 横版清版，含纵深排序、敌人波次和可接入已有项目的战斗模块。 |
+| **卡牌游戏起步模板** | `card-develop` | `0.3.2` | 单人卡牌，含顺序连击、回合防守和可配置的关卡。 |
+| **多引擎游戏基础** | `game-develop` | `0.5.2` | 通用工程，含玩法规则、输入处理和试玩接口。 |
+| **增量游戏模板** | `incremental-develop` | `0.2.1` | 在六种引擎中采集、加工和发货。从同一存档对比升级前后的净收益、回本时间和订单进度。需要 LudBuild 0.8.0 及以上版本。 |
+| **平台跳跃与横版动作模板** | `platformer-develop` | `0.8.3` | 经典平台跳跃与横版动作。可用移动技能试算跳跃距离和落点余量。 |
+| **Roguelike 模板** | `roguelike-develop` | `0.12.3` | 回合地牢、生存和房间闯关。可在试玩前检查相邻房间的出入口是否连通。 |
+| **RPG 模板** | `rpg-develop` | `0.11.1` | 小队回合制、战棋、俯视角动作和第三人称 3D RPG，附成长、目标锁定、连击与弹反调优技能。 |
+| **飞机大战模板** | `shmup-develop` | `0.2.2` | 纵版飞行射击，含武器切换、导弹和敌机编队。 |
+| **射击游戏模板** | `shooter-develop` | `0.7.2` | 第一人称与第三人称射击，含检查点和武器调优指南。 |
+| **战略游戏起步模板** | `slg-develop` | `0.2.2` | 战役、即时基地、回合制 4X 和离线联盟演练四种战略玩法。 |
+| **塔防模板** | `tower-develop` | `0.8.4` | 固定路线塔防，可检查建塔位置、敌人路径和波次平衡。 |
 
 ### 📚 技能包（1）
 
@@ -158,7 +160,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 ├── README.zh-CN.md                                         # 简体中文插件目录说明
 ├── lud-plugin-index.json                                   # 已签名的插件索引（lud-plugin-index/2）
 ├── lud-plugin-index.json.sig                               # 索引独立 Ed25519 签名（lud-plugin-signature/1）
-├── lud-plugin-templates.json                               # 按插件包摘要列出的模板与引擎，附独立签名
+├── lud-plugin-templates.json                               # 按插件包摘要列出的分组和模板引擎，附独立签名
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin   # 插件 ZIP 发布包
 ├── packages/<name>/<name>-<version>[-<target>].ludplugin.sig
 ├── icons/<sha256>.png                                      # 内容寻址插件图标
@@ -184,7 +186,7 @@ Web 工程执行 `lud-cli gamesdk mock-setup` 后，单测中可将 `createGameS
 ## 🚀 维护者发版流程
 
 1. **开发与双语维护：**
-   - 独立插件按各自清单准备路径依赖。十个带 WASM 组件的游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。同仓库的 `card-develop` 和 `slg-develop` 以纯模板形式打包。纯技能包 `genre-tuning` 也在该仓库打包。
+   - 独立插件按各自清单准备路径依赖。九个带 WASM 组件的游戏模板插件共用 `ludbuild-game-templates` 仓库的 `crates/game-kit`。同仓库的 `card-develop` 和 `slg-develop` 以纯模板形式打包。纯技能包 `genre-tuning` 也在该仓库打包。
    - 在 `lud-plugin.toml` 与对应的 `Cargo.toml`（如有）中递增 `version`（不要覆盖已发布的历史版本）。
    - 确保英文 `[plugin]` 与中文 `[plugin.zh]`（`display_name`、`summary`、`[plugin.zh.ops]`）同步完整，并核对 `cli` 客户端版本兼容范围。
 2. **构建插件。** 独立 Rust 插件在源码目录执行 `cargo test` 和 `cargo build --release --locked --target wasm32-wasip2`。游戏模板在模板仓库根目录运行 `bun run verify`，检查日志是否有跳过项。
