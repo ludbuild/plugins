@@ -93,14 +93,14 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | **Beat-'Em-Up Templates** | `beatemup-develop` | `0.10.2` | A 2.5D beat ’em up with depth sorting, enemy waves and a combat kit for existing projects. |
 | **Card game starter** | `card-develop` | `0.3.2` | A solo card game with ordered combos, turn-based defense and configurable stages. |
 | **Game Foundation** | `game-develop` | `0.5.2` | A starter with shared rules, input handling and a playtest bridge. |
-| **Incremental Game Templates** | `incremental-develop` | `0.2.1` | Gather, refine and ship goods across six engines. Compare net earnings, break-even time and order progress from the same save. Requires LudBuild 0.8.0 or later. |
+| **Incremental Game Templates** | `incremental-develop` | `0.2.2` | Gather, refine and ship goods across six engines. In web projects, compare upgrades shipment by shipment and swap images by role while preserving hit areas. Requires LudBuild 0.8.0 or later. |
 | **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.3` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
 | **Roguelike Templates** | `roguelike-develop` | `0.12.3` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
 | **RPG Templates** | `rpg-develop` | `0.11.1` | Party, tactical, top-down action and third-person 3D RPGs. Includes guides for progression, lock-on, combos and parry timing. |
 | **Vertical Shooter Templates** | `shmup-develop` | `0.2.2` | A vertical shooter with weapon switching, missiles and enemy formations. |
 | **Shooter Templates** | `shooter-develop` | `0.7.2` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
 | **Strategy game starter** | `slg-develop` | `0.2.2` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
-| **Tower Defense Templates** | `tower-develop` | `0.8.4` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
+| **Tower Defense Templates** | `tower-develop` | `0.8.5` | Check build sites, enemy paths and wave balance on a fixed route. In web projects, compare rifle, cannon and mixed strategies wave by wave. |
 
 ### 📚 Skill Packs (1)
 
