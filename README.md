@@ -95,11 +95,11 @@ In new Web projects, reopening a workbench preview keeps saves in the same proje
 | **Incremental Game Templates** | `incremental-develop` | `0.1.1` | Gather resources, ship goods and automate production. Check upgrade costs and estimate when an upgrade pays for itself. |
 | **Platformer & Action-RPG Templates** | `platformer-develop` | `0.8.2` | Classic platforming and side-scrolling action. Use the movement skill to check jump reach and landing margins. |
 | **Roguelike Templates** | `roguelike-develop` | `0.12.2` | Dungeon, survival and room-based action games. Check that exits connect before testing a room layout. |
-| **RPG Templates** | `rpg-develop` | `0.10.1` | Party-based, tactical and action RPGs with skills for progression, grid combat and real-time battles. |
+| **RPG Templates** | `rpg-develop` | `0.10.2` | Party-based, tactical and action RPGs with skills for progression, grid combat and real-time battles. |
 | **Vertical Shooter Templates** | `shmup-develop` | `0.2.1` | A vertical shooter with weapon switching, missiles and enemy formations. |
 | **Shooter Templates** | `shooter-develop` | `0.7.1` | First-person and third-person shooters with checkpoints and weapon tuning guides. |
 | **Strategy game starter** | `slg-develop` | `0.2.1` | Four strategy games covering campaigns, real-time bases, turn-based 4X and offline alliance drills. |
-| **Tower Defense Templates** | `tower-develop` | `0.8.2` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
+| **Tower Defense Templates** | `tower-develop` | `0.8.3` | Fixed-route tower defense. Check build sites, enemy paths and wave balance. |
 
 ### 📚 Skill Packs (1)
 
