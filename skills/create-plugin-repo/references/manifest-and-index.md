@@ -37,7 +37,21 @@ path = "skills/guide.md"                # Bundled Agent guidance loaded by LudBu
 
 ### Pure-Data Template Plugins (`lud.template/1`)
 
-If your plugin only contributes starter templates (no WebAssembly binary), omit `component` and declare `[[templates]]` entries referencing template directories. `lud-cli plugin pack` packages the manifest, templates, and icons into a `.ludplugin` archive automatically.
+A data-only template plugin can omit `component`. Declare each operation with `[[contributes]]`, `protocol = "lud.template/1"` and a directory such as `data = "templates/islands"`. Define its engine and parameters in `template.toml` and keep project files in `files/`.
+
+For one game with multiple engines, place an optional `group.json` beside the first operation's `template.toml`. List exact operation names in display order. Each operation belongs to at most one group, with one choice per engine. Ungrouped operations appear individually.
+
+```json
+{
+  "title": { "en": "Island adventure", "zh": "海岛冒险" },
+  "description": { "en": "Explore islands by boat", "zh": "驾船探索群岛" },
+  "keywords": "sailing 航海",
+  "order": 20,
+  "ops": ["islands", "voyage"]
+}
+```
+
+`plugin pack` validates groups. A signed `plugin index` generates `lud-plugin-templates.json` keyed by package SHA-256. Publish it beside the main index. Refresh the source and check `lud-cli plugin search lud.template/1 --jq '.data.value.template_listings'`.
 
 ## 2. Protocol & Platform Contracts
 

@@ -37,7 +37,21 @@ path = "skills/guide.md"                # 随插件分发的 Agent 指导文档
 
 ### 纯数据模板插件（`lud.template/1`）
 
-如果你的插件仅提供游戏工程模板（不含 WebAssembly 二进制），可省略 `component` 字段并通过 `[[templates]]` 声明模板目录。`lud-cli plugin pack` 会自动将清单、模板文件和图标打包为 `.ludplugin`。
+纯模板插件可省略 `component`。每个操作用 `[[contributes]]` 声明 `protocol = "lud.template/1"` 和 `data = "templates/islands"` 等目录。目录中的 `template.toml` 定义引擎和参数，`files/` 保存工程文件。
+
+同一玩法提供多个引擎时，在首个操作的 `template.toml` 旁放一个可选的 `group.json`。操作名按显示顺序填写，每个操作最多归入一组，组内引擎不重复。未分组的操作单独显示。
+
+```json
+{
+  "title": { "en": "Island adventure", "zh": "海岛冒险" },
+  "description": { "en": "Explore islands by boat", "zh": "驾船探索群岛" },
+  "keywords": "sailing 航海",
+  "order": 20,
+  "ops": ["islands", "voyage"]
+}
+```
+
+`plugin pack` 校验分组。带签名的 `plugin index` 按包的 SHA-256 生成 `lud-plugin-templates.json`，同时发布该文件与主索引。刷新插件源后用 `lud-cli plugin search lud.template/1 --jq '.data.value.template_listings'` 核对发现结果。
 
 ## 2. 协议与平台契约
 

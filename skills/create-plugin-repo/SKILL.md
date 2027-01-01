@@ -118,6 +118,7 @@ my-ludbuild-plugins/
 ├── README.zh-CN.md                            # Chinese catalog overview
 ├── lud-plugin-index.json                      # Generated & signed catalog index
 ├── lud-plugin-index.json.sig                  # Detached Ed25519 signature
+├── lud-plugin-templates.json                  # Signed companion for template sources
 ├── icons/<sha256>.png                         # Content-addressed icons (auto-extracted)
 └── packages/
     └── my-game-helper/
@@ -155,6 +156,7 @@ lud-cli plugin index . --name my-studio --key "$KEY"
 
 Verify the generated index:
 - Confirm `lud-plugin-index.json` and `lud-plugin-index.json.sig` exist at the repository root.
+- For `lud.template/1` plugins, check the generated `lud-plugin-templates.json` against the [template declarations](references/manifest-and-index.md). Publish its groups, operations and engines alongside the main index.
 - Confirm `packages/my-game-helper/my-game-helper-0.1.0.ludplugin` and `.sig` exist.
 - Note the 16-character hex `signer` fingerprint printed in the output (share this in your repository's `README.md` and `README.zh-CN.md` so users can verify it on first trust).
 
@@ -167,6 +169,7 @@ LudBuild supports adding a **local Git repository path** (or loopback `http://12
 ```sh
 # Commit your first version locally
 git add README.md README.zh-CN.md lud-plugin-index.json lud-plugin-index.json.sig icons packages
+if [ -f lud-plugin-templates.json ]; then git add lud-plugin-templates.json; fi
 git commit -m "feat(catalog): publish my-game-helper 0.1.0"
 
 # Preview adding the local catalog without modifying config
